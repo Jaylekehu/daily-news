@@ -1,185 +1,191 @@
 {
-  "date": "2026-11-28",
-  "generatedAt": "2026-11-28T07:37:48.198Z",
+  "date": "2026-11-29",
+  "generatedAt": "2026-11-29T07:12:41.601Z",
   "meta": {
-    "hotTrendCandidates": 5,
-    "hotTrendItems": 2
+    "hotTrendCandidates": 6,
+    "hotTrendItems": 3
   },
   "items": [
     {
-      "date": "2026-11-28",
-      "domain": "民生",
-      "title": "济南医保直播间工作人员辱骂咨询者，医保局致歉",
-      "subtitle": "男子咨询医保断缴待遇等待期时被点名辱骂，济南市医保局两次电话致歉，当事人未接受初步处理方案。",
+      "date": "2026-11-29",
+      "domain": "财经",
+      "title": "媒体称美方拟以301条款对16个经济体重建关税",
+      "subtitle": "报道称调查涵盖中国、欧盟等16个经济体，涉及汽车、电池、半导体等产业，最终税率尚未公布。",
       "sourceName": "知乎热榜",
-      "sourceUrl": "https://www.zhihu.com/question/2109655670127605450",
+      "sourceUrl": "https://www.zhihu.com/question/2108697670894331195",
       "region": "domestic",
       "priority": 1,
-      "generatedAt": "2026-11-28T07:37:48.198Z",
+      "generatedAt": "2026-11-29T07:12:41.601Z",
       "sourceType": "hotTrend",
       "trendPlatforms": [
         "知乎热榜"
       ],
-      "trendRank": 4
+      "trendRank": 21
     },
     {
-      "date": "2026-11-28",
+      "date": "2026-11-29",
       "domain": "财经",
-      "title": "存贷款利率新规取消罚息“一刀切”，首次明确界定高息揽储",
-      "subtitle": "第一财经报道，新规取消罚息“一刀切”做法，并首次明确界定高息揽储行为。",
-      "sourceName": "第一财经",
-      "sourceUrl": "https://www.yicai.com/news/103458302.html",
+      "title": "沪深北交易所下调融资保证金比例下限至80%",
+      "subtitle": "经中国证监会批准，调整自11月30日起实施，据测算理论上可带来增量资金近4000亿元。",
+      "sourceName": "百度热搜",
+      "sourceUrl": "https://www.baidu.com/s?wd=A%E8%82%A1%E9%87%8D%E8%A6%81%E8%B0%83%E6%95%B4+%E6%98%8E%E8%B5%B7%E5%AE%9E%E6%96%BD&sa=fyb_news&rsv_dl=fyb_news",
       "region": "domestic",
       "priority": 2,
-      "generatedAt": "2026-11-28T07:37:48.198Z"
-    },
-    {
-      "date": "2026-11-28",
-      "domain": "财经",
-      "title": "前10个月规上工业企业利润同比增16.0%",
-      "subtitle": "央视新闻报道，今年前10个月全国规模以上工业企业利润同比增长16.0%。",
-      "sourceName": "央视新闻",
-      "sourceUrl": "https://tv.cctv.com/2026/11/28/VIDE2c1mq9Zml9rfZpwtlSrB261128.shtml",
-      "region": "domestic",
-      "priority": 3,
-      "generatedAt": "2026-11-28T07:37:48.198Z"
-    },
-    {
-      "date": "2026-11-28",
-      "domain": "大模型",
-      "title": "金观平：中国AI发展决不是“少数人的盛宴”",
-      "subtitle": "中新网刊发评论文章，讨论中国人工智能发展的普惠性议题。",
-      "sourceName": "中新网",
-      "sourceUrl": "https://www.chinanews.com.cn/gn/2026/11-28/10739218.shtml",
-      "region": "domestic",
-      "priority": 4,
-      "generatedAt": "2026-11-28T07:37:48.198Z"
-    },
-    {
-      "date": "2026-11-28",
-      "domain": "财经",
-      "title": "央行将个人大额存单认购起点降至不低于10万元",
-      "subtitle": "央行就《大额存单管理办法（征求意见稿）》反馈意见，采纳降低起点、完善转让服务等建议。",
-      "sourceName": "知乎热榜",
-      "sourceUrl": "https://www.zhihu.com/question/2109719982065940065",
-      "region": "domestic",
-      "priority": 5,
-      "generatedAt": "2026-11-28T07:37:48.198Z",
+      "generatedAt": "2026-11-29T07:12:41.601Z",
       "sourceType": "hotTrend",
       "trendPlatforms": [
-        "知乎热榜"
+        "百度热搜",
+        "微博热搜"
       ],
-      "trendRank": 9
+      "trendRank": 2
     },
     {
-      "date": "2026-11-28",
+      "date": "2026-11-29",
       "domain": "民生",
-      "title": "中国老年人口数量前10省份：山东居首，9省超1500万",
-      "subtitle": "第一财经梳理显示，山东老年人口规模全国第一，共有9个省份老年人口超过1500万。",
+      "title": "四部门印发“一老一小”服务体系建设实施方案",
+      "subtitle": "方案将“十五五”规划要求细化为13条任务举措，其中养老领域两项硬指标受到关注。",
+      "sourceName": "央视新闻",
+      "sourceUrl": "https://news.cctv.com/2026/11/29/ARTITCM4AA2jk8F4tlMQ9IHo261129.shtml",
+      "region": "domestic",
+      "priority": 3,
+      "generatedAt": "2026-11-29T07:12:41.601Z"
+    },
+    {
+      "date": "2026-11-29",
+      "domain": "数码",
+      "title": "优必选发布新一代工业人形机器人Walker S3",
+      "subtitle": "据第一财经简报，新品在智能、感知与本机工程能力上升级，融合VLA大模型与自进化机制。",
       "sourceName": "第一财经",
-      "sourceUrl": "https://www.yicai.com/news/103458009.html",
+      "sourceUrl": "https://www.yicai.com/brief/103458841.html",
+      "region": "domestic",
+      "priority": 4,
+      "generatedAt": "2026-11-29T07:12:41.601Z"
+    },
+    {
+      "date": "2026-11-29",
+      "domain": "民生",
+      "title": "47家央企密集启动新一轮招聘释放就业岗位",
+      "subtitle": "国家数据集团社招设204个岗位，工作地点均在雄安新区，涵盖AI算法等前沿领域。",
+      "sourceName": "百度热搜",
+      "sourceUrl": "https://www.baidu.com/s?wd=%E5%A4%AE%E4%BC%81%E5%AF%86%E9%9B%86%E9%87%8A%E6%94%BE%E5%B0%B1%E4%B8%9A%E5%B2%97%E4%BD%8D&sa=fyb_news&rsv_dl=fyb_news",
+      "region": "domestic",
+      "priority": 5,
+      "generatedAt": "2026-11-29T07:12:41.601Z",
+      "sourceType": "hotTrend",
+      "trendPlatforms": [
+        "百度热搜"
+      ],
+      "trendRank": 24
+    },
+    {
+      "date": "2026-11-29",
+      "domain": "其他",
+      "title": "一箭四星，长征六号丙遥三运载火箭发射成功",
+      "subtitle": "新华社报道本次发射任务以“一箭四星”方式实施，卫星具体情况以官方发布为准。",
+      "sourceName": "新华社",
+      "sourceUrl": "https://www.news.cn/tech/20261129/607dbce17bf640bab3823dee8deb9d37/c.html",
       "region": "domestic",
       "priority": 6,
-      "generatedAt": "2026-11-28T07:37:48.198Z"
+      "generatedAt": "2026-11-29T07:12:41.601Z"
     },
     {
-      "date": "2026-11-28",
-      "domain": "交通",
-      "title": "柳州至梧州铁路开启动态检测，进入工程验收关键阶段",
-      "subtitle": "11月28日8时10分检测列车从武宣站驶往梧州站，柳梧铁路全面进入工程验收阶段。",
-      "sourceName": "第一财经",
-      "sourceUrl": "https://www.yicai.com/brief/103458599.html",
+      "date": "2026-11-29",
+      "domain": "财经",
+      "title": "今年前10个月全国社会物流总额超310万亿元",
+      "subtitle": "央视新闻发布的数据显示，前10个月全国社会物流总额超过310万亿元。",
+      "sourceName": "央视新闻",
+      "sourceUrl": "https://tv.cctv.com/2026/11/29/VIDE9KoNAXCTDikK3lkHPSbg261129.shtml",
       "region": "domestic",
       "priority": 7,
-      "generatedAt": "2026-11-28T07:37:48.198Z"
+      "generatedAt": "2026-11-29T07:12:41.601Z"
     },
     {
-      "date": "2026-11-28",
-      "domain": "其他",
-      "title": "我国成功发射遥感五十号04星",
-      "subtitle": "新华社发布消息，遥感五十号04星成功发射。",
-      "sourceName": "新华社",
-      "sourceUrl": "https://www.news.cn/tech/20261127/40ede3a652f1429fa3fbfaee70a2e416/c.html",
+      "date": "2026-11-29",
+      "domain": "互联网",
+      "title": "北京太空算力“朋友圈”扩容，从在轨测试走向开放服务",
+      "subtitle": "中新网报道称相关算力能力正从在轨测试阶段推进至开放服务，参与方持续增加。",
+      "sourceName": "中新网",
+      "sourceUrl": "https://www.chinanews.com.cn/shipin/cns/2026/11-29/news1076307.shtml",
       "region": "domestic",
       "priority": 8,
-      "generatedAt": "2026-11-28T07:37:48.198Z"
+      "generatedAt": "2026-11-29T07:12:41.601Z"
     },
     {
-      "date": "2026-11-28",
-      "domain": "交通",
-      "title": "定位难、叫车难、停车难：无障碍出租车如何真正无障碍",
-      "subtitle": "中新网报道关注无障碍出租车运营中的实际困难，探讨服务改进方向。",
-      "sourceName": "中新网",
-      "sourceUrl": "https://www.chinanews.com.cn/sh/2026/11-28/10739209.shtml",
-      "region": "domestic",
-      "priority": 9,
-      "generatedAt": "2026-11-28T07:37:48.198Z"
-    },
-    {
-      "date": "2026-11-28",
-      "domain": "汽车",
-      "title": "武汉：智能制造激活汽车产业新动能",
-      "subtitle": "新华社图片报道聚焦武汉汽车产业的智能制造升级。",
-      "sourceName": "新华社",
-      "sourceUrl": "https://www.news.cn/photo/20261127/9235ac385fe546e6b972c7e8825314e8/c.html",
-      "region": "domestic",
-      "priority": 10,
-      "generatedAt": "2026-11-28T07:37:48.198Z"
-    },
-    {
-      "date": "2026-11-28",
-      "domain": "国际",
-      "title": "路透社科技频道：国际AI与芯片产业报道入口",
-      "subtitle": "候选来源为路透社科技频道首页，涵盖人工智能、算力与半导体等领域报道入口。",
+      "date": "2026-11-29",
+      "domain": "大模型",
+      "title": "路透科技频道持续追踪全球AI与芯片产业动态",
+      "subtitle": "该频道集中报道全球人工智能、半导体与科技产业进展，具体内容以来源页面为准。",
       "sourceName": "Reuters",
       "sourceUrl": "https://www.reuters.com/technology/",
       "region": "international",
-      "priority": 11,
-      "generatedAt": "2026-11-28T07:37:48.198Z"
+      "priority": 9,
+      "generatedAt": "2026-11-29T07:12:41.601Z"
     },
     {
-      "date": "2026-11-28",
-      "domain": "国际",
-      "title": "美联社科技频道：全球科技与AI动态入口",
-      "subtitle": "候选来源为美联社科技频道首页，提供科技与人工智能相关报道入口。",
-      "sourceName": "AP Technology",
-      "sourceUrl": "https://apnews.com/hub/technology",
-      "region": "international",
-      "priority": 12,
-      "generatedAt": "2026-11-28T07:37:48.198Z"
-    },
-    {
-      "date": "2026-11-28",
+      "date": "2026-11-29",
       "domain": "大模型",
-      "title": "TechCrunch AI频道：大模型与AI创投报道入口",
-      "subtitle": "候选来源为TechCrunch人工智能栏目首页，汇集大模型、AI创业与融资报道入口。",
+      "title": "TechCrunch AI频道汇总全球AI创投与产品动态",
+      "subtitle": "关注人工智能创业公司融资、产品发布与行业竞争格局，具体报道以来源页面为准。",
       "sourceName": "TechCrunch AI",
       "sourceUrl": "https://techcrunch.com/category/artificial-intelligence/",
       "region": "international",
-      "priority": 13,
-      "generatedAt": "2026-11-28T07:37:48.198Z"
+      "priority": 10,
+      "generatedAt": "2026-11-29T07:12:41.601Z"
     },
     {
-      "date": "2026-11-28",
+      "date": "2026-11-29",
       "domain": "大模型",
-      "title": "OpenAI官方新闻页：模型与产品更新入口",
-      "subtitle": "候选来源为OpenAI官方新闻页面，汇集其模型发布与产品更新等官方公告入口。",
+      "title": "The Verge AI频道追踪大模型产品与消费级应用",
+      "subtitle": "聚焦AI产品体验、平台政策与行业争议，具体报道内容以来源页面为准。",
+      "sourceName": "The Verge AI",
+      "sourceUrl": "https://www.theverge.com/ai-artificial-intelligence",
+      "region": "international",
+      "priority": 11,
+      "generatedAt": "2026-11-29T07:12:41.601Z"
+    },
+    {
+      "date": "2026-11-29",
+      "domain": "大模型",
+      "title": "OpenAI官方新闻页更新模型与安全相关进展",
+      "subtitle": "官方渠道汇总模型更新、安全研究与公司公告，具体内容以来源页面为准。",
       "sourceName": "OpenAI Blog",
       "sourceUrl": "https://openai.com/news/",
       "region": "international",
-      "priority": 14,
-      "generatedAt": "2026-11-28T07:37:48.198Z"
+      "priority": 12,
+      "generatedAt": "2026-11-29T07:12:41.601Z"
     },
     {
-      "date": "2026-11-28",
+      "date": "2026-11-29",
       "domain": "大模型",
-      "title": "Anthropic官方新闻页：模型与研究公告入口",
-      "subtitle": "候选来源为Anthropic官方新闻页面，汇集其模型、研究与产品等官方公告入口。",
+      "title": "Anthropic官方新闻页更新模型安全与公司动态",
+      "subtitle": "官方渠道发布模型能力、安全研究与政策相关信息，具体内容以来源页面为准。",
       "sourceName": "Anthropic News",
       "sourceUrl": "https://www.anthropic.com/news",
       "region": "international",
+      "priority": 13,
+      "generatedAt": "2026-11-29T07:12:41.601Z"
+    },
+    {
+      "date": "2026-11-29",
+      "domain": "国际",
+      "title": "伊朗称夺回被美军劫持的油轮，美军予以否认",
+      "subtitle": "央视新闻报道双方说法不一，事件经过与后续处置仍待进一步披露。",
+      "sourceName": "央视新闻",
+      "sourceUrl": "https://tv.cctv.com/2026/11/29/VIDEsf10ZnMk4RYeI0979zNp261129.shtml",
+      "region": "international",
+      "priority": 14,
+      "generatedAt": "2026-11-29T07:12:41.601Z"
+    },
+    {
+      "date": "2026-11-29",
+      "domain": "国际",
+      "title": "巴基斯坦宣布向沙特阿拉伯派遣部队",
+      "subtitle": "据央视国际时讯，巴陆军为赴沙特部队举行欢送仪式，巴国防部长阿西夫出席。",
+      "sourceName": "第一财经",
+      "sourceUrl": "https://www.yicai.com/brief/103458826.html",
+      "region": "international",
       "priority": 15,
-      "generatedAt": "2026-11-28T07:37:48.198Z"
+      "generatedAt": "2026-11-29T07:12:41.601Z"
     }
   ]
 }
