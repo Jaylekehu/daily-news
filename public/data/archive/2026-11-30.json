@@ -1,0 +1,185 @@
+{
+  "date": "2026-11-30",
+  "generatedAt": "2026-11-30T08:01:10.978Z",
+  "meta": {
+    "hotTrendCandidates": 8,
+    "hotTrendItems": 2
+  },
+  "items": [
+    {
+      "date": "2026-11-30",
+      "domain": "大模型",
+      "title": "张朝阳回应搜狐不做大模型：称“这个钱是烧不完的”",
+      "subtitle": "搜狐创始人张朝阳在活动上表示庆幸未进场，认为大模型算力投入规模过大、成本需靠创新下降。",
+      "sourceName": "知乎热榜",
+      "sourceUrl": "https://www.zhihu.com/question/2110361214081618275",
+      "region": "domestic",
+      "priority": 1,
+      "generatedAt": "2026-11-30T08:01:10.978Z",
+      "sourceType": "hotTrend",
+      "trendPlatforms": [
+        "知乎热榜"
+      ],
+      "trendRank": 2
+    },
+    {
+      "date": "2026-11-30",
+      "domain": "数码",
+      "title": "苹果iPhone Duo折叠内屏再现爆裂，铰链批次受关注",
+      "subtitle": "韩国主播直播展开手机时内屏出现裂纹与漏液，苹果此前承认少量设备存在内屏问题。",
+      "sourceName": "知乎热榜",
+      "sourceUrl": "https://www.zhihu.com/question/2110293899809920117",
+      "region": "domestic",
+      "priority": 2,
+      "generatedAt": "2026-11-30T08:01:10.978Z",
+      "sourceType": "hotTrend",
+      "trendPlatforms": [
+        "知乎热榜"
+      ],
+      "trendRank": 4
+    },
+    {
+      "date": "2026-11-30",
+      "domain": "民生",
+      "title": "联合国教科文组织第21届非遗大会在厦门开幕",
+      "subtitle": "这是全球非遗领域顶级盛会首次在中国举办，会议将评审64个申报列入非遗名录的项目。",
+      "sourceName": "新华社",
+      "sourceUrl": "https://www.news.cn/politics/leaders/20261130/9e6d97dc62134ea0b3a29d8f85ea7717/c.html",
+      "region": "domestic",
+      "priority": 3,
+      "generatedAt": "2026-11-30T08:01:10.978Z"
+    },
+    {
+      "date": "2026-11-30",
+      "domain": "其他",
+      "title": "神舟二十三号载人飞行任务取得圆满成功",
+      "subtitle": "新华社发布任务圆满成功消息及返回画面，乘组太空工作成果同步披露。",
+      "sourceName": "新华社",
+      "sourceUrl": "https://www.news.cn/photo/20261130/5b691778109f414b9b3d244b57bf94ed/c.html",
+      "region": "domestic",
+      "priority": 4,
+      "generatedAt": "2026-11-30T08:01:10.978Z"
+    },
+    {
+      "date": "2026-11-30",
+      "domain": "交通",
+      "title": "雄忻高铁河北段开始联调联试",
+      "subtitle": "新华社报道，雄忻高铁河北段进入联调联试阶段，为后续开通运营做准备。",
+      "sourceName": "新华社",
+      "sourceUrl": "https://www.news.cn/photo/20261130/ae745e51f4524712bd55d7a76a82018d/c.html",
+      "region": "domestic",
+      "priority": 5,
+      "generatedAt": "2026-11-30T08:01:10.978Z"
+    },
+    {
+      "date": "2026-11-30",
+      "domain": "民生",
+      "title": "12月起这些新规将影响你我生活",
+      "subtitle": "央视新闻视频梳理12月起实施的一批新规，涉及民众日常生活多个方面。",
+      "sourceName": "央视新闻",
+      "sourceUrl": "https://tv.cctv.com/2026/11/30/VIDEgVdnu0lzhdnD71rltDVV261130.shtml",
+      "region": "domestic",
+      "priority": 6,
+      "generatedAt": "2026-11-30T08:01:10.978Z"
+    },
+    {
+      "date": "2026-11-30",
+      "domain": "财经",
+      "title": "A股连续大涨，成交额再破2万亿元",
+      "subtitle": "中新网报道，A股延续反弹走势，市场成交额再度突破2万亿元。",
+      "sourceName": "中新网",
+      "sourceUrl": "https://www.chinanews.com.cn/cj/2026/11-30/10740112.shtml",
+      "region": "domestic",
+      "priority": 7,
+      "generatedAt": "2026-11-30T08:01:10.978Z"
+    },
+    {
+      "date": "2026-11-30",
+      "domain": "财经",
+      "title": "11月制造业PMI微升，基础原材料价格快速下降",
+      "subtitle": "第一财经报道，11月制造业景气度小幅回升，基础原材料价格出现回落。",
+      "sourceName": "第一财经",
+      "sourceUrl": "https://www.yicai.com/news/103459617.html",
+      "region": "domestic",
+      "priority": 8,
+      "generatedAt": "2026-11-30T08:01:10.978Z"
+    },
+    {
+      "date": "2026-11-30",
+      "domain": "汽车",
+      "title": "中国车出口第一目的国换回来了",
+      "subtitle": "第一财经关注中国汽车出口目的国排名变化，分析出口市场格局调整。",
+      "sourceName": "第一财经",
+      "sourceUrl": "https://www.yicai.com/news/103459523.html",
+      "region": "domestic",
+      "priority": 9,
+      "generatedAt": "2026-11-30T08:01:10.978Z"
+    },
+    {
+      "date": "2026-11-30",
+      "domain": "互联网",
+      "title": "中国将学生人工智能素养纳入教育质量评估体系",
+      "subtitle": "中新网报道，官方将学生人工智能素养纳入教育质量评估，推动AI教育普及。",
+      "sourceName": "中新网",
+      "sourceUrl": "https://www.chinanews.com.cn/gn/2026/11-30/10740096.shtml",
+      "region": "domestic",
+      "priority": 10,
+      "generatedAt": "2026-11-30T08:01:10.978Z"
+    },
+    {
+      "date": "2026-11-30",
+      "domain": "国际",
+      "title": "路透社科技频道：全球AI与科技产业报道",
+      "subtitle": "国际通讯社科技板块，覆盖人工智能产业、芯片供应链与科技监管动向。",
+      "sourceName": "Reuters",
+      "sourceUrl": "https://www.reuters.com/technology/",
+      "region": "international",
+      "priority": 11,
+      "generatedAt": "2026-11-30T08:01:10.978Z"
+    },
+    {
+      "date": "2026-11-30",
+      "domain": "国际",
+      "title": "美联社科技频道：AI与数字产业报道",
+      "subtitle": "通讯社科技新闻聚合页，跟踪人工智能应用、科技企业与数字产业动态。",
+      "sourceName": "AP Technology",
+      "sourceUrl": "https://apnews.com/hub/technology",
+      "region": "international",
+      "priority": 12,
+      "generatedAt": "2026-11-30T08:01:10.978Z"
+    },
+    {
+      "date": "2026-11-30",
+      "domain": "大模型",
+      "title": "The Verge AI频道：人工智能产品与行业动态",
+      "subtitle": "科技媒体AI垂直板块，关注模型产品、终端应用与平台竞争。",
+      "sourceName": "The Verge AI",
+      "sourceUrl": "https://www.theverge.com/ai-artificial-intelligence",
+      "region": "international",
+      "priority": 13,
+      "generatedAt": "2026-11-30T08:01:10.978Z"
+    },
+    {
+      "date": "2026-11-30",
+      "domain": "大模型",
+      "title": "TechCrunch AI频道：人工智能创投与产业新闻",
+      "subtitle": "科技创投媒体AI板块，覆盖大模型创业、融资与商业化进展。",
+      "sourceName": "TechCrunch AI",
+      "sourceUrl": "https://techcrunch.com/category/artificial-intelligence/",
+      "region": "international",
+      "priority": 14,
+      "generatedAt": "2026-11-30T08:01:10.978Z"
+    },
+    {
+      "date": "2026-11-30",
+      "domain": "大模型",
+      "title": "Anthropic新闻页：大模型安全与研究进展",
+      "subtitle": "AI公司官方发布渠道，聚焦模型安全、对齐研究与产品更新。",
+      "sourceName": "Anthropic News",
+      "sourceUrl": "https://www.anthropic.com/news",
+      "region": "international",
+      "priority": 15,
+      "generatedAt": "2026-11-30T08:01:10.978Z"
+    }
+  ]
+}
