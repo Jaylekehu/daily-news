@@ -1,0 +1,175 @@
+{
+  "date": "2026-12-03",
+  "generatedAt": "2026-12-02T21:34:46.283Z",
+  "meta": {
+    "hotTrendCandidates": 0,
+    "hotTrendItems": 0
+  },
+  "items": [
+    {
+      "date": "2026-12-03",
+      "domain": "大模型",
+      "title": "我国人工智能核心产业规模超1.2万亿元",
+      "subtitle": "“人工智能+制造”专项行动实施以来，我国人工智能产业规模迈上新台阶，智能产品形成新增量。",
+      "sourceName": "央视新闻",
+      "sourceUrl": "https://news.cctv.com/2026/12/02/ARTIUIYRKPJimugbkTwEAV9Z261202.shtml",
+      "region": "domestic",
+      "priority": 1,
+      "generatedAt": "2026-12-02T21:34:46.283Z"
+    },
+    {
+      "date": "2026-12-03",
+      "domain": "大模型",
+      "title": "我国拟制定标准规范人形机器人伦理设计要求",
+      "subtitle": "中新网报道，相关标准规范拟对人形机器人伦理设计提出要求。",
+      "sourceName": "中新网",
+      "sourceUrl": "https://www.chinanews.com.cn/gn/2026/12-02/10741734.shtml",
+      "region": "domestic",
+      "priority": 2,
+      "generatedAt": "2026-12-02T21:34:46.283Z"
+    },
+    {
+      "date": "2026-12-03",
+      "domain": "大模型",
+      "title": "我国首艘全自主巡航AI探鱼无人艇发布",
+      "subtitle": "适配极地、远洋复杂海域，推动捕捞从“广撒网”转向精准定位、靶向作业。",
+      "sourceName": "第一财经",
+      "sourceUrl": "https://www.yicai.com/brief/103465281.html",
+      "region": "domestic",
+      "priority": 3,
+      "generatedAt": "2026-12-02T21:34:46.283Z"
+    },
+    {
+      "date": "2026-12-03",
+      "domain": "大模型",
+      "title": "银发经济风口之下 AI如何为康养产业破局",
+      "subtitle": "中新网报道关注AI在康养产业中的应用与破局路径。",
+      "sourceName": "中新网",
+      "sourceUrl": "https://www.chinanews.com.cn/cj/2026/12-02/10741727.shtml",
+      "region": "domestic",
+      "priority": 4,
+      "generatedAt": "2026-12-02T21:34:46.283Z"
+    },
+    {
+      "date": "2026-12-03",
+      "domain": "交通",
+      "title": "我国物流园区建设成效显著 新模式蓬勃发展",
+      "subtitle": "覆盖全国、类型多样、层级清晰的空间布局体系已形成，国家物流枢纽网络效应持续释放。",
+      "sourceName": "央视新闻",
+      "sourceUrl": "https://news.cctv.com/2026/12/02/ARTIlfNlcJobqMB5ZsiKMJOY261202.shtml",
+      "region": "domestic",
+      "priority": 5,
+      "generatedAt": "2026-12-02T21:34:46.283Z"
+    },
+    {
+      "date": "2026-12-03",
+      "domain": "民生",
+      "title": "南水北调中线启动2026—2027年度冰期输水",
+      "subtitle": "12月1日启动，预计本次冰期输水到2027年2月底结束。",
+      "sourceName": "央视新闻",
+      "sourceUrl": "https://news.cctv.com/2026/12/02/ARTIRAjf4oiL0DUFRFDJoM8N261202.shtml",
+      "region": "domestic",
+      "priority": 6,
+      "generatedAt": "2026-12-02T21:34:46.283Z"
+    },
+    {
+      "date": "2026-12-03",
+      "domain": "交通",
+      "title": "12306上线新功能 网友称可选“不要静音车厢”",
+      "subtitle": "中新网报道，12306新增相关选择功能，引发网友讨论。",
+      "sourceName": "中新网",
+      "sourceUrl": "https://www.chinanews.com.cn/sh/2026/12-02/10741730.shtml",
+      "region": "domestic",
+      "priority": 7,
+      "generatedAt": "2026-12-02T21:34:46.283Z"
+    },
+    {
+      "date": "2026-12-03",
+      "domain": "财经",
+      "title": "中核集团田湾核电7号机组正式投产",
+      "subtitle": "新华社报道，田湾核电7号机组正式投产。",
+      "sourceName": "新华社",
+      "sourceUrl": "https://www.news.cn/fortune/20261201/69cfa3d6b3664f72b46f9e9619a19e55/c.html",
+      "region": "domestic",
+      "priority": 8,
+      "generatedAt": "2026-12-02T21:34:46.283Z"
+    },
+    {
+      "date": "2026-12-03",
+      "domain": "财经",
+      "title": "中国—东盟自贸区3.0版升级议定书生效",
+      "subtitle": "央视新闻视频报道中国—东盟自贸区3.0版升级议定书生效。",
+      "sourceName": "央视新闻",
+      "sourceUrl": "https://tv.cctv.com/2026/12/02/VIDEdxdLNTqNeoG8aOHeqQAo261202.shtml",
+      "region": "domestic",
+      "priority": 9,
+      "generatedAt": "2026-12-02T21:34:46.283Z"
+    },
+    {
+      "date": "2026-12-03",
+      "domain": "交通",
+      "title": "中老铁路开通运营五周年 累计发送旅客超8200万人次",
+      "subtitle": "新华社报道，中老铁路开通运营五周年，累计发送旅客超8200万人次。",
+      "sourceName": "新华社",
+      "sourceUrl": "https://www.news.cn/photo/20261202/742dc9d7937347d7b010a6ecf337b7ff/c.html",
+      "region": "domestic",
+      "priority": 10,
+      "generatedAt": "2026-12-02T21:34:46.283Z"
+    },
+    {
+      "date": "2026-12-03",
+      "domain": "国际",
+      "title": "路透社科技频道：国际AI与科技报道入口",
+      "subtitle": "候选为来源首页且未提供具体文章链接，作为国际AI与科技报道入口使用。",
+      "sourceName": "Reuters",
+      "sourceUrl": "https://www.reuters.com/technology/",
+      "region": "international",
+      "priority": 11,
+      "generatedAt": "2026-12-02T21:34:46.283Z"
+    },
+    {
+      "date": "2026-12-03",
+      "domain": "国际",
+      "title": "美联社科技频道：国际科技与AI报道入口",
+      "subtitle": "候选为来源首页且未提供具体文章链接，作为国际科技与AI报道入口使用。",
+      "sourceName": "AP Technology",
+      "sourceUrl": "https://apnews.com/hub/technology",
+      "region": "international",
+      "priority": 12,
+      "generatedAt": "2026-12-02T21:34:46.283Z"
+    },
+    {
+      "date": "2026-12-03",
+      "domain": "大模型",
+      "title": "The Verge AI频道：人工智能报道入口",
+      "subtitle": "候选为来源首页且未提供具体文章链接，用于跟踪国际人工智能动态。",
+      "sourceName": "The Verge AI",
+      "sourceUrl": "https://www.theverge.com/ai-artificial-intelligence",
+      "region": "international",
+      "priority": 13,
+      "generatedAt": "2026-12-02T21:34:46.283Z"
+    },
+    {
+      "date": "2026-12-03",
+      "domain": "大模型",
+      "title": "TechCrunch AI频道：人工智能创投报道入口",
+      "subtitle": "候选为来源首页且未提供具体文章链接，用于跟踪国际AI创投与产品动态。",
+      "sourceName": "TechCrunch AI",
+      "sourceUrl": "https://techcrunch.com/category/artificial-intelligence/",
+      "region": "international",
+      "priority": 14,
+      "generatedAt": "2026-12-02T21:34:46.283Z"
+    },
+    {
+      "date": "2026-12-03",
+      "domain": "大模型",
+      "title": "OpenAI官方博客：模型与产品动态入口",
+      "subtitle": "候选为官方博客首页且未提供具体文章链接，用于跟踪模型与产品动态。",
+      "sourceName": "OpenAI Blog",
+      "sourceUrl": "https://openai.com/news/",
+      "region": "international",
+      "priority": 15,
+      "generatedAt": "2026-12-02T21:34:46.283Z"
+    }
+  ]
+}
