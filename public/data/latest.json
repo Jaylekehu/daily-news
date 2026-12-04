@@ -1,175 +1,186 @@
 {
-  "date": "2026-12-03",
-  "generatedAt": "2026-12-02T21:34:46.283Z",
+  "date": "2026-12-04",
+  "generatedAt": "2026-12-04T00:59:25.295Z",
   "meta": {
-    "hotTrendCandidates": 0,
-    "hotTrendItems": 0
+    "hotTrendCandidates": 5,
+    "hotTrendItems": 2
   },
   "items": [
     {
-      "date": "2026-12-03",
+      "date": "2026-12-04",
       "domain": "大模型",
-      "title": "我国人工智能核心产业规模超1.2万亿元",
-      "subtitle": "“人工智能+制造”专项行动实施以来，我国人工智能产业规模迈上新台阶，智能产品形成新增量。",
-      "sourceName": "央视新闻",
-      "sourceUrl": "https://news.cctv.com/2026/12/02/ARTIUIYRKPJimugbkTwEAV9Z261202.shtml",
+      "title": "DeepSeek单款模型周调用量达100万亿Token刷新平台纪录",
+      "subtitle": "央视财经援引OpenRouter数据称，11月23日至29日调用量前10名中，中国企业占7席，合计周调用量165.94万亿Token。",
+      "sourceName": "知乎热榜",
+      "sourceUrl": "https://www.zhihu.com/question/2111456186310595419",
       "region": "domestic",
       "priority": 1,
-      "generatedAt": "2026-12-02T21:34:46.283Z"
+      "generatedAt": "2026-12-04T00:59:25.295Z",
+      "sourceType": "hotTrend",
+      "trendPlatforms": [
+        "百度热搜",
+        "知乎热榜"
+      ],
+      "trendRank": 5
     },
     {
-      "date": "2026-12-03",
-      "domain": "大模型",
-      "title": "我国拟制定标准规范人形机器人伦理设计要求",
-      "subtitle": "中新网报道，相关标准规范拟对人形机器人伦理设计提出要求。",
-      "sourceName": "中新网",
-      "sourceUrl": "https://www.chinanews.com.cn/gn/2026/12-02/10741734.shtml",
+      "date": "2026-12-04",
+      "domain": "交通",
+      "title": "中老铁路开通运营五周年 客货运量稳步增长",
+      "subtitle": "12月3日迎来开通运营5周年，“黄金大通道”效应持续显现，物畅其流、人畅其行。",
+      "sourceName": "央视新闻",
+      "sourceUrl": "https://news.cctv.com/2026/12/04/ARTIyW88euNpjI5M5oFBlcfc261203.shtml",
       "region": "domestic",
       "priority": 2,
-      "generatedAt": "2026-12-02T21:34:46.283Z"
+      "generatedAt": "2026-12-04T00:59:25.295Z"
     },
     {
-      "date": "2026-12-03",
-      "domain": "大模型",
-      "title": "我国首艘全自主巡航AI探鱼无人艇发布",
-      "subtitle": "适配极地、远洋复杂海域，推动捕捞从“广撒网”转向精准定位、靶向作业。",
-      "sourceName": "第一财经",
-      "sourceUrl": "https://www.yicai.com/brief/103465281.html",
+      "date": "2026-12-04",
+      "domain": "汽车",
+      "title": "我国氢燃料电池汽车多层面取得成果 推进规模化发展",
+      "subtitle": "工信部等三部门启动新一轮氢能综合应用试点，遴选京津冀、大湾区等5个城市群；全国已有22个省市将氢能列入2026年重点工作。",
+      "sourceName": "央视新闻",
+      "sourceUrl": "https://news.cctv.com/2026/12/04/ARTIGARda3rUNEKtIRhd9gyh261204.shtml",
       "region": "domestic",
       "priority": 3,
-      "generatedAt": "2026-12-02T21:34:46.283Z"
+      "generatedAt": "2026-12-04T00:59:25.295Z"
     },
     {
-      "date": "2026-12-03",
-      "domain": "大模型",
-      "title": "银发经济风口之下 AI如何为康养产业破局",
-      "subtitle": "中新网报道关注AI在康养产业中的应用与破局路径。",
-      "sourceName": "中新网",
-      "sourceUrl": "https://www.chinanews.com.cn/cj/2026/12-02/10741727.shtml",
+      "date": "2026-12-04",
+      "domain": "财经",
+      "title": "今年1—11月全国二手房交易同比增长11.7%",
+      "subtitle": "央视新闻援引统计数据，前11个月全国二手房交易量实现同比增长。",
+      "sourceName": "央视新闻",
+      "sourceUrl": "https://tv.cctv.com/2026/12/04/VIDEfcv4WjhYzYHr4LI8BPjT261204.shtml",
       "region": "domestic",
       "priority": 4,
-      "generatedAt": "2026-12-02T21:34:46.283Z"
+      "generatedAt": "2026-12-04T00:59:25.295Z"
     },
     {
-      "date": "2026-12-03",
-      "domain": "交通",
-      "title": "我国物流园区建设成效显著 新模式蓬勃发展",
-      "subtitle": "覆盖全国、类型多样、层级清晰的空间布局体系已形成，国家物流枢纽网络效应持续释放。",
-      "sourceName": "央视新闻",
-      "sourceUrl": "https://news.cctv.com/2026/12/02/ARTIlfNlcJobqMB5ZsiKMJOY261202.shtml",
+      "date": "2026-12-04",
+      "domain": "民生",
+      "title": "中东部将有大范围雨雪 赣渝桂等地有大雾天气",
+      "subtitle": "中新网12月4日报道，雨雪与大雾天气叠加，影响中东部多地。",
+      "sourceName": "中新网",
+      "sourceUrl": "https://www.chinanews.com.cn/sh/2026/12-04/10742433.shtml",
       "region": "domestic",
       "priority": 5,
-      "generatedAt": "2026-12-02T21:34:46.283Z"
+      "generatedAt": "2026-12-04T00:59:25.295Z"
     },
     {
-      "date": "2026-12-03",
+      "date": "2026-12-04",
       "domain": "民生",
-      "title": "南水北调中线启动2026—2027年度冰期输水",
-      "subtitle": "12月1日启动，预计本次冰期输水到2027年2月底结束。",
+      "title": "第35个国际残疾人日：特殊教育政策机制持续完善",
+      "subtitle": "教育部表示，近年来特殊教育强化资源保障、提升育人质量，保障残疾儿童青少年平等享有受教育权利。",
       "sourceName": "央视新闻",
-      "sourceUrl": "https://news.cctv.com/2026/12/02/ARTIRAjf4oiL0DUFRFDJoM8N261202.shtml",
+      "sourceUrl": "https://news.cctv.com/2026/12/04/ARTIInyiERVKW7YtrRKWsFLT261203.shtml",
       "region": "domestic",
       "priority": 6,
-      "generatedAt": "2026-12-02T21:34:46.283Z"
+      "generatedAt": "2026-12-04T00:59:25.295Z"
     },
     {
-      "date": "2026-12-03",
+      "date": "2026-12-04",
       "domain": "交通",
-      "title": "12306上线新功能 网友称可选“不要静音车厢”",
-      "subtitle": "中新网报道，12306新增相关选择功能，引发网友讨论。",
+      "title": "今年前11个月全国新开国际航空货运航线156条",
+      "subtitle": "中新网报道，国际航空货运通道持续扩容。",
       "sourceName": "中新网",
-      "sourceUrl": "https://www.chinanews.com.cn/sh/2026/12-02/10741730.shtml",
+      "sourceUrl": "https://www.chinanews.com.cn/cj/2026/12-04/10742428.shtml",
       "region": "domestic",
       "priority": 7,
-      "generatedAt": "2026-12-02T21:34:46.283Z"
+      "generatedAt": "2026-12-04T00:59:25.295Z"
     },
     {
-      "date": "2026-12-03",
+      "date": "2026-12-04",
       "domain": "财经",
-      "title": "中核集团田湾核电7号机组正式投产",
-      "subtitle": "新华社报道，田湾核电7号机组正式投产。",
-      "sourceName": "新华社",
-      "sourceUrl": "https://www.news.cn/fortune/20261201/69cfa3d6b3664f72b46f9e9619a19e55/c.html",
+      "title": "人民币中间价站上四年多高点 与美元呈“双强”格局",
+      "subtitle": "第一财经报道，人民币中间价升至四年多以来的高点，与美元走势同时偏强。",
+      "sourceName": "第一财经",
+      "sourceUrl": "https://www.yicai.com/news/103466842.html",
       "region": "domestic",
       "priority": 8,
-      "generatedAt": "2026-12-02T21:34:46.283Z"
+      "generatedAt": "2026-12-04T00:59:25.295Z"
     },
     {
-      "date": "2026-12-03",
-      "domain": "财经",
-      "title": "中国—东盟自贸区3.0版升级议定书生效",
-      "subtitle": "央视新闻视频报道中国—东盟自贸区3.0版升级议定书生效。",
-      "sourceName": "央视新闻",
-      "sourceUrl": "https://tv.cctv.com/2026/12/02/VIDEdxdLNTqNeoG8aOHeqQAo261202.shtml",
+      "date": "2026-12-04",
+      "domain": "互联网",
+      "title": "高校给师生发“Token”，会改变什么",
+      "subtitle": "中新网刊文，讨论高校向师生发放“Token”所带来的变化与影响。",
+      "sourceName": "中新网",
+      "sourceUrl": "https://www.chinanews.com.cn/sh/2026/12-04/10742422.shtml",
       "region": "domestic",
       "priority": 9,
-      "generatedAt": "2026-12-02T21:34:46.283Z"
+      "generatedAt": "2026-12-04T00:59:25.295Z"
     },
     {
-      "date": "2026-12-03",
-      "domain": "交通",
-      "title": "中老铁路开通运营五周年 累计发送旅客超8200万人次",
-      "subtitle": "新华社报道，中老铁路开通运营五周年，累计发送旅客超8200万人次。",
-      "sourceName": "新华社",
-      "sourceUrl": "https://www.news.cn/photo/20261202/742dc9d7937347d7b010a6ecf337b7ff/c.html",
+      "date": "2026-12-04",
+      "domain": "数码",
+      "title": "兆易创新推出GD32H727高算力MCU",
+      "subtitle": "面向机器人关节、高负载多轴运动控制、复杂电机算法等场景，扩充GD32H7高性能MCU家族。",
+      "sourceName": "第一财经",
+      "sourceUrl": "https://www.yicai.com/brief/103467414.html",
       "region": "domestic",
       "priority": 10,
-      "generatedAt": "2026-12-02T21:34:46.283Z"
+      "generatedAt": "2026-12-04T00:59:25.295Z"
     },
     {
-      "date": "2026-12-03",
+      "date": "2026-12-04",
       "domain": "国际",
-      "title": "路透社科技频道：国际AI与科技报道入口",
-      "subtitle": "候选为来源首页且未提供具体文章链接，作为国际AI与科技报道入口使用。",
+      "title": "黄仁勋出席美参议院听证会否认泄露机密 特朗普发文力挺",
+      "subtitle": "中新网报道，黄仁勋在美国参议院公开听证会上否认泄露机密，特朗普随后发文支持。",
+      "sourceName": "中新网",
+      "sourceUrl": "https://www.chinanews.com.cn/gj/2026/12-04/10742432.shtml",
+      "region": "international",
+      "priority": 11,
+      "generatedAt": "2026-12-04T00:59:25.295Z"
+    },
+    {
+      "date": "2026-12-04",
+      "domain": "大模型",
+      "title": "Anthropic IPO压低估值预期 OpenAI 200亿美元融资遇阻",
+      "subtitle": "知乎热榜援引界面报道，OpenAI正面临完成200亿美元融资的困难，投资者担忧其估值与筹资能力。",
+      "sourceName": "知乎热榜",
+      "sourceUrl": "https://www.zhihu.com/question/2111121250416326341",
+      "region": "international",
+      "priority": 12,
+      "generatedAt": "2026-12-04T00:59:25.295Z",
+      "sourceType": "hotTrend",
+      "trendPlatforms": [
+        "知乎热榜"
+      ],
+      "trendRank": 17
+    },
+    {
+      "date": "2026-12-04",
+      "domain": "大模型",
+      "title": "路透科技板块聚焦AI：大模型与算力动向",
+      "subtitle": "该候选为路透社科技频道首页，具体报道内容以原文链接为准。",
       "sourceName": "Reuters",
       "sourceUrl": "https://www.reuters.com/technology/",
       "region": "international",
-      "priority": 11,
-      "generatedAt": "2026-12-02T21:34:46.283Z"
-    },
-    {
-      "date": "2026-12-03",
-      "domain": "国际",
-      "title": "美联社科技频道：国际科技与AI报道入口",
-      "subtitle": "候选为来源首页且未提供具体文章链接，作为国际科技与AI报道入口使用。",
-      "sourceName": "AP Technology",
-      "sourceUrl": "https://apnews.com/hub/technology",
-      "region": "international",
-      "priority": 12,
-      "generatedAt": "2026-12-02T21:34:46.283Z"
-    },
-    {
-      "date": "2026-12-03",
-      "domain": "大模型",
-      "title": "The Verge AI频道：人工智能报道入口",
-      "subtitle": "候选为来源首页且未提供具体文章链接，用于跟踪国际人工智能动态。",
-      "sourceName": "The Verge AI",
-      "sourceUrl": "https://www.theverge.com/ai-artificial-intelligence",
-      "region": "international",
       "priority": 13,
-      "generatedAt": "2026-12-02T21:34:46.283Z"
+      "generatedAt": "2026-12-04T00:59:25.295Z"
     },
     {
-      "date": "2026-12-03",
+      "date": "2026-12-04",
       "domain": "大模型",
-      "title": "TechCrunch AI频道：人工智能创投报道入口",
-      "subtitle": "候选为来源首页且未提供具体文章链接，用于跟踪国际AI创投与产品动态。",
+      "title": "TechCrunch AI频道：人工智能创业与产品动态",
+      "subtitle": "该候选为TechCrunch人工智能频道首页，具体报道内容以原文链接为准。",
       "sourceName": "TechCrunch AI",
       "sourceUrl": "https://techcrunch.com/category/artificial-intelligence/",
       "region": "international",
       "priority": 14,
-      "generatedAt": "2026-12-02T21:34:46.283Z"
+      "generatedAt": "2026-12-04T00:59:25.295Z"
     },
     {
-      "date": "2026-12-03",
-      "domain": "大模型",
-      "title": "OpenAI官方博客：模型与产品动态入口",
-      "subtitle": "候选为官方博客首页且未提供具体文章链接，用于跟踪模型与产品动态。",
-      "sourceName": "OpenAI Blog",
-      "sourceUrl": "https://openai.com/news/",
+      "date": "2026-12-04",
+      "domain": "互联网",
+      "title": "英国将禁止公共部门支付勒索软件赎金",
+      "subtitle": "中新网报道，英国出台禁令，限制公共部门向勒索软件团伙支付赎金。",
+      "sourceName": "中新网",
+      "sourceUrl": "https://www.chinanews.com.cn/gj/2026/12-04/10742415.shtml",
       "region": "international",
       "priority": 15,
-      "generatedAt": "2026-12-02T21:34:46.283Z"
+      "generatedAt": "2026-12-04T00:59:25.295Z"
     }
   ]
 }
