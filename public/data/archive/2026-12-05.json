@@ -1,0 +1,180 @@
+{
+  "date": "2026-12-05",
+  "generatedAt": "2026-12-05T07:32:53.479Z",
+  "meta": {
+    "hotTrendCandidates": 3,
+    "hotTrendItems": 1
+  },
+  "items": [
+    {
+      "date": "2026-12-05",
+      "domain": "民生",
+      "title": "沈海高速福鼎隧道起火事故已致26人遇难",
+      "subtitle": "初步调查死亡人员主要为起火车辆后方大巴车上人员，国务院安委会已挂牌督办。",
+      "sourceName": "第一财经",
+      "sourceUrl": "https://www.yicai.com/brief/103469359.html",
+      "region": "domestic",
+      "priority": 1,
+      "generatedAt": "2026-12-05T07:32:53.479Z"
+    },
+    {
+      "date": "2026-12-05",
+      "domain": "民生",
+      "title": "养老“大账本”：1.25万亿元资金护航养老服务网",
+      "subtitle": "央视新闻报道聚焦养老服务资金保障与服务网络建设进展。",
+      "sourceName": "央视新闻",
+      "sourceUrl": "https://news.cctv.com/2026/12/05/ARTINft8x7dyC2rxnhnakP26261205.shtml",
+      "region": "domestic",
+      "priority": 2,
+      "generatedAt": "2026-12-05T07:32:53.479Z"
+    },
+    {
+      "date": "2026-12-05",
+      "domain": "民生",
+      "title": "中央气象台：中东部将有大范围雨雪天气",
+      "subtitle": "气象部门提示防范暴雨、暴雪和强对流天气对交通出行的影响。",
+      "sourceName": "中新网",
+      "sourceUrl": "https://www.chinanews.com.cn/sh/2026/12-05/10743307.shtml",
+      "region": "domestic",
+      "priority": 3,
+      "generatedAt": "2026-12-05T07:32:53.479Z"
+    },
+    {
+      "date": "2026-12-05",
+      "domain": "财经",
+      "title": "我国服务贸易与物流业保持较快增长",
+      "subtitle": "最新经济数据显示，我国服务贸易、物流业保持较快增长，经济稳中有进。",
+      "sourceName": "央视新闻",
+      "sourceUrl": "https://news.cctv.com/2026/12/05/ARTIdRWlodRv3DqHqLojpTgs261205.shtml",
+      "region": "domestic",
+      "priority": 4,
+      "generatedAt": "2026-12-05T07:32:53.479Z"
+    },
+    {
+      "date": "2026-12-05",
+      "domain": "财经",
+      "title": "我国工业环保装备出口增速高于外贸整体",
+      "subtitle": "全球绿色低碳转型带动需求，工业治污与海外降碳成为外贸新动能。",
+      "sourceName": "央视新闻",
+      "sourceUrl": "https://news.cctv.com/2026/12/05/ARTIJ3s1uG4uxpyrjRu08rX0261205.shtml",
+      "region": "domestic",
+      "priority": 5,
+      "generatedAt": "2026-12-05T07:32:53.479Z"
+    },
+    {
+      "date": "2026-12-05",
+      "domain": "财经",
+      "title": "内幕交易最新处罚标准公布",
+      "subtitle": "监管明确从重处罚情形，成交额超2000万元将被从重处罚。",
+      "sourceName": "第一财经",
+      "sourceUrl": "https://www.yicai.com/news/103468717.html",
+      "region": "domestic",
+      "priority": 6,
+      "generatedAt": "2026-12-05T07:32:53.479Z"
+    },
+    {
+      "date": "2026-12-05",
+      "domain": "民生",
+      "title": "多地密集出台生育支持政策",
+      "subtitle": "第一财经报道多地密集出台生育支持政策，相关配套措施受关注。",
+      "sourceName": "第一财经",
+      "sourceUrl": "https://www.yicai.com/news/103468817.html",
+      "region": "domestic",
+      "priority": 7,
+      "generatedAt": "2026-12-05T07:32:53.479Z"
+    },
+    {
+      "date": "2026-12-05",
+      "domain": "大模型",
+      "title": "上海市经信委调研张江人工智能小镇",
+      "subtitle": "实地了解张江人工智能小镇生态建设和入驻企业发展情况，加强企业服务。",
+      "sourceName": "第一财经",
+      "sourceUrl": "https://www.yicai.com/brief/103469366.html",
+      "region": "domestic",
+      "priority": 8,
+      "generatedAt": "2026-12-05T07:32:53.479Z"
+    },
+    {
+      "date": "2026-12-05",
+      "domain": "大模型",
+      "title": "DeepSeek明确高危领域达标模型将停止开源",
+      "subtitle": "公司披露系统性风险管理政策，模型进入L2及以上公开权重须经伦理委员会批准。",
+      "sourceName": "知乎热榜",
+      "sourceUrl": "https://www.zhihu.com/question/2112152076054688842",
+      "region": "domestic",
+      "priority": 9,
+      "generatedAt": "2026-12-05T07:32:53.479Z",
+      "sourceType": "hotTrend",
+      "trendPlatforms": [
+        "知乎热榜"
+      ],
+      "trendRank": 1
+    },
+    {
+      "date": "2026-12-05",
+      "domain": "其他",
+      "title": "国家文物局成功追索2套中国被盗青铜器",
+      "subtitle": "相关追索工作取得进展，被盗文物回归引发关注。",
+      "sourceName": "新华社",
+      "sourceUrl": "https://www.news.cn/politics/20261204/a00b415ff00a42198d76546e49339817/c.html",
+      "region": "domestic",
+      "priority": 10,
+      "generatedAt": "2026-12-05T07:32:53.479Z"
+    },
+    {
+      "date": "2026-12-05",
+      "domain": "国际",
+      "title": "欧盟拟对美国两家AI公司展开正式调查",
+      "subtitle": "据央视新闻援引美方消息，欧盟委员会计划启动调查，涉及Anthropic与OpenAI。",
+      "sourceName": "第一财经",
+      "sourceUrl": "https://www.yicai.com/brief/103469392.html",
+      "region": "international",
+      "priority": 11,
+      "generatedAt": "2026-12-05T07:32:53.479Z"
+    },
+    {
+      "date": "2026-12-05",
+      "domain": "大模型",
+      "title": "路透科技频道聚焦人工智能与科技产业动态",
+      "subtitle": "该页面汇集路透社科技与AI相关最新报道，具体内容以原文为准。",
+      "sourceName": "Reuters",
+      "sourceUrl": "https://www.reuters.com/technology/",
+      "region": "international",
+      "priority": 12,
+      "generatedAt": "2026-12-05T07:32:53.479Z"
+    },
+    {
+      "date": "2026-12-05",
+      "domain": "大模型",
+      "title": "TechCrunch人工智能频道汇总AI创业动态",
+      "subtitle": "该页面汇集TechCrunch人工智能分类最新报道，具体内容以原文为准。",
+      "sourceName": "TechCrunch AI",
+      "sourceUrl": "https://techcrunch.com/category/artificial-intelligence/",
+      "region": "international",
+      "priority": 13,
+      "generatedAt": "2026-12-05T07:32:53.479Z"
+    },
+    {
+      "date": "2026-12-05",
+      "domain": "大模型",
+      "title": "The Verge人工智能频道追踪AI产品动态",
+      "subtitle": "该页面汇集The Verge人工智能频道最新报道，具体内容以原文为准。",
+      "sourceName": "The Verge AI",
+      "sourceUrl": "https://www.theverge.com/ai-artificial-intelligence",
+      "region": "international",
+      "priority": 14,
+      "generatedAt": "2026-12-05T07:32:53.479Z"
+    },
+    {
+      "date": "2026-12-05",
+      "domain": "大模型",
+      "title": "OpenAI官方新闻页发布公司最新动态",
+      "subtitle": "该页面汇集OpenAI官方新闻与公告，具体内容以原文为准。",
+      "sourceName": "OpenAI Blog",
+      "sourceUrl": "https://openai.com/news/",
+      "region": "international",
+      "priority": 15,
+      "generatedAt": "2026-12-05T07:32:53.479Z"
+    }
+  ]
+}
