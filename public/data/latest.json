@@ -1,180 +1,180 @@
 {
-  "date": "2026-12-06",
-  "generatedAt": "2026-12-06T07:19:53.738Z",
+  "date": "2026-12-07",
+  "generatedAt": "2026-12-07T07:55:08.938Z",
   "meta": {
-    "hotTrendCandidates": 2,
+    "hotTrendCandidates": 6,
     "hotTrendItems": 1
   },
   "items": [
     {
-      "date": "2026-12-06",
-      "domain": "大模型",
-      "title": "DeepSeek撤下“划分开源AI门槛”声明，传闻称为法务误传",
-      "subtitle": "公司曾发布风险管理政策摘要，提及可能对最先进模型设置发布限制，相关文件随后从官网撤下。",
-      "sourceName": "知乎热榜",
-      "sourceUrl": "https://www.zhihu.com/question/2112565731204375932",
+      "date": "2026-12-07",
+      "domain": "财经",
+      "title": "中共中央政治局召开会议 分析研究2027年经济工作",
+      "subtitle": "会议还听取中央纪委国家监委工作汇报，研究部署2027年党风廉政建设和反腐败工作。",
+      "sourceName": "新华社",
+      "sourceUrl": "https://www.news.cn/politics/leaders/20261207/23bb94c77d7d4d9ab041722328efad32/c.html",
       "region": "domestic",
       "priority": 1,
-      "generatedAt": "2026-12-06T07:19:53.738Z",
-      "sourceType": "hotTrend",
-      "trendPlatforms": [
-        "知乎热榜"
-      ],
-      "trendRank": 11
+      "generatedAt": "2026-12-07T07:55:08.938Z"
     },
     {
-      "date": "2026-12-06",
-      "domain": "大模型",
-      "title": "国家知识产权局发布“人工智能+”脑机接口专利申请指引",
-      "subtitle": "指引旨在服务“人工智能+”战略性新兴产业和未来产业相关专利申请。",
-      "sourceName": "中新网",
-      "sourceUrl": "https://www.chinanews.com.cn/cj/2026/12-06/10743676.shtml",
+      "date": "2026-12-07",
+      "domain": "财经",
+      "title": "中共中央召开党外人士座谈会 征求经济工作意见建议",
+      "subtitle": "习近平总书记主持座谈会并发表重要讲话，就做好明年经济工作听取党外人士意见。",
+      "sourceName": "新华社",
+      "sourceUrl": "https://www.news.cn/politics/leaders/20261207/ee82b10e52b54f26948a8955e53299e2/c.html",
       "region": "domestic",
       "priority": 2,
-      "generatedAt": "2026-12-06T07:19:53.738Z"
+      "generatedAt": "2026-12-07T07:55:08.938Z"
     },
     {
-      "date": "2026-12-06",
+      "date": "2026-12-07",
       "domain": "财经",
-      "title": "日本央行计划将政策利率提高至1.5%左右",
-      "subtitle": "报道称日本央行已告知政府，将在12月17、18日会议上把政策利率从1.25%左右上调至1.5%左右。",
-      "sourceName": "第一财经",
-      "sourceUrl": "https://www.yicai.com/brief/103469663.html",
-      "region": "international",
+      "title": "A股收评：三大指数集体收跌 超3800只个股飘绿",
+      "subtitle": "当日市场普跌，中小盘与成长板块承压，投资者关注后续资金面与政策信号。",
+      "sourceName": "中新网",
+      "sourceUrl": "https://www.chinanews.com.cn/cj/2026/12-07/10744269.shtml",
+      "region": "domestic",
       "priority": 3,
-      "generatedAt": "2026-12-06T07:19:53.738Z"
+      "generatedAt": "2026-12-07T07:55:08.938Z"
     },
     {
-      "date": "2026-12-06",
-      "domain": "国际",
-      "title": "扎波罗热核电站确认恢复外部供电",
-      "subtitle": "俄方控制的核电站称“铁合金-1”号输电线路已投入运行，所有安全系统运行正常。",
-      "sourceName": "第一财经",
-      "sourceUrl": "https://www.yicai.com/brief/103469676.html",
-      "region": "international",
-      "priority": 4,
-      "generatedAt": "2026-12-06T07:19:53.738Z"
-    },
-    {
-      "date": "2026-12-06",
-      "domain": "财经",
-      "title": "进入12月各地企业开足马力赶制订单，外贸跑出“加速度”",
-      "subtitle": "央视报道称中国制造正跑出新的活力，企业加紧赶制订单。",
-      "sourceName": "央视新闻",
-      "sourceUrl": "https://news.cctv.com/2026/12/06/ARTILrCkRwnYlukKxMWUJauQ261206.shtml",
-      "region": "domestic",
-      "priority": 5,
-      "generatedAt": "2026-12-06T07:19:53.738Z"
-    },
-    {
-      "date": "2026-12-06",
-      "domain": "财经",
-      "title": "能源装备制造国家队推进核心技术国产化、自主化",
-      "subtitle": "报道称挑战已从单一赛道追赶转向多条战线持续加强原始创新和关键核心技术攻关。",
-      "sourceName": "央视新闻",
-      "sourceUrl": "https://news.cctv.com/2026/12/06/ARTIH8xcunmMR8X7GwjlMmQT261206.shtml",
-      "region": "domestic",
-      "priority": 6,
-      "generatedAt": "2026-12-06T07:19:53.738Z"
-    },
-    {
-      "date": "2026-12-06",
-      "domain": "互联网",
-      "title": "腾讯云将于12月8日调整混元3D 3.6及Texture积分档位",
-      "subtitle": "腾讯云发布通知，将在2026年12月8日0点对混元3D 3.6及混元3D Texture相关积分档位进行调整。",
-      "sourceName": "第一财经",
-      "sourceUrl": "https://www.yicai.com/brief/103469636.html",
-      "region": "domestic",
-      "priority": 7,
-      "generatedAt": "2026-12-06T07:19:53.738Z"
-    },
-    {
-      "date": "2026-12-06",
-      "domain": "汽车",
-      "title": "武汉“中国车谷”打造汽车产业物流体系",
-      "subtitle": "新华社报道称当地推进内畅外联、道通八方，完善汽车产业物流体系。",
-      "sourceName": "新华社",
-      "sourceUrl": "https://www.news.cn/photo/20261205/d8c88e97592b49cbb379668539a0c18e/c.html",
-      "region": "domestic",
-      "priority": 8,
-      "generatedAt": "2026-12-06T07:19:53.738Z"
-    },
-    {
-      "date": "2026-12-06",
-      "domain": "交通",
-      "title": "沈海高速福鼎段隧道事故伤者在医院接受治疗",
-      "subtitle": "新华社发布伤者治疗情况图片报道。",
-      "sourceName": "新华社",
-      "sourceUrl": "https://www.news.cn/photo/20261206/7c2c741a3b6b4263a8ec4ca4e40223b5/c.html",
-      "region": "domestic",
-      "priority": 9,
-      "generatedAt": "2026-12-06T07:19:53.738Z"
-    },
-    {
-      "date": "2026-12-06",
-      "domain": "汽车",
-      "title": "凯迪拉克称已对“虚假召回”诈骗行为取证并将追责",
-      "subtitle": "有不法分子冒用“上汽通用”“凯迪拉克”等名义向车主发送虚假召回短信。",
-      "sourceName": "第一财经",
-      "sourceUrl": "https://www.yicai.com/brief/103469641.html",
-      "region": "domestic",
-      "priority": 10,
-      "generatedAt": "2026-12-06T07:19:53.738Z"
-    },
-    {
-      "date": "2026-12-06",
-      "domain": "民生",
-      "title": "武汉武钢配套厂区依托过渡期用地政策转型科创文创空间",
-      "subtitle": "多方协同破除审批壁垒，为科创、文创产业预留发展空间。",
-      "sourceName": "央视新闻",
-      "sourceUrl": "https://news.cctv.com/2026/12/06/ARTIkidoVZ798Y9C7AIPqdy8261206.shtml",
-      "region": "domestic",
-      "priority": 11,
-      "generatedAt": "2026-12-06T07:19:53.738Z"
-    },
-    {
-      "date": "2026-12-06",
-      "domain": "民生",
-      "title": "我国首次明确节水载体认定标准",
-      "subtitle": "央视新闻报道称，我国首次明确节水载体认定标准。",
-      "sourceName": "央视新闻",
-      "sourceUrl": "https://tv.cctv.com/2026/12/06/VIDEgnNboGsqoyVHEa8xVD3p261206.shtml",
-      "region": "domestic",
-      "priority": 12,
-      "generatedAt": "2026-12-06T07:19:53.738Z"
-    },
-    {
-      "date": "2026-12-06",
+      "date": "2026-12-07",
       "domain": "大模型",
-      "title": "路透科技频道：全球AI与科技报道汇总",
-      "subtitle": "该频道汇集全球科技与AI报道，具体内容以页面更新为准。",
+      "title": "中国大模型调用量连续32周霸榜 DeepSeek拿下两项第一",
+      "subtitle": "调用量数据反映国内大模型应用活跃度，头部模型竞争格局持续受到关注。",
+      "sourceName": "第一财经",
+      "sourceUrl": "https://www.yicai.com/news/103470651.html",
+      "region": "domestic",
+      "priority": 4,
+      "generatedAt": "2026-12-07T07:55:08.938Z"
+    },
+    {
+      "date": "2026-12-07",
+      "domain": "国际",
+      "title": "路透社科技频道：当日AI与芯片产业报道入口",
+      "subtitle": "该频道首页当日更新，集中呈现全球人工智能、算力与半导体领域报道，具体以原站为准。",
       "sourceName": "Reuters",
       "sourceUrl": "https://www.reuters.com/technology/",
       "region": "international",
-      "priority": 13,
-      "generatedAt": "2026-12-06T07:19:53.738Z"
+      "priority": 5,
+      "generatedAt": "2026-12-07T07:55:08.938Z"
     },
     {
-      "date": "2026-12-06",
+      "date": "2026-12-07",
       "domain": "大模型",
-      "title": "The Verge AI频道：人工智能产品与公司动态",
-      "subtitle": "该频道汇集AI产品、公司及行业动态，具体内容以页面更新为准。",
+      "title": "The Verge AI频道：当日人工智能报道更新",
+      "subtitle": "该频道页当日更新，聚焦大模型产品与应用动向，具体报道内容以原站为准。",
       "sourceName": "The Verge AI",
       "sourceUrl": "https://www.theverge.com/ai-artificial-intelligence",
       "region": "international",
-      "priority": 14,
-      "generatedAt": "2026-12-06T07:19:53.738Z"
+      "priority": 6,
+      "generatedAt": "2026-12-07T07:55:08.938Z"
     },
     {
-      "date": "2026-12-06",
+      "date": "2026-12-07",
       "domain": "大模型",
-      "title": "TechCrunch AI频道：AI创投与产品报道",
-      "subtitle": "该频道汇集AI创投、产品及公司报道，具体内容以页面更新为准。",
+      "title": "TechCrunch AI频道：当日人工智能创投与产品动态",
+      "subtitle": "该频道页当日更新，覆盖AI创业融资与产品发布信息，具体报道内容以原站为准。",
       "sourceName": "TechCrunch AI",
       "sourceUrl": "https://techcrunch.com/category/artificial-intelligence/",
       "region": "international",
+      "priority": 7,
+      "generatedAt": "2026-12-07T07:55:08.938Z"
+    },
+    {
+      "date": "2026-12-07",
+      "domain": "大模型",
+      "title": "OpenAI官方博客：公司与模型动态更新页",
+      "subtitle": "官方新闻页当日更新，涉及模型与产品发布信息，具体内容以官方发布为准。",
+      "sourceName": "OpenAI Blog",
+      "sourceUrl": "https://openai.com/news/",
+      "region": "international",
+      "priority": 8,
+      "generatedAt": "2026-12-07T07:55:08.938Z"
+    },
+    {
+      "date": "2026-12-07",
+      "domain": "大模型",
+      "title": "Anthropic官方新闻页：模型与安全研究动态",
+      "subtitle": "官方新闻页当日更新，涉及模型能力与安全研究方向，具体内容以官方发布为准。",
+      "sourceName": "Anthropic News",
+      "sourceUrl": "https://www.anthropic.com/news",
+      "region": "international",
+      "priority": 9,
+      "generatedAt": "2026-12-07T07:55:08.938Z"
+    },
+    {
+      "date": "2026-12-07",
+      "domain": "汽车",
+      "title": "明年1月1日起 多项汽车新国标将强制执行",
+      "subtitle": "新标准落地将影响整车生产与供应链合规安排，车企需在过渡期内完成适配。",
+      "sourceName": "第一财经",
+      "sourceUrl": "https://www.yicai.com/news/103470505.html",
+      "region": "domestic",
+      "priority": 10,
+      "generatedAt": "2026-12-07T07:55:08.938Z"
+    },
+    {
+      "date": "2026-12-07",
+      "domain": "互联网",
+      "title": "AI包装的虚假理财平台如何给老年人步步设局",
+      "subtitle": "报道揭示以AI话术包装的理财骗局链路，提示老年群体与家庭加强风险识别。",
+      "sourceName": "中新网",
+      "sourceUrl": "https://www.chinanews.com.cn/sh/2026/12-07/10744263.shtml",
+      "region": "domestic",
+      "priority": 11,
+      "generatedAt": "2026-12-07T07:55:08.938Z"
+    },
+    {
+      "date": "2026-12-07",
+      "domain": "国际",
+      "title": "外交部回应英伟达重新评估在台湾地区部分产品出货",
+      "subtitle": "就有外媒报道的相关出货调整提问，外交部表示中方对美出口管制立场是一贯的。",
+      "sourceName": "中新网",
+      "sourceUrl": "https://www.chinanews.com.cn/gn/2026/12-07/10744276.shtml",
+      "region": "domestic",
+      "priority": 12,
+      "generatedAt": "2026-12-07T07:55:08.938Z"
+    },
+    {
+      "date": "2026-12-07",
+      "domain": "民生",
+      "title": "税务总局：个人折价出售闲置物品无需缴纳个税",
+      "subtitle": "税务部门就个人二手物品交易涉税问题作出说明，回应公众日常关切。",
+      "sourceName": "央视新闻",
+      "sourceUrl": "https://tv.cctv.com/2026/12/07/VIDErNda7RXk9R1ET6vkIgZ4261207.shtml",
+      "region": "domestic",
+      "priority": 13,
+      "generatedAt": "2026-12-07T07:55:08.938Z"
+    },
+    {
+      "date": "2026-12-07",
+      "domain": "数码",
+      "title": "小米总裁卢伟冰：手机价格还会继续上涨",
+      "subtitle": "其表示这一轮内存涨价远未结束；此前红米多款产品已调价，小米18Fold全版本上涨1000元。",
+      "sourceName": "百度热搜",
+      "sourceUrl": "https://www.baidu.com/s?wd=%E5%B0%8F%E7%B1%B3%E6%80%BB%E8%A3%81%EF%BC%9A%E6%89%8B%E6%9C%BA%E8%BF%98%E4%BC%9A%E7%BB%A7%E7%BB%AD%E6%B6%A8%E4%BB%B7&sa=fyb_news&rsv_dl=fyb_news",
+      "region": "domestic",
+      "priority": 14,
+      "generatedAt": "2026-12-07T07:55:08.938Z",
+      "sourceType": "hotTrend",
+      "trendPlatforms": [
+        "百度热搜"
+      ],
+      "trendRank": 29
+    },
+    {
+      "date": "2026-12-07",
+      "domain": "其他",
+      "title": "我国发布首个重复使用运载火箭标准体系",
+      "subtitle": "标准体系建设将为可重复使用火箭的研制、试验与产业化提供统一规范支撑。",
+      "sourceName": "央视新闻",
+      "sourceUrl": "https://tv.cctv.com/2026/12/07/VIDEsa1D91uVAGtnaDg3xQS9261207.shtml",
+      "region": "domestic",
       "priority": 15,
-      "generatedAt": "2026-12-06T07:19:53.738Z"
+      "generatedAt": "2026-12-07T07:55:08.938Z"
     }
   ]
 }
