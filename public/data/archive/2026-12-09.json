@@ -1,0 +1,180 @@
+{
+  "date": "2026-12-09",
+  "generatedAt": "2026-12-09T11:07:22.271Z",
+  "meta": {
+    "hotTrendCandidates": 7,
+    "hotTrendItems": 1
+  },
+  "items": [
+    {
+      "date": "2026-12-09",
+      "domain": "财经",
+      "title": "前11个月我国货物贸易进出口总值49.8万亿元",
+      "subtitle": "同比增长20.8%，高技术产品出口增长超四成，外贸提质升级。",
+      "sourceName": "央视新闻",
+      "sourceUrl": "https://jingji.cctv.com/2026/12/09/ARTIyKPdHcxWkpGaUpQwLvNK261209.shtml",
+      "region": "domestic",
+      "priority": 1,
+      "generatedAt": "2026-12-09T11:07:22.271Z"
+    },
+    {
+      "date": "2026-12-09",
+      "domain": "财经",
+      "title": "明年经济工作为何锚定“稳”字？",
+      "subtitle": "中央政治局会议分析研究2027年经济工作，强调扩大内需与就业优先。",
+      "sourceName": "央视新闻",
+      "sourceUrl": "https://news.cctv.com/2026/12/09/ARTIg641B1GrBOHChJI14tgn261209.shtml",
+      "region": "domestic",
+      "priority": 2,
+      "generatedAt": "2026-12-09T11:07:22.271Z"
+    },
+    {
+      "date": "2026-12-09",
+      "domain": "交通",
+      "title": "中欧班列（西安）前10个月回程数量超过去程",
+      "subtitle": "折射中国与欧洲物流往来更活跃，班列向进出口双向畅通发展。",
+      "sourceName": "央视新闻",
+      "sourceUrl": "https://news.cctv.com/2026/12/09/ARTIZ4Waaij33AW3xd7Tj8bq261209.shtml",
+      "region": "domestic",
+      "priority": 3,
+      "generatedAt": "2026-12-09T11:07:22.271Z"
+    },
+    {
+      "date": "2026-12-09",
+      "domain": "财经",
+      "title": "全球算力需求旺 我国变压器出口大幅增长",
+      "subtitle": "央视报道全球算力需求旺盛，我国变压器出口大幅增长。",
+      "sourceName": "央视新闻",
+      "sourceUrl": "https://tv.cctv.com/2026/12/09/VIDE1ijdgbwBBpRbkAV5XcDm261209.shtml",
+      "region": "domestic",
+      "priority": 4,
+      "generatedAt": "2026-12-09T11:07:22.271Z"
+    },
+    {
+      "date": "2026-12-09",
+      "domain": "民生",
+      "title": "新版消防产品CCC认证实施规则发布",
+      "subtitle": "消防产品CCC认证实施规则更新，涉及产品准入与质量监管。",
+      "sourceName": "央视新闻",
+      "sourceUrl": "https://tv.cctv.com/2026/12/09/VIDEJgjvitbM7AX0NzYQnhCD261209.shtml",
+      "region": "domestic",
+      "priority": 5,
+      "generatedAt": "2026-12-09T11:07:22.271Z"
+    },
+    {
+      "date": "2026-12-09",
+      "domain": "民生",
+      "title": "全国生育保险参保达2.6亿人",
+      "subtitle": "216个统筹区将灵活就业人员纳入生育保险。",
+      "sourceName": "中新网",
+      "sourceUrl": "https://www.chinanews.com.cn/gn/2026/12-09/10745674.shtml",
+      "region": "domestic",
+      "priority": 6,
+      "generatedAt": "2026-12-09T11:07:22.271Z"
+    },
+    {
+      "date": "2026-12-09",
+      "domain": "交通",
+      "title": "宜涪高铁大山隧道贯通 沿江高铁最难段加速攻坚",
+      "subtitle": "沿江高铁建设取得节点进展，“最难段”施工加速推进。",
+      "sourceName": "中新网",
+      "sourceUrl": "https://www.chinanews.com.cn/gn/2026/12-09/10745690.shtml",
+      "region": "domestic",
+      "priority": 7,
+      "generatedAt": "2026-12-09T11:07:22.271Z"
+    },
+    {
+      "date": "2026-12-09",
+      "domain": "互联网",
+      "title": "商务部等8部门印发数字贸易重点领域指导目录",
+      "subtitle": "八部门联合印发通知，发布数字贸易重点领域指导目录。",
+      "sourceName": "第一财经",
+      "sourceUrl": "https://www.yicai.com/brief/103475203.html",
+      "region": "domestic",
+      "priority": 8,
+      "generatedAt": "2026-12-09T11:07:22.271Z"
+    },
+    {
+      "date": "2026-12-09",
+      "domain": "财经",
+      "title": "11月CPI温和上涨 PPI同比涨幅回落",
+      "subtitle": "最新物价数据发布，CPI与PPI走势受到关注。",
+      "sourceName": "第一财经",
+      "sourceUrl": "https://www.yicai.com/news/103474457.html",
+      "region": "domestic",
+      "priority": 9,
+      "generatedAt": "2026-12-09T11:07:22.271Z"
+    },
+    {
+      "date": "2026-12-09",
+      "domain": "汽车",
+      "title": "台积电、三星暂停部分大陆客户先进制程车规芯片项目",
+      "subtitle": "供应链人士称，受影响项目包括在研芯片及流片、封装或测试阶段产品。",
+      "sourceName": "知乎热榜",
+      "sourceUrl": "https://www.zhihu.com/question/2113639528821019280",
+      "region": "domestic",
+      "priority": 10,
+      "generatedAt": "2026-12-09T11:07:22.271Z",
+      "sourceType": "hotTrend",
+      "trendPlatforms": [
+        "知乎热榜"
+      ],
+      "trendRank": 6
+    },
+    {
+      "date": "2026-12-09",
+      "domain": "国际",
+      "title": "路透社科技频道：全球科技与AI产业动态",
+      "subtitle": "路透社科技板块汇集全球科技公司、AI与互联网产业报道。",
+      "sourceName": "Reuters",
+      "sourceUrl": "https://www.reuters.com/technology/",
+      "region": "international",
+      "priority": 11,
+      "generatedAt": "2026-12-09T11:07:22.271Z"
+    },
+    {
+      "date": "2026-12-09",
+      "domain": "大模型",
+      "title": "The Verge AI频道：人工智能前沿动态",
+      "subtitle": "关注AI产品、模型与应用的最新进展与行业变化。",
+      "sourceName": "The Verge AI",
+      "sourceUrl": "https://www.theverge.com/ai-artificial-intelligence",
+      "region": "international",
+      "priority": 12,
+      "generatedAt": "2026-12-09T11:07:22.271Z"
+    },
+    {
+      "date": "2026-12-09",
+      "domain": "大模型",
+      "title": "TechCrunch AI频道：人工智能创投与产业动态",
+      "subtitle": "聚焦AI创业公司、融资、产品发布与产业动态。",
+      "sourceName": "TechCrunch AI",
+      "sourceUrl": "https://techcrunch.com/category/artificial-intelligence/",
+      "region": "international",
+      "priority": 13,
+      "generatedAt": "2026-12-09T11:07:22.271Z"
+    },
+    {
+      "date": "2026-12-09",
+      "domain": "大模型",
+      "title": "Anthropic新闻页：模型安全与公司动态",
+      "subtitle": "Anthropic官方新闻页面发布模型、安全与公司相关动态。",
+      "sourceName": "Anthropic News",
+      "sourceUrl": "https://www.anthropic.com/news",
+      "region": "international",
+      "priority": 14,
+      "generatedAt": "2026-12-09T11:07:22.271Z"
+    },
+    {
+      "date": "2026-12-09",
+      "domain": "财经",
+      "title": "日本第三季度GDP按年率计算萎缩0.8%",
+      "subtitle": "日本三季度经济出现萎缩，GDP按年率计算下降0.8%。",
+      "sourceName": "央视新闻",
+      "sourceUrl": "https://tv.cctv.com/2026/12/09/VIDExlsUQ7RdamgwkYSxpO1W261209.shtml",
+      "region": "international",
+      "priority": 15,
+      "generatedAt": "2026-12-09T11:07:22.271Z"
+    }
+  ]
+}
