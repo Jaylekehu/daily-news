@@ -1,180 +1,175 @@
 {
-  "date": "2026-12-09",
-  "generatedAt": "2026-12-09T11:07:22.271Z",
+  "date": "2026-12-10",
+  "generatedAt": "2026-12-10T14:18:37.562Z",
   "meta": {
-    "hotTrendCandidates": 7,
-    "hotTrendItems": 1
+    "hotTrendCandidates": 0,
+    "hotTrendItems": 0
   },
   "items": [
     {
-      "date": "2026-12-09",
+      "date": "2026-12-10",
       "domain": "财经",
-      "title": "前11个月我国货物贸易进出口总值49.8万亿元",
-      "subtitle": "同比增长20.8%，高技术产品出口增长超四成，外贸提质升级。",
-      "sourceName": "央视新闻",
-      "sourceUrl": "https://jingji.cctv.com/2026/12/09/ARTIyKPdHcxWkpGaUpQwLvNK261209.shtml",
+      "title": "中央经济工作会议在北京举行 习近平发表重要讲话",
+      "subtitle": "会议总结2026年经济工作，分析当前经济形势，部署2027年经济工作。",
+      "sourceName": "新华社",
+      "sourceUrl": "https://www.news.cn/politics/leaders/20261210/42d1d25494a24ccd9e37e8e6ffc1f057/c.html",
       "region": "domestic",
       "priority": 1,
-      "generatedAt": "2026-12-09T11:07:22.271Z"
+      "generatedAt": "2026-12-10T14:18:37.562Z"
     },
     {
-      "date": "2026-12-09",
+      "date": "2026-12-10",
       "domain": "财经",
-      "title": "明年经济工作为何锚定“稳”字？",
-      "subtitle": "中央政治局会议分析研究2027年经济工作，强调扩大内需与就业优先。",
+      "title": "浙江统一招投标交易平台上线：26套系统整合为1个平台",
+      "subtitle": "全省新招标项目统一平台交易，此前省市县26套系统规则不一、数据不通。",
       "sourceName": "央视新闻",
-      "sourceUrl": "https://news.cctv.com/2026/12/09/ARTIg641B1GrBOHChJI14tgn261209.shtml",
+      "sourceUrl": "https://news.cctv.com/2026/12/10/ARTI6cbQxNWr14SEhFZ4PyGz261210.shtml",
       "region": "domestic",
       "priority": 2,
-      "generatedAt": "2026-12-09T11:07:22.271Z"
+      "generatedAt": "2026-12-10T14:18:37.562Z"
     },
     {
-      "date": "2026-12-09",
-      "domain": "交通",
-      "title": "中欧班列（西安）前10个月回程数量超过去程",
-      "subtitle": "折射中国与欧洲物流往来更活跃，班列向进出口双向畅通发展。",
+      "date": "2026-12-10",
+      "domain": "财经",
+      "title": "全球市场承压 中国能源安全底气从哪来？",
+      "subtitle": "中东地缘冲突升级、霍尔木兹海峡航运受阻，全球超四分之一海运原油流通受阻。",
       "sourceName": "央视新闻",
-      "sourceUrl": "https://news.cctv.com/2026/12/09/ARTIZ4Waaij33AW3xd7Tj8bq261209.shtml",
+      "sourceUrl": "https://news.cctv.com/2026/12/10/ARTINGykPi7lq8bWAaTwzRwC261210.shtml",
       "region": "domestic",
       "priority": 3,
-      "generatedAt": "2026-12-09T11:07:22.271Z"
+      "generatedAt": "2026-12-10T14:18:37.562Z"
     },
     {
-      "date": "2026-12-09",
-      "domain": "财经",
-      "title": "全球算力需求旺 我国变压器出口大幅增长",
-      "subtitle": "央视报道全球算力需求旺盛，我国变压器出口大幅增长。",
+      "date": "2026-12-10",
+      "domain": "互联网",
+      "title": "2026消费焕新：AI创造消费新场景",
+      "subtitle": "《扩大消费“十五五”规划》提出深入推进“人工智能+消费”，培育新业态新模式。",
       "sourceName": "央视新闻",
-      "sourceUrl": "https://tv.cctv.com/2026/12/09/VIDE1ijdgbwBBpRbkAV5XcDm261209.shtml",
+      "sourceUrl": "https://news.cctv.com/2026/12/10/ARTIzaIEW0fwti2UV5fyoEPL261210.shtml",
       "region": "domestic",
       "priority": 4,
-      "generatedAt": "2026-12-09T11:07:22.271Z"
+      "generatedAt": "2026-12-10T14:18:37.562Z"
     },
     {
-      "date": "2026-12-09",
+      "date": "2026-12-10",
       "domain": "民生",
-      "title": "新版消防产品CCC认证实施规则发布",
-      "subtitle": "消防产品CCC认证实施规则更新，涉及产品准入与质量监管。",
+      "title": "全国基本医保参保人数连续两年增长",
+      "subtitle": "央视新闻报道全国基本医保参保人数连续两年增长。",
       "sourceName": "央视新闻",
-      "sourceUrl": "https://tv.cctv.com/2026/12/09/VIDEJgjvitbM7AX0NzYQnhCD261209.shtml",
+      "sourceUrl": "https://tv.cctv.com/2026/12/10/VIDEywnR8hOUQBEmwM23Khrr261210.shtml",
       "region": "domestic",
       "priority": 5,
-      "generatedAt": "2026-12-09T11:07:22.271Z"
+      "generatedAt": "2026-12-10T14:18:37.562Z"
     },
     {
-      "date": "2026-12-09",
-      "domain": "民生",
-      "title": "全国生育保险参保达2.6亿人",
-      "subtitle": "216个统筹区将灵活就业人员纳入生育保险。",
-      "sourceName": "中新网",
-      "sourceUrl": "https://www.chinanews.com.cn/gn/2026/12-09/10745674.shtml",
+      "date": "2026-12-10",
+      "domain": "其他",
+      "title": "我国成功发射遥感五十六号22-27星",
+      "subtitle": "新华社报道我国成功发射遥感五十六号22-27星。",
+      "sourceName": "新华社",
+      "sourceUrl": "https://www.news.cn/politics/20261210/990a8808f5a74075b09755e357da084f/c.html",
       "region": "domestic",
       "priority": 6,
-      "generatedAt": "2026-12-09T11:07:22.271Z"
+      "generatedAt": "2026-12-10T14:18:37.562Z"
     },
     {
-      "date": "2026-12-09",
+      "date": "2026-12-10",
       "domain": "交通",
-      "title": "宜涪高铁大山隧道贯通 沿江高铁最难段加速攻坚",
-      "subtitle": "沿江高铁建设取得节点进展，“最难段”施工加速推进。",
-      "sourceName": "中新网",
-      "sourceUrl": "https://www.chinanews.com.cn/gn/2026/12-09/10745690.shtml",
+      "title": "世界最大直径高铁盾构机“领航号”贯通穿越长江隧道",
+      "subtitle": "世界最大直径高铁盾构机“领航号”完成穿越长江隧道贯通。",
+      "sourceName": "新华社",
+      "sourceUrl": "https://www.news.cn/tech/20261210/d7a42e7f1195448ebf374f7ce37baa28/c.html",
       "region": "domestic",
       "priority": 7,
-      "generatedAt": "2026-12-09T11:07:22.271Z"
+      "generatedAt": "2026-12-10T14:18:37.562Z"
     },
     {
-      "date": "2026-12-09",
-      "domain": "互联网",
-      "title": "商务部等8部门印发数字贸易重点领域指导目录",
-      "subtitle": "八部门联合印发通知，发布数字贸易重点领域指导目录。",
-      "sourceName": "第一财经",
-      "sourceUrl": "https://www.yicai.com/brief/103475203.html",
+      "date": "2026-12-10",
+      "domain": "交通",
+      "title": "上海港扩容提质 小洋山北作业区西Ⅰ段投产运营",
+      "subtitle": "小洋山北作业区西Ⅰ段投产运营，上海港扩容提质。",
+      "sourceName": "新华社",
+      "sourceUrl": "https://www.news.cn/fortune/20261210/e2e1bfd7c8244432925361c5bb180ff5/c.html",
       "region": "domestic",
       "priority": 8,
-      "generatedAt": "2026-12-09T11:07:22.271Z"
+      "generatedAt": "2026-12-10T14:18:37.562Z"
     },
     {
-      "date": "2026-12-09",
+      "date": "2026-12-10",
       "domain": "财经",
-      "title": "11月CPI温和上涨 PPI同比涨幅回落",
-      "subtitle": "最新物价数据发布，CPI与PPI走势受到关注。",
-      "sourceName": "第一财经",
-      "sourceUrl": "https://www.yicai.com/news/103474457.html",
+      "title": "渤海首个千亿方气田二期开发项目完成全部平台安装",
+      "subtitle": "渤海首个千亿方气田二期开发项目完成全部平台安装。",
+      "sourceName": "新华社",
+      "sourceUrl": "https://www.news.cn/local/20261210/cb40b6d9805f4092aa956b5be026053d/c.html",
       "region": "domestic",
       "priority": 9,
-      "generatedAt": "2026-12-09T11:07:22.271Z"
+      "generatedAt": "2026-12-10T14:18:37.562Z"
     },
     {
-      "date": "2026-12-09",
+      "date": "2026-12-10",
       "domain": "汽车",
-      "title": "台积电、三星暂停部分大陆客户先进制程车规芯片项目",
-      "subtitle": "供应链人士称，受影响项目包括在研芯片及流片、封装或测试阶段产品。",
-      "sourceName": "知乎热榜",
-      "sourceUrl": "https://www.zhihu.com/question/2113639528821019280",
+      "title": "今年纯电车销量超过燃油车了",
+      "subtitle": "第一财经报道，今年纯电车销量超过燃油车。",
+      "sourceName": "第一财经",
+      "sourceUrl": "https://www.yicai.com/news/103476833.html",
       "region": "domestic",
       "priority": 10,
-      "generatedAt": "2026-12-09T11:07:22.271Z",
-      "sourceType": "hotTrend",
-      "trendPlatforms": [
-        "知乎热榜"
-      ],
-      "trendRank": 6
+      "generatedAt": "2026-12-10T14:18:37.562Z"
     },
     {
-      "date": "2026-12-09",
+      "date": "2026-12-10",
       "domain": "国际",
-      "title": "路透社科技频道：全球科技与AI产业动态",
-      "subtitle": "路透社科技板块汇集全球科技公司、AI与互联网产业报道。",
-      "sourceName": "Reuters",
-      "sourceUrl": "https://www.reuters.com/technology/",
+      "title": "德国选择党候选人西格蒙德当选萨安州州长",
+      "subtitle": "德国萨安州州长选举结果公布，选择党候选人西格蒙德当选。",
+      "sourceName": "央视新闻",
+      "sourceUrl": "https://tv.cctv.com/2026/12/10/VIDEKdz6guYvRPYZgVAPEj6K261210.shtml",
       "region": "international",
       "priority": 11,
-      "generatedAt": "2026-12-09T11:07:22.271Z"
+      "generatedAt": "2026-12-10T14:18:37.562Z"
     },
     {
-      "date": "2026-12-09",
-      "domain": "大模型",
-      "title": "The Verge AI频道：人工智能前沿动态",
-      "subtitle": "关注AI产品、模型与应用的最新进展与行业变化。",
-      "sourceName": "The Verge AI",
-      "sourceUrl": "https://www.theverge.com/ai-artificial-intelligence",
+      "date": "2026-12-10",
+      "domain": "财经",
+      "title": "美联储年内二次加息落定，金价“V型”震荡后怎么走？",
+      "subtitle": "美联储年内第二次加息落地，金价出现“V型”震荡。",
+      "sourceName": "第一财经",
+      "sourceUrl": "https://www.yicai.com/news/103477010.html",
       "region": "international",
       "priority": 12,
-      "generatedAt": "2026-12-09T11:07:22.271Z"
+      "generatedAt": "2026-12-10T14:18:37.562Z"
     },
     {
-      "date": "2026-12-09",
+      "date": "2026-12-10",
       "domain": "大模型",
-      "title": "TechCrunch AI频道：人工智能创投与产业动态",
-      "subtitle": "聚焦AI创业公司、融资、产品发布与产业动态。",
-      "sourceName": "TechCrunch AI",
-      "sourceUrl": "https://techcrunch.com/category/artificial-intelligence/",
+      "title": "投资者索赔，英伟达面临8起新诉讼",
+      "subtitle": "投资者提起索赔，英伟达面临8起新诉讼。",
+      "sourceName": "第一财经",
+      "sourceUrl": "https://www.yicai.com/news/103476122.html",
       "region": "international",
       "priority": 13,
-      "generatedAt": "2026-12-09T11:07:22.271Z"
+      "generatedAt": "2026-12-10T14:18:37.562Z"
     },
     {
-      "date": "2026-12-09",
+      "date": "2026-12-10",
       "domain": "大模型",
-      "title": "Anthropic新闻页：模型安全与公司动态",
-      "subtitle": "Anthropic官方新闻页面发布模型、安全与公司相关动态。",
+      "title": "OpenAI 官方新闻页：模型与产品动态入口",
+      "subtitle": "候选来源为 OpenAI 新闻页，日报标注来源入口，具体内容以官方发布为准。",
+      "sourceName": "OpenAI Blog",
+      "sourceUrl": "https://openai.com/news/",
+      "region": "international",
+      "priority": 14,
+      "generatedAt": "2026-12-10T14:18:37.562Z"
+    },
+    {
+      "date": "2026-12-10",
+      "domain": "大模型",
+      "title": "Anthropic 官方新闻页：模型与安全动态入口",
+      "subtitle": "候选来源为 Anthropic 新闻页，日报标注来源入口，具体内容以官方发布为准。",
       "sourceName": "Anthropic News",
       "sourceUrl": "https://www.anthropic.com/news",
       "region": "international",
-      "priority": 14,
-      "generatedAt": "2026-12-09T11:07:22.271Z"
-    },
-    {
-      "date": "2026-12-09",
-      "domain": "财经",
-      "title": "日本第三季度GDP按年率计算萎缩0.8%",
-      "subtitle": "日本三季度经济出现萎缩，GDP按年率计算下降0.8%。",
-      "sourceName": "央视新闻",
-      "sourceUrl": "https://tv.cctv.com/2026/12/09/VIDExlsUQ7RdamgwkYSxpO1W261209.shtml",
-      "region": "international",
       "priority": 15,
-      "generatedAt": "2026-12-09T11:07:22.271Z"
+      "generatedAt": "2026-12-10T14:18:37.562Z"
     }
   ]
 }
