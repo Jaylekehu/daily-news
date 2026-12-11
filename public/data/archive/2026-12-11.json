@@ -1,0 +1,175 @@
+{
+  "date": "2026-12-11",
+  "generatedAt": "2026-12-11T14:55:30.709Z",
+  "meta": {
+    "hotTrendCandidates": 0,
+    "hotTrendItems": 0
+  },
+  "items": [
+    {
+      "date": "2026-12-11",
+      "domain": "财经",
+      "title": "中央经济工作会议部署2027年经济工作",
+      "subtitle": "会议强调坚持稳中求进，把扩大内需战略和就业优先战略摆在突出位置，加力稳就业、稳企业、稳市场、稳预期。",
+      "sourceName": "央视新闻",
+      "sourceUrl": "https://jingji.cctv.com/2026/12/11/ARTIjpEbUgk9gKf2n9m4MMSH261211.shtml",
+      "region": "domestic",
+      "priority": 1,
+      "generatedAt": "2026-12-11T14:55:30.709Z"
+    },
+    {
+      "date": "2026-12-11",
+      "domain": "国际",
+      "title": "习近平将于12月13日至16日赴美出席G20峰会",
+      "subtitle": "应美国总统特朗普邀请，国家主席习近平将赴迈阿密出席二十国集团领导人第二十一次峰会，外交部介绍有关安排。",
+      "sourceName": "新华社",
+      "sourceUrl": "https://www.news.cn/politics/leaders/20261211/0177afb1898b404f80e84c5b00a24174/c.html",
+      "region": "domestic",
+      "priority": 2,
+      "generatedAt": "2026-12-11T14:55:30.709Z"
+    },
+    {
+      "date": "2026-12-11",
+      "domain": "大模型",
+      "title": "英伟达从芯片供应商转向“算力房东”",
+      "subtitle": "第一财经报道其“只租不卖”模式，并分析这一变化对算力供给与产业链的影响。",
+      "sourceName": "第一财经",
+      "sourceUrl": "https://www.yicai.com/news/103479226.html",
+      "region": "domestic",
+      "priority": 3,
+      "generatedAt": "2026-12-11T14:55:30.709Z"
+    },
+    {
+      "date": "2026-12-11",
+      "domain": "民生",
+      "title": "我国首个饮用水水源地水质国标发布",
+      "subtitle": "生态环境部与市场监管总局联合发布《饮用水水源地水环境质量标准》，首次针对饮用水水源功能单独制定。",
+      "sourceName": "央视新闻",
+      "sourceUrl": "https://news.cctv.com/2026/12/11/ARTIgNkArsmhbpSTjpc91PWW261211.shtml",
+      "region": "domestic",
+      "priority": 4,
+      "generatedAt": "2026-12-11T14:55:30.709Z"
+    },
+    {
+      "date": "2026-12-11",
+      "domain": "汽车",
+      "title": "我国汽车1至11月出口量首次突破千万辆",
+      "subtitle": "央视新闻报道，今年前11个月我国汽车出口量首次突破千万辆。",
+      "sourceName": "央视新闻",
+      "sourceUrl": "https://tv.cctv.com/2026/12/11/VIDEceYfllTWvlK3bRFkNUXm261211.shtml",
+      "region": "domestic",
+      "priority": 5,
+      "generatedAt": "2026-12-11T14:55:30.709Z"
+    },
+    {
+      "date": "2026-12-11",
+      "domain": "民生",
+      "title": "2026年全国粮食单产首次突破400公斤",
+      "subtitle": "新华社报道，今年全国粮食单产首次突破400公斤。",
+      "sourceName": "新华社",
+      "sourceUrl": "https://www.news.cn/fortune/20261211/3540e4588fec4aacaac9445dfa4f1b95/c.html",
+      "region": "domestic",
+      "priority": 6,
+      "generatedAt": "2026-12-11T14:55:30.709Z"
+    },
+    {
+      "date": "2026-12-11",
+      "domain": "其他",
+      "title": "我国成功发射高分七号02星 太空“3D相机”上新",
+      "subtitle": "该星成为中国立体测绘卫星星座新成员，太空“3D相机”能力随之升级。",
+      "sourceName": "新华社",
+      "sourceUrl": "https://www.news.cn/tech/20261211/2572a3a4b5de402995f0c047ac54a37e/c.html",
+      "region": "domestic",
+      "priority": 7,
+      "generatedAt": "2026-12-11T14:55:30.709Z"
+    },
+    {
+      "date": "2026-12-11",
+      "domain": "交通",
+      "title": "国产大飞机承运旅客首次突破千万人次",
+      "subtitle": "第一财经报道国产大飞机承运旅客首破千万，并梳理产业链国产化进展。",
+      "sourceName": "第一财经",
+      "sourceUrl": "https://www.yicai.com/news/103479225.html",
+      "region": "domestic",
+      "priority": 8,
+      "generatedAt": "2026-12-11T14:55:30.709Z"
+    },
+    {
+      "date": "2026-12-11",
+      "domain": "大模型",
+      "title": "清华教授薛澜：人类的好奇与探索不可替代",
+      "subtitle": "在中新网视频节目中，薛澜就“AI抢饭碗是否必然”作出回应。",
+      "sourceName": "中新网",
+      "sourceUrl": "https://www.chinanews.com.cn/sh/shipin/cns-d/2026/12-11/news1077609.shtml",
+      "region": "domestic",
+      "priority": 9,
+      "generatedAt": "2026-12-11T14:55:30.709Z"
+    },
+    {
+      "date": "2026-12-11",
+      "domain": "互联网",
+      "title": "中国电商物流指数连续四个月环比上升",
+      "subtitle": "央视新闻报道，中国电商物流指数已连续四个月环比上升。",
+      "sourceName": "央视新闻",
+      "sourceUrl": "https://tv.cctv.com/2026/12/11/VIDEG9fbROR3r6EnqisWQfOa261211.shtml",
+      "region": "domestic",
+      "priority": 10,
+      "generatedAt": "2026-12-11T14:55:30.709Z"
+    },
+    {
+      "date": "2026-12-11",
+      "domain": "国际",
+      "title": "路透社科技频道：AI与芯片报道持续更新",
+      "subtitle": "该频道汇总人工智能、半导体与全球科技产业报道，可作为国际AI动态的跟踪入口。",
+      "sourceName": "Reuters",
+      "sourceUrl": "https://www.reuters.com/technology/",
+      "region": "international",
+      "priority": 11,
+      "generatedAt": "2026-12-11T14:55:30.709Z"
+    },
+    {
+      "date": "2026-12-11",
+      "domain": "国际",
+      "title": "美联社科技频道：全球科技与AI新闻汇总",
+      "subtitle": "该栏目汇集人工智能、平台公司与科技政策报道，持续更新国际科技新闻。",
+      "sourceName": "AP Technology",
+      "sourceUrl": "https://apnews.com/hub/technology",
+      "region": "international",
+      "priority": 12,
+      "generatedAt": "2026-12-11T14:55:30.709Z"
+    },
+    {
+      "date": "2026-12-11",
+      "domain": "大模型",
+      "title": "The Verge AI频道：模型与产品动态追踪",
+      "subtitle": "该栏目聚焦大模型产品、AI应用与行业竞争的最新报道。",
+      "sourceName": "The Verge AI",
+      "sourceUrl": "https://www.theverge.com/ai-artificial-intelligence",
+      "region": "international",
+      "priority": 13,
+      "generatedAt": "2026-12-11T14:55:30.709Z"
+    },
+    {
+      "date": "2026-12-11",
+      "domain": "大模型",
+      "title": "TechCrunch AI：AI创投与创业公司动态",
+      "subtitle": "该分类持续报道AI初创融资、产品发布与商业模式变化。",
+      "sourceName": "TechCrunch AI",
+      "sourceUrl": "https://techcrunch.com/category/artificial-intelligence/",
+      "region": "international",
+      "priority": 14,
+      "generatedAt": "2026-12-11T14:55:30.709Z"
+    },
+    {
+      "date": "2026-12-11",
+      "domain": "大模型",
+      "title": "OpenAI官方博客：模型发布与研究更新",
+      "subtitle": "该新闻页面发布模型、产品与研究进展的官方信息，是追踪其技术路线的一手来源。",
+      "sourceName": "OpenAI Blog",
+      "sourceUrl": "https://openai.com/news/",
+      "region": "international",
+      "priority": 15,
+      "generatedAt": "2026-12-11T14:55:30.709Z"
+    }
+  ]
+}
