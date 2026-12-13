@@ -1,180 +1,192 @@
 {
-  "date": "2026-12-12",
-  "generatedAt": "2026-12-12T14:42:03.014Z",
+  "date": "2026-12-13",
+  "generatedAt": "2026-12-13T13:14:23.444Z",
   "meta": {
-    "hotTrendCandidates": 1,
-    "hotTrendItems": 1
+    "hotTrendCandidates": 6,
+    "hotTrendItems": 3
   },
   "items": [
     {
-      "date": "2026-12-12",
-      "domain": "民生",
-      "title": "2026年全国粮食产量连续三年稳定在1.4万亿斤以上",
-      "subtitle": "国家统计局12月11日发布全年粮食生产数据，2026年我国粮食生产实现增产丰收。",
+      "date": "2026-12-13",
+      "domain": "财经",
+      "title": "中央经济工作会议定调2027年经济工作",
+      "subtitle": "会议部署培育和激发内需潜力，提出优化消费品以旧换新政策，并对稳就业、促进资本市场平稳健康发展作出部署。",
       "sourceName": "央视新闻",
-      "sourceUrl": "https://news.cctv.com/2026/12/12/ARTIPmJC5LWnPrA32nyW7MU4261212.shtml",
+      "sourceUrl": "https://news.cctv.com/2026/12/13/ARTIz4BRSbJOz5vQxwXLSZV3261213.shtml",
       "region": "domestic",
       "priority": 1,
-      "generatedAt": "2026-12-12T14:42:03.014Z"
+      "generatedAt": "2026-12-13T13:14:23.444Z"
     },
     {
-      "date": "2026-12-12",
-      "domain": "汽车",
-      "title": "前11个月我国汽车出口1030.3万辆，年出口首次突破千万辆",
-      "subtitle": "中国汽车工业协会数据显示，新能源汽车正改写全球汽车市场格局，成为制造业转型升级的标志性赛道。",
-      "sourceName": "央视新闻",
-      "sourceUrl": "https://news.cctv.com/2026/12/12/ARTINW7IEJia0FBWbe8aYBKQ261212.shtml",
+      "date": "2026-12-13",
+      "domain": "民生",
+      "title": "中央定调2027年继续“国补” 专家建议扩围至服务消费",
+      "subtitle": "截至今年11月30日，2026年“国补”带动相关商品销售超2.2万亿元、惠及超2.85亿人次，专家认为补贴范围或向家政、养老、文旅延伸。",
+      "sourceName": "知乎热榜",
+      "sourceUrl": "https://www.zhihu.com/question/2114450159992160268",
       "region": "domestic",
       "priority": 2,
-      "generatedAt": "2026-12-12T14:42:03.014Z"
+      "generatedAt": "2026-12-13T13:14:23.444Z",
+      "sourceType": "hotTrend",
+      "trendPlatforms": [
+        "知乎热榜",
+        "百度热搜"
+      ],
+      "trendRank": 5
     },
     {
-      "date": "2026-12-12",
-      "domain": "民生",
-      "title": "23项食品安全新国标发布",
-      "subtitle": "国家卫生健康委会同市场监管总局12月11日发布23项食品安全国家标准及修改单，涵盖污染物、食品产品、添加剂、检验方法等领域。",
-      "sourceName": "央视新闻",
-      "sourceUrl": "https://news.cctv.com/2026/12/12/ARTIHn2cq7ItvbDiF9aVEpF8261212.shtml",
-      "region": "domestic",
-      "priority": 3,
-      "generatedAt": "2026-12-12T14:42:03.014Z"
-    },
-    {
-      "date": "2026-12-12",
+      "date": "2026-12-13",
       "domain": "大模型",
-      "title": "华为：昇腾发货量突破百万，未来五年有望十倍增长",
-      "subtitle": "第一财经报道，华为最新发文披露昇腾发货规模，并给出未来五年的增长预期。",
+      "title": "华为：昇腾发货量突破百万 未来五年有望十倍增长",
+      "subtitle": "华为最新发文披露昇腾产品发货规模，并给出未来五年的增长预期。",
       "sourceName": "第一财经",
       "sourceUrl": "https://www.yicai.com/news/103479632.html",
       "region": "domestic",
-      "priority": 4,
-      "generatedAt": "2026-12-12T14:42:03.014Z"
+      "priority": 3,
+      "generatedAt": "2026-12-13T13:14:23.444Z"
     },
     {
-      "date": "2026-12-12",
+      "date": "2026-12-13",
+      "domain": "民生",
+      "title": "医保支付标准将落地：同通用名同标准、超基准线个人承担",
+      "subtitle": "国家医保局明确用5年实现集采药医保支付标准落地，实行定额报销，不再为高价药多付费。",
+      "sourceName": "百度热搜",
+      "sourceUrl": "https://www.baidu.com/s?wd=%E5%8C%BB%E4%BF%9D%E4%B8%8D%E5%86%8D%E4%B8%BA%E4%BB%B7%E9%AB%98%E8%8D%AF%E5%A4%9A%E4%BB%98%E8%B4%B9&sa=fyb_news&rsv_dl=fyb_news",
+      "region": "domestic",
+      "priority": 4,
+      "generatedAt": "2026-12-13T13:14:23.444Z",
+      "sourceType": "hotTrend",
+      "trendPlatforms": [
+        "百度热搜",
+        "微博热搜"
+      ],
+      "trendRank": 4
+    },
+    {
+      "date": "2026-12-13",
       "domain": "大模型",
-      "title": "ArtificialAnalysis榜单中国大模型全部跌出前十",
-      "subtitle": "知乎热榜讨论称，截至12月8日榜单前十由Anthropic、OpenAI和Google包揽，中美模型能力与成本差距拉大。",
+      "title": "OpenAI公开12篇数学研究手稿 涉及ABC猜想等难题",
+      "subtitle": "手稿与LaTeX源码已在官方仓库发布，与Anthropic此前宣布的证明形成对照，其正确性仍待数学界独立审查。",
       "sourceName": "知乎热榜",
-      "sourceUrl": "https://www.zhihu.com/question/2113740144238923884",
+      "sourceUrl": "https://www.zhihu.com/question/2115266573271421948",
       "region": "domestic",
       "priority": 5,
-      "generatedAt": "2026-12-12T14:42:03.014Z",
+      "generatedAt": "2026-12-13T13:14:23.444Z",
       "sourceType": "hotTrend",
       "trendPlatforms": [
         "知乎热榜"
       ],
-      "trendRank": 25
+      "trendRank": 20
     },
     {
-      "date": "2026-12-12",
-      "domain": "财经",
-      "title": "中央经济工作会议释放多重政策信号",
-      "subtitle": "新华社报道，会议对明年经济工作作出部署，明确需要把握的重大问题与重点任务。",
-      "sourceName": "新华社",
-      "sourceUrl": "https://www.news.cn/fortune/20261212/d3ad01836f864b639402fb28cc7004d2/c.html",
+      "date": "2026-12-13",
+      "domain": "民生",
+      "title": "我国开展个人医保云建设试点",
+      "subtitle": "央视新闻报道，我国启动个人医保云建设试点工作。",
+      "sourceName": "央视新闻",
+      "sourceUrl": "https://tv.cctv.com/2026/12/13/VIDEEVGa5IYcwzeDjEvB7FKa261213.shtml",
       "region": "domestic",
       "priority": 6,
-      "generatedAt": "2026-12-12T14:42:03.014Z"
+      "generatedAt": "2026-12-13T13:14:23.444Z"
     },
     {
-      "date": "2026-12-12",
-      "domain": "民生",
-      "title": "国家医保局明确支持医保个账购买商业保险",
-      "subtitle": "第一财经报道，医保个人账户资金有了新用途，可用于购买商业保险。",
-      "sourceName": "第一财经",
-      "sourceUrl": "https://www.yicai.com/news/103479633.html",
+      "date": "2026-12-13",
+      "domain": "交通",
+      "title": "太锡铁路河北段开始铺轨施工",
+      "subtitle": "央视新闻报道，太锡铁路河北段进入铺轨施工阶段。",
+      "sourceName": "央视新闻",
+      "sourceUrl": "https://tv.cctv.com/2026/12/13/VIDEVdJ8wasmzwNGcOjShxvx261213.shtml",
       "region": "domestic",
       "priority": 7,
-      "generatedAt": "2026-12-12T14:42:03.014Z"
+      "generatedAt": "2026-12-13T13:14:23.444Z"
     },
     {
-      "date": "2026-12-12",
-      "domain": "交通",
-      "title": "受雨雪冰冻天气影响，长三角铁路部分线路列车临时停运",
-      "subtitle": "中国铁路上海局表示，未来10天中东部有大范围雨雪冰冻，为确保运输和旅客出行安全采取停运措施。",
-      "sourceName": "第一财经",
-      "sourceUrl": "https://www.yicai.com/brief/103479873.html",
+      "date": "2026-12-13",
+      "domain": "财经",
+      "title": "汽车出口、海上风电持续领跑 数据折射经济新动能",
+      "subtitle": "中新网报道称，汽车出口与海上风电等领域表现突出，成为观察经济新动能的一组数据切口。",
+      "sourceName": "中新网",
+      "sourceUrl": "https://www.chinanews.com.cn/cj/2026/12-13/10747984.shtml",
       "region": "domestic",
       "priority": 8,
-      "generatedAt": "2026-12-12T14:42:03.014Z"
+      "generatedAt": "2026-12-13T13:14:23.444Z"
     },
     {
-      "date": "2026-12-12",
-      "domain": "互联网",
-      "title": "中国机器人行业年会举办，业内共话具身智能“向实”跃迁",
-      "subtitle": "中新网报道，行业代表围绕具身智能的技术落地与产业化路径展开讨论。",
-      "sourceName": "中新网",
-      "sourceUrl": "https://www.chinanews.com.cn/cj/shipin/cns/2026/12-12/news1077670.shtml",
+      "date": "2026-12-13",
+      "domain": "其他",
+      "title": "珠海航展设“一展三区” 空天海陆全域联动展示",
+      "subtitle": "航展中心主展区、莲洲无人装备展示区、高栏港海上装备展示区共同组成全域联动展示体系。",
+      "sourceName": "央视新闻",
+      "sourceUrl": "https://news.cctv.com/2026/12/13/ARTIkD33OOdmYxUz7prxosoC261213.shtml",
       "region": "domestic",
       "priority": 9,
-      "generatedAt": "2026-12-12T14:42:03.014Z"
+      "generatedAt": "2026-12-13T13:14:23.444Z"
     },
     {
-      "date": "2026-12-12",
-      "domain": "互联网",
-      "title": "中国脑机接口技术从“练功能”转向神经重症领域",
-      "subtitle": "中新网报道，相关技术应用重心正从功能训练转向为神经重症患者抢时间。",
-      "sourceName": "中新网",
-      "sourceUrl": "https://www.chinanews.com.cn/sh/shipin/cns/2026/12-12/news1077674.shtml",
-      "region": "domestic",
-      "priority": 10,
-      "generatedAt": "2026-12-12T14:42:03.014Z"
-    },
-    {
-      "date": "2026-12-12",
+      "date": "2026-12-13",
       "domain": "大模型",
-      "title": "OpenAI据悉寻求最早于2027年初IPO",
-      "subtitle": "第一财经AI进化速递同时提到，马斯克预计未来两至三年AI智能体Token消耗量将达人类用户的1000倍。",
-      "sourceName": "第一财经",
-      "sourceUrl": "https://www.yicai.com/brief/103479854.html",
-      "region": "international",
-      "priority": 11,
-      "generatedAt": "2026-12-12T14:42:03.014Z"
-    },
-    {
-      "date": "2026-12-12",
-      "domain": "大模型",
-      "title": "英伟达只租不卖，从芯片供应商变身“算力房东”",
-      "subtitle": "第一财经分析称，英伟达以租赁方式提供芯片，商业模式从售卖硬件转向按需出租算力。",
-      "sourceName": "第一财经",
-      "sourceUrl": "https://www.yicai.com/news/103479226.html",
-      "region": "international",
-      "priority": 12,
-      "generatedAt": "2026-12-12T14:42:03.014Z"
-    },
-    {
-      "date": "2026-12-12",
-      "domain": "大模型",
-      "title": "路透科技：人工智能与半导体产业报道入口",
-      "subtitle": "路透科技频道持续跟踪全球AI、芯片等领域动态，本条来源为频道首页，具体报道以原文为准。",
+      "title": "路透科技：AI、算力与芯片报道聚合页",
+      "subtitle": "路透科技频道的AI相关报道入口，涵盖算力、芯片等议题，具体报道内容以原链接为准。",
       "sourceName": "Reuters",
       "sourceUrl": "https://www.reuters.com/technology/",
       "region": "international",
-      "priority": 13,
-      "generatedAt": "2026-12-12T14:42:03.014Z"
+      "priority": 10,
+      "generatedAt": "2026-12-13T13:14:23.444Z"
     },
     {
-      "date": "2026-12-12",
+      "date": "2026-12-13",
       "domain": "大模型",
-      "title": "TechCrunch AI频道：聚焦人工智能创业与模型进展",
-      "subtitle": "该频道汇总AI初创公司融资、产品发布与行业动态，本条来源为频道首页，具体报道以原文为准。",
+      "title": "TechCrunch AI频道：人工智能创业与产品报道聚合",
+      "subtitle": "该频道汇集TechCrunch对AI创业公司、模型产品与融资动态的报道，具体内容以原链接为准。",
       "sourceName": "TechCrunch AI",
       "sourceUrl": "https://techcrunch.com/category/artificial-intelligence/",
       "region": "international",
-      "priority": 14,
-      "generatedAt": "2026-12-12T14:42:03.014Z"
+      "priority": 11,
+      "generatedAt": "2026-12-13T13:14:23.444Z"
     },
     {
-      "date": "2026-12-12",
-      "domain": "国际",
-      "title": "塞尔维亚军工厂爆炸已致11人死亡，14名中国公民留院治疗",
-      "subtitle": "据央视新闻，中国驻塞尔维亚大使馆12日通报，贝尔格莱德郊区巴里奇军工厂爆炸事故波及中国公民。",
-      "sourceName": "第一财经",
-      "sourceUrl": "https://www.yicai.com/brief/103479838.html",
+      "date": "2026-12-13",
+      "domain": "大模型",
+      "title": "The Verge AI频道：人工智能产品与行业动态聚合",
+      "subtitle": "该频道集中呈现The Verge对AI产品、平台与行业动向的报道，具体内容以原链接为准。",
+      "sourceName": "The Verge AI",
+      "sourceUrl": "https://www.theverge.com/ai-artificial-intelligence",
       "region": "international",
+      "priority": 12,
+      "generatedAt": "2026-12-13T13:14:23.444Z"
+    },
+    {
+      "date": "2026-12-13",
+      "domain": "大模型",
+      "title": "OpenAI官方新闻页：模型与研究动态发布入口",
+      "subtitle": "OpenAI官网新闻栏目，为其模型发布与研究进展的官方信息出口，具体内容以原链接为准。",
+      "sourceName": "OpenAI Blog",
+      "sourceUrl": "https://openai.com/news/",
+      "region": "international",
+      "priority": 13,
+      "generatedAt": "2026-12-13T13:14:23.444Z"
+    },
+    {
+      "date": "2026-12-13",
+      "domain": "国际",
+      "title": "以色列新任外长称未来几年内不会建立巴勒斯坦国",
+      "subtitle": "据央视新闻，以色列新任外交部长拉皮德在职务交接仪式上表示，安全条件不具备可行性。",
+      "sourceName": "第一财经",
+      "sourceUrl": "https://www.yicai.com/brief/103480132.html",
+      "region": "international",
+      "priority": 14,
+      "generatedAt": "2026-12-13T13:14:23.444Z"
+    },
+    {
+      "date": "2026-12-13",
+      "domain": "交通",
+      "title": "新场景新业态 北方冰雪游持续升温",
+      "subtitle": "来自央视新闻的当日候选新闻，详情以原始报道为准。",
+      "sourceName": "央视新闻",
+      "sourceUrl": "https://news.cctv.com/2026/12/13/ARTIS7JY1QhVL3qgDYQHtVEP261213.shtml",
+      "region": "domestic",
       "priority": 15,
-      "generatedAt": "2026-12-12T14:42:03.014Z"
+      "generatedAt": "2026-12-13T13:14:23.444Z"
     }
   ]
 }
