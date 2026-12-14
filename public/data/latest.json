@@ -1,192 +1,175 @@
 {
-  "date": "2026-12-13",
-  "generatedAt": "2026-12-13T13:14:23.444Z",
+  "date": "2026-12-14",
+  "generatedAt": "2026-12-14T13:54:13.078Z",
   "meta": {
-    "hotTrendCandidates": 6,
-    "hotTrendItems": 3
+    "hotTrendCandidates": 0,
+    "hotTrendItems": 0
   },
   "items": [
     {
-      "date": "2026-12-13",
-      "domain": "财经",
-      "title": "中央经济工作会议定调2027年经济工作",
-      "subtitle": "会议部署培育和激发内需潜力，提出优化消费品以旧换新政策，并对稳就业、促进资本市场平稳健康发展作出部署。",
-      "sourceName": "央视新闻",
-      "sourceUrl": "https://news.cctv.com/2026/12/13/ARTIz4BRSbJOz5vQxwXLSZV3261213.shtml",
+      "date": "2026-12-14",
+      "domain": "民生",
+      "title": "甘肃会宁5.8级地震已致60人遇难 142名伤员获救治",
+      "subtitle": "地震造成甘肃60人遇难，共救治伤员142人；这是当日突发灾害的主要进展。",
+      "sourceName": "中新网",
+      "sourceUrl": "https://www.chinanews.com.cn/sh/2026/12-14/10748646.shtml",
       "region": "domestic",
       "priority": 1,
-      "generatedAt": "2026-12-13T13:14:23.444Z"
+      "generatedAt": "2026-12-14T13:54:13.078Z"
     },
     {
-      "date": "2026-12-13",
-      "domain": "民生",
-      "title": "中央定调2027年继续“国补” 专家建议扩围至服务消费",
-      "subtitle": "截至今年11月30日，2026年“国补”带动相关商品销售超2.2万亿元、惠及超2.85亿人次，专家认为补贴范围或向家政、养老、文旅延伸。",
-      "sourceName": "知乎热榜",
-      "sourceUrl": "https://www.zhihu.com/question/2114450159992160268",
+      "date": "2026-12-14",
+      "domain": "财经",
+      "title": "发改委：2026年“六张网”等建设投资规模超7万亿元",
+      "subtitle": "国家发展改革委初步估算，相关重点领域建设成为“十五五”开局稳投资的重要抓手。",
+      "sourceName": "央视新闻",
+      "sourceUrl": "https://news.cctv.com/2026/12/14/ARTIteAiTgUuJydNuuTpVrJK261214.shtml",
       "region": "domestic",
       "priority": 2,
-      "generatedAt": "2026-12-13T13:14:23.444Z",
-      "sourceType": "hotTrend",
-      "trendPlatforms": [
-        "知乎热榜",
-        "百度热搜"
-      ],
-      "trendRank": 5
+      "generatedAt": "2026-12-14T13:54:13.078Z"
     },
     {
-      "date": "2026-12-13",
+      "date": "2026-12-14",
       "domain": "大模型",
-      "title": "华为：昇腾发货量突破百万 未来五年有望十倍增长",
-      "subtitle": "华为最新发文披露昇腾产品发货规模，并给出未来五年的增长预期。",
-      "sourceName": "第一财经",
-      "sourceUrl": "https://www.yicai.com/news/103479632.html",
+      "title": "我国加速推进人工智能赋能科学研究",
+      "subtitle": "在强化顶层部署、统筹研发力量和拓展科研场景的基础上，人工智能正推动科研范式转变。",
+      "sourceName": "央视新闻",
+      "sourceUrl": "https://news.cctv.com/2026/12/14/ARTICMzeDHnul4obFn9IJ8wM261214.shtml",
       "region": "domestic",
       "priority": 3,
-      "generatedAt": "2026-12-13T13:14:23.444Z"
+      "generatedAt": "2026-12-14T13:54:13.078Z"
     },
     {
-      "date": "2026-12-13",
-      "domain": "民生",
-      "title": "医保支付标准将落地：同通用名同标准、超基准线个人承担",
-      "subtitle": "国家医保局明确用5年实现集采药医保支付标准落地，实行定额报销，不再为高价药多付费。",
-      "sourceName": "百度热搜",
-      "sourceUrl": "https://www.baidu.com/s?wd=%E5%8C%BB%E4%BF%9D%E4%B8%8D%E5%86%8D%E4%B8%BA%E4%BB%B7%E9%AB%98%E8%8D%AF%E5%A4%9A%E4%BB%98%E8%B4%B9&sa=fyb_news&rsv_dl=fyb_news",
+      "date": "2026-12-14",
+      "domain": "互联网",
+      "title": "我国成功发射卫星互联网低轨31组卫星",
+      "subtitle": "卫星互联网低轨卫星组网继续推进，本批为第31组卫星。",
+      "sourceName": "新华社",
+      "sourceUrl": "https://www.news.cn/tech/20261214/858fb0c8d5aa4c5f93de8ee94a015e25/c.html",
       "region": "domestic",
       "priority": 4,
-      "generatedAt": "2026-12-13T13:14:23.444Z",
-      "sourceType": "hotTrend",
-      "trendPlatforms": [
-        "百度热搜",
-        "微博热搜"
-      ],
-      "trendRank": 4
+      "generatedAt": "2026-12-14T13:54:13.078Z"
     },
     {
-      "date": "2026-12-13",
+      "date": "2026-12-14",
       "domain": "大模型",
-      "title": "OpenAI公开12篇数学研究手稿 涉及ABC猜想等难题",
-      "subtitle": "手稿与LaTeX源码已在官方仓库发布，与Anthropic此前宣布的证明形成对照，其正确性仍待数学界独立审查。",
-      "sourceName": "知乎热榜",
-      "sourceUrl": "https://www.zhihu.com/question/2115266573271421948",
+      "title": "DeepSeek更新V4.1 Flash模型",
+      "subtitle": "第一财经AI进化速递称，该模型通过英伟达和昇腾950DT联合训练。",
+      "sourceName": "第一财经",
+      "sourceUrl": "https://www.yicai.com/brief/103481885.html",
       "region": "domestic",
       "priority": 5,
-      "generatedAt": "2026-12-13T13:14:23.444Z",
-      "sourceType": "hotTrend",
-      "trendPlatforms": [
-        "知乎热榜"
-      ],
-      "trendRank": 20
+      "generatedAt": "2026-12-14T13:54:13.078Z"
     },
     {
-      "date": "2026-12-13",
-      "domain": "民生",
-      "title": "我国开展个人医保云建设试点",
-      "subtitle": "央视新闻报道，我国启动个人医保云建设试点工作。",
-      "sourceName": "央视新闻",
-      "sourceUrl": "https://tv.cctv.com/2026/12/13/VIDEEVGa5IYcwzeDjEvB7FKa261213.shtml",
+      "date": "2026-12-14",
+      "domain": "财经",
+      "title": "AI冲击就业显现 中央部署“有效应对”之策",
+      "subtitle": "第一财经报道关注人工智能对就业的影响，并梳理中央层面的应对部署。",
+      "sourceName": "第一财经",
+      "sourceUrl": "https://www.yicai.com/news/103480169.html",
       "region": "domestic",
       "priority": 6,
-      "generatedAt": "2026-12-13T13:14:23.444Z"
+      "generatedAt": "2026-12-14T13:54:13.078Z"
     },
     {
-      "date": "2026-12-13",
-      "domain": "交通",
-      "title": "太锡铁路河北段开始铺轨施工",
-      "subtitle": "央视新闻报道，太锡铁路河北段进入铺轨施工阶段。",
-      "sourceName": "央视新闻",
-      "sourceUrl": "https://tv.cctv.com/2026/12/13/VIDEVdJ8wasmzwNGcOjShxvx261213.shtml",
+      "date": "2026-12-14",
+      "domain": "财经",
+      "title": "商务部回应美对量子、半导体领域物项实施出口管制",
+      "subtitle": "美东时间12月11日，美方在《联邦纪事》发布新规，对量子、半导体领域4类物项新增出口管制。",
+      "sourceName": "中新网",
+      "sourceUrl": "https://www.chinanews.com.cn/cj/2026/12-14/10748641.shtml",
       "region": "domestic",
       "priority": 7,
-      "generatedAt": "2026-12-13T13:14:23.444Z"
+      "generatedAt": "2026-12-14T13:54:13.078Z"
     },
     {
-      "date": "2026-12-13",
-      "domain": "财经",
-      "title": "汽车出口、海上风电持续领跑 数据折射经济新动能",
-      "subtitle": "中新网报道称，汽车出口与海上风电等领域表现突出，成为观察经济新动能的一组数据切口。",
-      "sourceName": "中新网",
-      "sourceUrl": "https://www.chinanews.com.cn/cj/2026/12-13/10747984.shtml",
+      "date": "2026-12-14",
+      "domain": "数码",
+      "title": "人形机器人走进家庭，还要跨过哪些技术门槛？",
+      "subtitle": "新华社报道聚焦人形机器人进入家庭场景仍需突破的技术门槛。",
+      "sourceName": "新华社",
+      "sourceUrl": "https://www.news.cn/tech/20261214/7ae6b5dfc42446f1bbccc0a655a4f429/c.html",
       "region": "domestic",
       "priority": 8,
-      "generatedAt": "2026-12-13T13:14:23.444Z"
+      "generatedAt": "2026-12-14T13:54:13.078Z"
     },
     {
-      "date": "2026-12-13",
-      "domain": "其他",
-      "title": "珠海航展设“一展三区” 空天海陆全域联动展示",
-      "subtitle": "航展中心主展区、莲洲无人装备展示区、高栏港海上装备展示区共同组成全域联动展示体系。",
-      "sourceName": "央视新闻",
-      "sourceUrl": "https://news.cctv.com/2026/12/13/ARTIkD33OOdmYxUz7prxosoC261213.shtml",
+      "date": "2026-12-14",
+      "domain": "财经",
+      "title": "中国证监会：进一步健全用好稳市机制",
+      "subtitle": "证监会就资本市场稳市机制表示，将进一步健全并加以运用。",
+      "sourceName": "中新网",
+      "sourceUrl": "https://www.chinanews.com.cn/cj/2026/12-14/10748640.shtml",
       "region": "domestic",
       "priority": 9,
-      "generatedAt": "2026-12-13T13:14:23.444Z"
+      "generatedAt": "2026-12-14T13:54:13.078Z"
     },
     {
-      "date": "2026-12-13",
-      "domain": "大模型",
-      "title": "路透科技：AI、算力与芯片报道聚合页",
-      "subtitle": "路透科技频道的AI相关报道入口，涵盖算力、芯片等议题，具体报道内容以原链接为准。",
+      "date": "2026-12-14",
+      "domain": "交通",
+      "title": "国铁广州局将实施新列车运行图 山东高铁直达香港",
+      "subtitle": "新列车运行图实施后，山东方向高铁将实现直达香港。",
+      "sourceName": "中新网",
+      "sourceUrl": "https://www.chinanews.com.cn/dwq/2026/12-14/10748650.shtml",
+      "region": "domestic",
+      "priority": 10,
+      "generatedAt": "2026-12-14T13:54:13.078Z"
+    },
+    {
+      "date": "2026-12-14",
+      "domain": "国际",
+      "title": "路透科技：人工智能与算力芯片报道持续更新",
+      "subtitle": "路透社科技频道页面汇总当日AI、大模型、算力与芯片相关报道，具体内容以原文为准。",
       "sourceName": "Reuters",
       "sourceUrl": "https://www.reuters.com/technology/",
       "region": "international",
-      "priority": 10,
-      "generatedAt": "2026-12-13T13:14:23.444Z"
-    },
-    {
-      "date": "2026-12-13",
-      "domain": "大模型",
-      "title": "TechCrunch AI频道：人工智能创业与产品报道聚合",
-      "subtitle": "该频道汇集TechCrunch对AI创业公司、模型产品与融资动态的报道，具体内容以原链接为准。",
-      "sourceName": "TechCrunch AI",
-      "sourceUrl": "https://techcrunch.com/category/artificial-intelligence/",
-      "region": "international",
       "priority": 11,
-      "generatedAt": "2026-12-13T13:14:23.444Z"
+      "generatedAt": "2026-12-14T13:54:13.078Z"
     },
     {
-      "date": "2026-12-13",
-      "domain": "大模型",
-      "title": "The Verge AI频道：人工智能产品与行业动态聚合",
-      "subtitle": "该频道集中呈现The Verge对AI产品、平台与行业动向的报道，具体内容以原链接为准。",
+      "date": "2026-12-14",
+      "domain": "国际",
+      "title": "美联社科技：AI与芯片领域最新报道",
+      "subtitle": "美联社科技频道汇集当日人工智能与半导体行业报道，具体内容以原文为准。",
+      "sourceName": "AP Technology",
+      "sourceUrl": "https://apnews.com/hub/technology",
+      "region": "international",
+      "priority": 12,
+      "generatedAt": "2026-12-14T13:54:13.078Z"
+    },
+    {
+      "date": "2026-12-14",
+      "domain": "国际",
+      "title": "The Verge AI频道：大模型与AI产品动态",
+      "subtitle": "The Verge人工智能频道持续报道大模型产品、应用与行业动向，具体内容以原文为准。",
       "sourceName": "The Verge AI",
       "sourceUrl": "https://www.theverge.com/ai-artificial-intelligence",
       "region": "international",
-      "priority": 12,
-      "generatedAt": "2026-12-13T13:14:23.444Z"
+      "priority": 13,
+      "generatedAt": "2026-12-14T13:54:13.078Z"
     },
     {
-      "date": "2026-12-13",
+      "date": "2026-12-14",
+      "domain": "国际",
+      "title": "TechCrunch AI：人工智能创业与融资动态",
+      "subtitle": "TechCrunch人工智能栏目追踪AI创业公司、模型发布与投融资动向，具体内容以原文为准。",
+      "sourceName": "TechCrunch AI",
+      "sourceUrl": "https://techcrunch.com/category/artificial-intelligence/",
+      "region": "international",
+      "priority": 14,
+      "generatedAt": "2026-12-14T13:54:13.078Z"
+    },
+    {
+      "date": "2026-12-14",
       "domain": "大模型",
-      "title": "OpenAI官方新闻页：模型与研究动态发布入口",
-      "subtitle": "OpenAI官网新闻栏目，为其模型发布与研究进展的官方信息出口，具体内容以原链接为准。",
+      "title": "OpenAI官方页面汇总模型发布与安全公告",
+      "subtitle": "OpenAI新闻页面汇总模型发布、产品更新与安全政策公告，具体内容以原文为准。",
       "sourceName": "OpenAI Blog",
       "sourceUrl": "https://openai.com/news/",
       "region": "international",
-      "priority": 13,
-      "generatedAt": "2026-12-13T13:14:23.444Z"
-    },
-    {
-      "date": "2026-12-13",
-      "domain": "国际",
-      "title": "以色列新任外长称未来几年内不会建立巴勒斯坦国",
-      "subtitle": "据央视新闻，以色列新任外交部长拉皮德在职务交接仪式上表示，安全条件不具备可行性。",
-      "sourceName": "第一财经",
-      "sourceUrl": "https://www.yicai.com/brief/103480132.html",
-      "region": "international",
-      "priority": 14,
-      "generatedAt": "2026-12-13T13:14:23.444Z"
-    },
-    {
-      "date": "2026-12-13",
-      "domain": "交通",
-      "title": "新场景新业态 北方冰雪游持续升温",
-      "subtitle": "来自央视新闻的当日候选新闻，详情以原始报道为准。",
-      "sourceName": "央视新闻",
-      "sourceUrl": "https://news.cctv.com/2026/12/13/ARTIS7JY1QhVL3qgDYQHtVEP261213.shtml",
-      "region": "domestic",
       "priority": 15,
-      "generatedAt": "2026-12-13T13:14:23.444Z"
+      "generatedAt": "2026-12-14T13:54:13.078Z"
     }
   ]
 }
