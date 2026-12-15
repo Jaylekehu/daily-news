@@ -1,175 +1,175 @@
 {
-  "date": "2026-12-14",
-  "generatedAt": "2026-12-14T13:54:13.078Z",
+  "date": "2026-12-16",
+  "generatedAt": "2026-12-15T19:27:29.418Z",
   "meta": {
     "hotTrendCandidates": 0,
     "hotTrendItems": 0
   },
   "items": [
     {
-      "date": "2026-12-14",
+      "date": "2026-12-16",
       "domain": "民生",
-      "title": "甘肃会宁5.8级地震已致60人遇难 142名伤员获救治",
-      "subtitle": "地震造成甘肃60人遇难，共救治伤员142人；这是当日突发灾害的主要进展。",
-      "sourceName": "中新网",
-      "sourceUrl": "https://www.chinanews.com.cn/sh/2026/12-14/10748646.shtml",
+      "title": "会宁5.8级地震抢险救援工作加紧进行",
+      "subtitle": "地震发生后，人员搜救、伤员救治、群众安置等工作全力展开，保障灾区群众基本生活和温暖过冬。",
+      "sourceName": "央视新闻",
+      "sourceUrl": "https://news.cctv.com/2026/12/15/ARTIhGVBIfQej77Hs6FFerOV261215.shtml",
       "region": "domestic",
       "priority": 1,
-      "generatedAt": "2026-12-14T13:54:13.078Z"
+      "generatedAt": "2026-12-15T19:27:29.418Z"
     },
     {
-      "date": "2026-12-14",
+      "date": "2026-12-16",
       "domain": "财经",
-      "title": "发改委：2026年“六张网”等建设投资规模超7万亿元",
-      "subtitle": "国家发展改革委初步估算，相关重点领域建设成为“十五五”开局稳投资的重要抓手。",
+      "title": "加快构建房地产发展新模式 买房还贷开发有何新变化",
+      "subtitle": "自8月28日相关新政发布以来，各地加快制定实施细则，推动新模式平稳落地。",
       "sourceName": "央视新闻",
-      "sourceUrl": "https://news.cctv.com/2026/12/14/ARTIteAiTgUuJydNuuTpVrJK261214.shtml",
+      "sourceUrl": "https://jingji.cctv.com/2026/12/15/ARTICzhPY7GdrB8klF4kg8PJ261214.shtml",
       "region": "domestic",
       "priority": 2,
-      "generatedAt": "2026-12-14T13:54:13.078Z"
+      "generatedAt": "2026-12-15T19:27:29.418Z"
     },
     {
-      "date": "2026-12-14",
-      "domain": "大模型",
-      "title": "我国加速推进人工智能赋能科学研究",
-      "subtitle": "在强化顶层部署、统筹研发力量和拓展科研场景的基础上，人工智能正推动科研范式转变。",
-      "sourceName": "央视新闻",
-      "sourceUrl": "https://news.cctv.com/2026/12/14/ARTICMzeDHnul4obFn9IJ8wM261214.shtml",
+      "date": "2026-12-16",
+      "domain": "国际",
+      "title": "习近平出席二十国集团领导人第二十一次峰会并发表重要讲话",
+      "subtitle": "在迈阿密峰会第一阶段会议就“增长和去监管”议题发表讲话，阐释中国主张。",
+      "sourceName": "新华社",
+      "sourceUrl": "https://www.news.cn/politics/leaders/20261215/8eafb5f7856349d089dce6e9f36090f4/c.html",
       "region": "domestic",
       "priority": 3,
-      "generatedAt": "2026-12-14T13:54:13.078Z"
+      "generatedAt": "2026-12-15T19:27:29.418Z"
     },
     {
-      "date": "2026-12-14",
-      "domain": "互联网",
-      "title": "我国成功发射卫星互联网低轨31组卫星",
-      "subtitle": "卫星互联网低轨卫星组网继续推进，本批为第31组卫星。",
-      "sourceName": "新华社",
-      "sourceUrl": "https://www.news.cn/tech/20261214/858fb0c8d5aa4c5f93de8ee94a015e25/c.html",
+      "date": "2026-12-16",
+      "domain": "财经",
+      "title": "央行：内地-澳门跨境支付通上线",
+      "subtitle": "内地与澳门跨境支付通上线，进一步便利两地跨境支付结算。",
+      "sourceName": "央视新闻",
+      "sourceUrl": "https://tv.cctv.com/2026/12/15/VIDE50LrCESgpJOCGc3vFozj261215.shtml",
       "region": "domestic",
       "priority": 4,
-      "generatedAt": "2026-12-14T13:54:13.078Z"
+      "generatedAt": "2026-12-15T19:27:29.418Z"
     },
     {
-      "date": "2026-12-14",
-      "domain": "大模型",
-      "title": "DeepSeek更新V4.1 Flash模型",
-      "subtitle": "第一财经AI进化速递称，该模型通过英伟达和昇腾950DT联合训练。",
-      "sourceName": "第一财经",
-      "sourceUrl": "https://www.yicai.com/brief/103481885.html",
+      "date": "2026-12-16",
+      "domain": "民生",
+      "title": "大渡河双江口水电站全容量投产",
+      "subtitle": "大渡河双江口水电站实现全容量投产，重大能源工程建设迎来关键节点。",
+      "sourceName": "央视新闻",
+      "sourceUrl": "https://tv.cctv.com/2026/12/15/VIDEecrNrxhiVAH1jFrVR8tt261215.shtml",
       "region": "domestic",
       "priority": 5,
-      "generatedAt": "2026-12-14T13:54:13.078Z"
+      "generatedAt": "2026-12-15T19:27:29.418Z"
     },
     {
-      "date": "2026-12-14",
+      "date": "2026-12-16",
       "domain": "财经",
-      "title": "AI冲击就业显现 中央部署“有效应对”之策",
-      "subtitle": "第一财经报道关注人工智能对就业的影响，并梳理中央层面的应对部署。",
+      "title": "中央财办详解2026年中央经济工作会议精神",
+      "subtitle": "中央财办有关负责同志就2026年中央经济工作会议精神进行详细解读。",
       "sourceName": "第一财经",
-      "sourceUrl": "https://www.yicai.com/news/103480169.html",
+      "sourceUrl": "https://www.yicai.com/news/103481683.html",
       "region": "domestic",
       "priority": 6,
-      "generatedAt": "2026-12-14T13:54:13.078Z"
+      "generatedAt": "2026-12-15T19:27:29.418Z"
     },
     {
-      "date": "2026-12-14",
-      "domain": "财经",
-      "title": "商务部回应美对量子、半导体领域物项实施出口管制",
-      "subtitle": "美东时间12月11日，美方在《联邦纪事》发布新规，对量子、半导体领域4类物项新增出口管制。",
+      "date": "2026-12-16",
+      "domain": "民生",
+      "title": "上海市政府代表团抵台北参加2026上海台北城市论坛",
+      "subtitle": "上海市政府代表团抵达台北，参加“2026上海台北城市论坛”。",
       "sourceName": "中新网",
-      "sourceUrl": "https://www.chinanews.com.cn/cj/2026/12-14/10748641.shtml",
+      "sourceUrl": "https://www.chinanews.com.cn/gn/2026/12-16/10749387.shtml",
       "region": "domestic",
       "priority": 7,
-      "generatedAt": "2026-12-14T13:54:13.078Z"
+      "generatedAt": "2026-12-15T19:27:29.418Z"
     },
     {
-      "date": "2026-12-14",
-      "domain": "数码",
-      "title": "人形机器人走进家庭，还要跨过哪些技术门槛？",
-      "subtitle": "新华社报道聚焦人形机器人进入家庭场景仍需突破的技术门槛。",
-      "sourceName": "新华社",
-      "sourceUrl": "https://www.news.cn/tech/20261214/7ae6b5dfc42446f1bbccc0a655a4f429/c.html",
+      "date": "2026-12-16",
+      "domain": "财经",
+      "title": "香港“内地企业出海专班”已协助逾370家内地企业",
+      "subtitle": "该专班已协助逾370家内地企业在港设立或扩展业务。",
+      "sourceName": "中新网",
+      "sourceUrl": "https://www.chinanews.com.cn/dwq/2026/12-15/10749382.shtml",
       "region": "domestic",
       "priority": 8,
-      "generatedAt": "2026-12-14T13:54:13.078Z"
+      "generatedAt": "2026-12-15T19:27:29.418Z"
     },
     {
-      "date": "2026-12-14",
-      "domain": "财经",
-      "title": "中国证监会：进一步健全用好稳市机制",
-      "subtitle": "证监会就资本市场稳市机制表示，将进一步健全并加以运用。",
-      "sourceName": "中新网",
-      "sourceUrl": "https://www.chinanews.com.cn/cj/2026/12-14/10748640.shtml",
+      "date": "2026-12-16",
+      "domain": "交通",
+      "title": "空地互联版C919客机即将启航 万米高空可免费上网",
+      "subtitle": "东航12月11日接收首架具备空地互联功能的C919，近期将执行商业航班。",
+      "sourceName": "第一财经",
+      "sourceUrl": "https://www.yicai.com/brief/103484011.html",
       "region": "domestic",
       "priority": 9,
-      "generatedAt": "2026-12-14T13:54:13.078Z"
+      "generatedAt": "2026-12-15T19:27:29.418Z"
     },
     {
-      "date": "2026-12-14",
-      "domain": "交通",
-      "title": "国铁广州局将实施新列车运行图 山东高铁直达香港",
-      "subtitle": "新列车运行图实施后，山东方向高铁将实现直达香港。",
-      "sourceName": "中新网",
-      "sourceUrl": "https://www.chinanews.com.cn/dwq/2026/12-14/10748650.shtml",
+      "date": "2026-12-16",
+      "domain": "汽车",
+      "title": "车企智驾要收费引热议 专家称收费是未来趋势",
+      "subtitle": "智能辅助驾驶从“购车标配”演化出买断、订阅、权益随车打包等收费模式。",
+      "sourceName": "第一财经",
+      "sourceUrl": "https://www.yicai.com/brief/103483992.html",
       "region": "domestic",
       "priority": 10,
-      "generatedAt": "2026-12-14T13:54:13.078Z"
+      "generatedAt": "2026-12-15T19:27:29.418Z"
     },
     {
-      "date": "2026-12-14",
+      "date": "2026-12-16",
       "domain": "国际",
-      "title": "路透科技：人工智能与算力芯片报道持续更新",
-      "subtitle": "路透社科技频道页面汇总当日AI、大模型、算力与芯片相关报道，具体内容以原文为准。",
+      "title": "路透科技：聚焦全球AI与科技产业动态",
+      "subtitle": "路透社科技频道首页汇总人工智能与科技行业最新报道，供追踪国际AI动态。",
       "sourceName": "Reuters",
       "sourceUrl": "https://www.reuters.com/technology/",
       "region": "international",
       "priority": 11,
-      "generatedAt": "2026-12-14T13:54:13.078Z"
+      "generatedAt": "2026-12-15T19:27:29.418Z"
     },
     {
-      "date": "2026-12-14",
+      "date": "2026-12-16",
       "domain": "国际",
-      "title": "美联社科技：AI与芯片领域最新报道",
-      "subtitle": "美联社科技频道汇集当日人工智能与半导体行业报道，具体内容以原文为准。",
+      "title": "美联社科技：AI与科技领域最新报道",
+      "subtitle": "美联社科技频道首页聚合人工智能、芯片与科技产业相关报道。",
       "sourceName": "AP Technology",
       "sourceUrl": "https://apnews.com/hub/technology",
       "region": "international",
       "priority": 12,
-      "generatedAt": "2026-12-14T13:54:13.078Z"
+      "generatedAt": "2026-12-15T19:27:29.418Z"
     },
     {
-      "date": "2026-12-14",
-      "domain": "国际",
-      "title": "The Verge AI频道：大模型与AI产品动态",
-      "subtitle": "The Verge人工智能频道持续报道大模型产品、应用与行业动向，具体内容以原文为准。",
+      "date": "2026-12-16",
+      "domain": "大模型",
+      "title": "The Verge AI：人工智能产品与平台动态",
+      "subtitle": "The Verge人工智能频道首页，关注大模型产品、平台与行业应用进展。",
       "sourceName": "The Verge AI",
       "sourceUrl": "https://www.theverge.com/ai-artificial-intelligence",
       "region": "international",
       "priority": 13,
-      "generatedAt": "2026-12-14T13:54:13.078Z"
+      "generatedAt": "2026-12-15T19:27:29.418Z"
     },
     {
-      "date": "2026-12-14",
-      "domain": "国际",
-      "title": "TechCrunch AI：人工智能创业与融资动态",
-      "subtitle": "TechCrunch人工智能栏目追踪AI创业公司、模型发布与投融资动向，具体内容以原文为准。",
+      "date": "2026-12-16",
+      "domain": "大模型",
+      "title": "TechCrunch AI：大模型与AI创投动态",
+      "subtitle": "TechCrunch人工智能频道首页，聚焦AI创业公司、融资与产品发布。",
       "sourceName": "TechCrunch AI",
       "sourceUrl": "https://techcrunch.com/category/artificial-intelligence/",
       "region": "international",
       "priority": 14,
-      "generatedAt": "2026-12-14T13:54:13.078Z"
+      "generatedAt": "2026-12-15T19:27:29.418Z"
     },
     {
-      "date": "2026-12-14",
+      "date": "2026-12-16",
       "domain": "大模型",
-      "title": "OpenAI官方页面汇总模型发布与安全公告",
-      "subtitle": "OpenAI新闻页面汇总模型发布、产品更新与安全政策公告，具体内容以原文为准。",
+      "title": "OpenAI官方新闻：模型与产品更新",
+      "subtitle": "OpenAI新闻页面汇总其模型、产品与公司层面的最新公告。",
       "sourceName": "OpenAI Blog",
       "sourceUrl": "https://openai.com/news/",
       "region": "international",
       "priority": 15,
-      "generatedAt": "2026-12-14T13:54:13.078Z"
+      "generatedAt": "2026-12-15T19:27:29.418Z"
     }
   ]
 }
