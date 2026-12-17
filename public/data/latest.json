@@ -1,175 +1,193 @@
 {
-  "date": "2026-12-16",
-  "generatedAt": "2026-12-15T19:27:29.418Z",
+  "date": "2026-12-17",
+  "generatedAt": "2026-12-17T05:41:03.598Z",
   "meta": {
-    "hotTrendCandidates": 0,
-    "hotTrendItems": 0
+    "hotTrendCandidates": 5,
+    "hotTrendItems": 3
   },
   "items": [
     {
-      "date": "2026-12-16",
-      "domain": "民生",
-      "title": "会宁5.8级地震抢险救援工作加紧进行",
-      "subtitle": "地震发生后，人员搜救、伤员救治、群众安置等工作全力展开，保障灾区群众基本生活和温暖过冬。",
-      "sourceName": "央视新闻",
-      "sourceUrl": "https://news.cctv.com/2026/12/15/ARTIhGVBIfQej77Hs6FFerOV261215.shtml",
+      "date": "2026-12-17",
+      "domain": "大模型",
+      "title": "习近平主席以三个“始终有利于”标定人工智能发展前进方向",
+      "subtitle": "新华社报道聚焦人工智能发展方向，围绕发展与治理作出方向性表述。",
+      "sourceName": "新华社",
+      "sourceUrl": "https://www.news.cn/politics/leaders/20261217/9694449a72474fa4861f1ffe708ebd39/c.html",
       "region": "domestic",
       "priority": 1,
-      "generatedAt": "2026-12-15T19:27:29.418Z"
+      "generatedAt": "2026-12-17T05:41:03.598Z"
     },
     {
-      "date": "2026-12-16",
-      "domain": "财经",
-      "title": "加快构建房地产发展新模式 买房还贷开发有何新变化",
-      "subtitle": "自8月28日相关新政发布以来，各地加快制定实施细则，推动新模式平稳落地。",
-      "sourceName": "央视新闻",
-      "sourceUrl": "https://jingji.cctv.com/2026/12/15/ARTICzhPY7GdrB8klF4kg8PJ261214.shtml",
+      "date": "2026-12-17",
+      "domain": "大模型",
+      "title": "寒武纪回应“预训练测试失败”等传闻：经营研发有序推进",
+      "subtitle": "公司称经营与研发工作有序推进，保留追究不实信息散布者责任；当日股价盘中一度跌超7%、收盘跌3.7%。",
+      "sourceName": "知乎热榜",
+      "sourceUrl": "https://www.zhihu.com/question/2116620606494078825",
       "region": "domestic",
       "priority": 2,
-      "generatedAt": "2026-12-15T19:27:29.418Z"
+      "generatedAt": "2026-12-17T05:41:03.598Z",
+      "sourceType": "hotTrend",
+      "trendPlatforms": [
+        "知乎热榜"
+      ],
+      "trendRank": 18
     },
     {
-      "date": "2026-12-16",
-      "domain": "国际",
-      "title": "习近平出席二十国集团领导人第二十一次峰会并发表重要讲话",
-      "subtitle": "在迈阿密峰会第一阶段会议就“增长和去监管”议题发表讲话，阐释中国主张。",
-      "sourceName": "新华社",
-      "sourceUrl": "https://www.news.cn/politics/leaders/20261215/8eafb5f7856349d089dce6e9f36090f4/c.html",
+      "date": "2026-12-17",
+      "domain": "大模型",
+      "title": "特朗普：若美不卖 中国很快能造好芯片",
+      "subtitle": "该表态登上今日头条热榜，涉及美国芯片出口与中国自研制造能力话题。",
+      "sourceName": "今日头条热榜",
+      "sourceUrl": "https://www.toutiao.com/trending/7720094208261901887",
       "region": "domestic",
       "priority": 3,
-      "generatedAt": "2026-12-15T19:27:29.418Z"
+      "generatedAt": "2026-12-17T05:41:03.598Z",
+      "sourceType": "hotTrend",
+      "trendPlatforms": [
+        "今日头条热榜",
+        "知乎热榜",
+        "百度热搜",
+        "微博热搜"
+      ],
+      "trendRank": 4
     },
     {
-      "date": "2026-12-16",
+      "date": "2026-12-17",
       "domain": "财经",
-      "title": "央行：内地-澳门跨境支付通上线",
-      "subtitle": "内地与澳门跨境支付通上线，进一步便利两地跨境支付结算。",
-      "sourceName": "央视新闻",
-      "sourceUrl": "https://tv.cctv.com/2026/12/15/VIDE50LrCESgpJOCGc3vFozj261215.shtml",
+      "title": "存储芯片告别普涨 部分型号价格跌回一年前",
+      "subtitle": "据证券时报，存储芯片行情转向现货先行调整、合约价格分化、消费端加速去库存的新阶段。",
+      "sourceName": "第一财经",
+      "sourceUrl": "https://www.yicai.com/brief/103494756.html",
       "region": "domestic",
       "priority": 4,
-      "generatedAt": "2026-12-15T19:27:29.418Z"
+      "generatedAt": "2026-12-17T05:41:03.598Z"
     },
     {
-      "date": "2026-12-16",
-      "domain": "民生",
-      "title": "大渡河双江口水电站全容量投产",
-      "subtitle": "大渡河双江口水电站实现全容量投产，重大能源工程建设迎来关键节点。",
-      "sourceName": "央视新闻",
-      "sourceUrl": "https://tv.cctv.com/2026/12/15/VIDEecrNrxhiVAH1jFrVR8tt261215.shtml",
+      "date": "2026-12-17",
+      "domain": "财经",
+      "title": "解读中央经济工作会议：财政货币如何协同发力",
+      "subtitle": "新华社报道解读中央经济工作会议部署，聚焦财政与货币政策的协同配合。",
+      "sourceName": "新华社",
+      "sourceUrl": "https://www.news.cn/fortune/20261217/92583817f08948f4941805b9e6ce16fd/c.html",
       "region": "domestic",
       "priority": 5,
-      "generatedAt": "2026-12-15T19:27:29.418Z"
+      "generatedAt": "2026-12-17T05:41:03.598Z"
     },
     {
-      "date": "2026-12-16",
-      "domain": "财经",
-      "title": "中央财办详解2026年中央经济工作会议精神",
-      "subtitle": "中央财办有关负责同志就2026年中央经济工作会议精神进行详细解读。",
-      "sourceName": "第一财经",
-      "sourceUrl": "https://www.yicai.com/news/103481683.html",
+      "date": "2026-12-17",
+      "domain": "民生",
+      "title": "个人养老金1.2万元额度将清零",
+      "subtitle": "该额度按自然年度计算、当年未用不能补缴，工行等十余家银行推出缴存激励。",
+      "sourceName": "百度热搜",
+      "sourceUrl": "https://www.baidu.com/s?wd=%E4%B8%AA%E4%BA%BA%E5%85%BB%E8%80%81%E9%87%911.2%E4%B8%87%E5%85%83%E9%A2%9D%E5%BA%A6%E5%B0%86%E6%B8%85%E9%9B%B6&sa=fyb_news&rsv_dl=fyb_news",
       "region": "domestic",
       "priority": 6,
-      "generatedAt": "2026-12-15T19:27:29.418Z"
+      "generatedAt": "2026-12-17T05:41:03.598Z",
+      "sourceType": "hotTrend",
+      "trendPlatforms": [
+        "百度热搜"
+      ],
+      "trendRank": 30
     },
     {
-      "date": "2026-12-16",
+      "date": "2026-12-17",
       "domain": "民生",
-      "title": "上海市政府代表团抵台北参加2026上海台北城市论坛",
-      "subtitle": "上海市政府代表团抵达台北，参加“2026上海台北城市论坛”。",
-      "sourceName": "中新网",
-      "sourceUrl": "https://www.chinanews.com.cn/gn/2026/12-16/10749387.shtml",
+      "title": "130多种罕见病用药纳入国家医保目录",
+      "subtitle": "国家医保目录内罕见病用药覆盖近60个病种，全国罕见病诊疗协作网医院已扩展至419家。",
+      "sourceName": "央视新闻",
+      "sourceUrl": "https://news.cctv.com/2026/12/17/ARTIfIe0ZPCpry6KM6OnG7UQ261217.shtml",
       "region": "domestic",
       "priority": 7,
-      "generatedAt": "2026-12-15T19:27:29.418Z"
+      "generatedAt": "2026-12-17T05:41:03.598Z"
     },
     {
-      "date": "2026-12-16",
-      "domain": "财经",
-      "title": "香港“内地企业出海专班”已协助逾370家内地企业",
-      "subtitle": "该专班已协助逾370家内地企业在港设立或扩展业务。",
+      "date": "2026-12-17",
+      "domain": "交通",
+      "title": "1—11月全国铁路旅客发送量44.97亿人 同比增长5.1%",
+      "subtitle": "铁路客运量保持增长，反映出行需求持续恢复。",
       "sourceName": "中新网",
-      "sourceUrl": "https://www.chinanews.com.cn/dwq/2026/12-15/10749382.shtml",
+      "sourceUrl": "https://www.chinanews.com.cn/cj/2026/12-17/10750201.shtml",
       "region": "domestic",
       "priority": 8,
-      "generatedAt": "2026-12-15T19:27:29.418Z"
+      "generatedAt": "2026-12-17T05:41:03.598Z"
     },
     {
-      "date": "2026-12-16",
+      "date": "2026-12-17",
       "domain": "交通",
-      "title": "空地互联版C919客机即将启航 万米高空可免费上网",
-      "subtitle": "东航12月11日接收首架具备空地互联功能的C919，近期将执行商业航班。",
-      "sourceName": "第一财经",
-      "sourceUrl": "https://www.yicai.com/brief/103484011.html",
+      "title": "厦金大桥（厦门段）海上主线桥月底具备通车条件",
+      "subtitle": "新华社报道该海上主线桥施工进展，月底将具备通车条件。",
+      "sourceName": "新华社",
+      "sourceUrl": "https://www.news.cn/politics/20261217/8002ce78bd3d4dadbb891cb394ba69b5/c.html",
       "region": "domestic",
       "priority": 9,
-      "generatedAt": "2026-12-15T19:27:29.418Z"
+      "generatedAt": "2026-12-17T05:41:03.598Z"
     },
     {
-      "date": "2026-12-16",
-      "domain": "汽车",
-      "title": "车企智驾要收费引热议 专家称收费是未来趋势",
-      "subtitle": "智能辅助驾驶从“购车标配”演化出买断、订阅、权益随车打包等收费模式。",
-      "sourceName": "第一财经",
-      "sourceUrl": "https://www.yicai.com/brief/103483992.html",
+      "date": "2026-12-17",
+      "domain": "民生",
+      "title": "湖北武汉现暴雪到大暴雪 多区突破历史极值",
+      "subtitle": "强降雪天气影响城市运行与出行，需关注低温雨雪冰冻风险。",
+      "sourceName": "中新网",
+      "sourceUrl": "https://www.chinanews.com.cn/shipin/2026/12-17/news1078170.shtml",
       "region": "domestic",
       "priority": 10,
-      "generatedAt": "2026-12-15T19:27:29.418Z"
+      "generatedAt": "2026-12-17T05:41:03.598Z"
     },
     {
-      "date": "2026-12-16",
+      "date": "2026-12-17",
       "domain": "国际",
-      "title": "路透科技：聚焦全球AI与科技产业动态",
-      "subtitle": "路透社科技频道首页汇总人工智能与科技行业最新报道，供追踪国际AI动态。",
+      "title": "路透科技：全球AI与半导体产业动态追踪",
+      "subtitle": "来源为路透科技频道首页，关注人工智能监管、算力与芯片供应链动向。",
       "sourceName": "Reuters",
       "sourceUrl": "https://www.reuters.com/technology/",
       "region": "international",
       "priority": 11,
-      "generatedAt": "2026-12-15T19:27:29.418Z"
+      "generatedAt": "2026-12-17T05:41:03.598Z"
     },
     {
-      "date": "2026-12-16",
+      "date": "2026-12-17",
       "domain": "国际",
-      "title": "美联社科技：AI与科技领域最新报道",
-      "subtitle": "美联社科技频道首页聚合人工智能、芯片与科技产业相关报道。",
+      "title": "美联社科技：人工智能政策与产业应用动态汇总",
+      "subtitle": "来源为美联社科技频道首页，涵盖人工智能监管与科技产业报道。",
       "sourceName": "AP Technology",
       "sourceUrl": "https://apnews.com/hub/technology",
       "region": "international",
       "priority": 12,
-      "generatedAt": "2026-12-15T19:27:29.418Z"
+      "generatedAt": "2026-12-17T05:41:03.598Z"
     },
     {
-      "date": "2026-12-16",
+      "date": "2026-12-17",
       "domain": "大模型",
-      "title": "The Verge AI：人工智能产品与平台动态",
-      "subtitle": "The Verge人工智能频道首页，关注大模型产品、平台与行业应用进展。",
+      "title": "The Verge AI频道聚焦大模型与AI产品动态",
+      "subtitle": "来源为The Verge人工智能频道首页，持续跟踪主流模型与消费级AI产品。",
       "sourceName": "The Verge AI",
       "sourceUrl": "https://www.theverge.com/ai-artificial-intelligence",
       "region": "international",
       "priority": 13,
-      "generatedAt": "2026-12-15T19:27:29.418Z"
+      "generatedAt": "2026-12-17T05:41:03.598Z"
     },
     {
-      "date": "2026-12-16",
+      "date": "2026-12-17",
       "domain": "大模型",
-      "title": "TechCrunch AI：大模型与AI创投动态",
-      "subtitle": "TechCrunch人工智能频道首页，聚焦AI创业公司、融资与产品发布。",
+      "title": "TechCrunch AI：从创业与融资视角关注人工智能",
+      "subtitle": "来源为TechCrunch人工智能栏目首页，关注AI初创公司融资与产品发布。",
       "sourceName": "TechCrunch AI",
       "sourceUrl": "https://techcrunch.com/category/artificial-intelligence/",
       "region": "international",
       "priority": 14,
-      "generatedAt": "2026-12-15T19:27:29.418Z"
+      "generatedAt": "2026-12-17T05:41:03.598Z"
     },
     {
-      "date": "2026-12-16",
+      "date": "2026-12-17",
       "domain": "大模型",
-      "title": "OpenAI官方新闻：模型与产品更新",
-      "subtitle": "OpenAI新闻页面汇总其模型、产品与公司层面的最新公告。",
+      "title": "OpenAI官方博客：模型发布与安全研究更新入口",
+      "subtitle": "来源为OpenAI官网新闻页，以官方公告为准跟踪模型迭代与安全研究进展。",
       "sourceName": "OpenAI Blog",
       "sourceUrl": "https://openai.com/news/",
       "region": "international",
       "priority": 15,
-      "generatedAt": "2026-12-15T19:27:29.418Z"
+      "generatedAt": "2026-12-17T05:41:03.598Z"
     }
   ]
 }

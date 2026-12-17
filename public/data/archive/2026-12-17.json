@@ -1,0 +1,193 @@
+{
+  "date": "2026-12-17",
+  "generatedAt": "2026-12-17T05:41:03.598Z",
+  "meta": {
+    "hotTrendCandidates": 5,
+    "hotTrendItems": 3
+  },
+  "items": [
+    {
+      "date": "2026-12-17",
+      "domain": "大模型",
+      "title": "习近平主席以三个“始终有利于”标定人工智能发展前进方向",
+      "subtitle": "新华社报道聚焦人工智能发展方向，围绕发展与治理作出方向性表述。",
+      "sourceName": "新华社",
+      "sourceUrl": "https://www.news.cn/politics/leaders/20261217/9694449a72474fa4861f1ffe708ebd39/c.html",
+      "region": "domestic",
+      "priority": 1,
+      "generatedAt": "2026-12-17T05:41:03.598Z"
+    },
+    {
+      "date": "2026-12-17",
+      "domain": "大模型",
+      "title": "寒武纪回应“预训练测试失败”等传闻：经营研发有序推进",
+      "subtitle": "公司称经营与研发工作有序推进，保留追究不实信息散布者责任；当日股价盘中一度跌超7%、收盘跌3.7%。",
+      "sourceName": "知乎热榜",
+      "sourceUrl": "https://www.zhihu.com/question/2116620606494078825",
+      "region": "domestic",
+      "priority": 2,
+      "generatedAt": "2026-12-17T05:41:03.598Z",
+      "sourceType": "hotTrend",
+      "trendPlatforms": [
+        "知乎热榜"
+      ],
+      "trendRank": 18
+    },
+    {
+      "date": "2026-12-17",
+      "domain": "大模型",
+      "title": "特朗普：若美不卖 中国很快能造好芯片",
+      "subtitle": "该表态登上今日头条热榜，涉及美国芯片出口与中国自研制造能力话题。",
+      "sourceName": "今日头条热榜",
+      "sourceUrl": "https://www.toutiao.com/trending/7720094208261901887",
+      "region": "domestic",
+      "priority": 3,
+      "generatedAt": "2026-12-17T05:41:03.598Z",
+      "sourceType": "hotTrend",
+      "trendPlatforms": [
+        "今日头条热榜",
+        "知乎热榜",
+        "百度热搜",
+        "微博热搜"
+      ],
+      "trendRank": 4
+    },
+    {
+      "date": "2026-12-17",
+      "domain": "财经",
+      "title": "存储芯片告别普涨 部分型号价格跌回一年前",
+      "subtitle": "据证券时报，存储芯片行情转向现货先行调整、合约价格分化、消费端加速去库存的新阶段。",
+      "sourceName": "第一财经",
+      "sourceUrl": "https://www.yicai.com/brief/103494756.html",
+      "region": "domestic",
+      "priority": 4,
+      "generatedAt": "2026-12-17T05:41:03.598Z"
+    },
+    {
+      "date": "2026-12-17",
+      "domain": "财经",
+      "title": "解读中央经济工作会议：财政货币如何协同发力",
+      "subtitle": "新华社报道解读中央经济工作会议部署，聚焦财政与货币政策的协同配合。",
+      "sourceName": "新华社",
+      "sourceUrl": "https://www.news.cn/fortune/20261217/92583817f08948f4941805b9e6ce16fd/c.html",
+      "region": "domestic",
+      "priority": 5,
+      "generatedAt": "2026-12-17T05:41:03.598Z"
+    },
+    {
+      "date": "2026-12-17",
+      "domain": "民生",
+      "title": "个人养老金1.2万元额度将清零",
+      "subtitle": "该额度按自然年度计算、当年未用不能补缴，工行等十余家银行推出缴存激励。",
+      "sourceName": "百度热搜",
+      "sourceUrl": "https://www.baidu.com/s?wd=%E4%B8%AA%E4%BA%BA%E5%85%BB%E8%80%81%E9%87%911.2%E4%B8%87%E5%85%83%E9%A2%9D%E5%BA%A6%E5%B0%86%E6%B8%85%E9%9B%B6&sa=fyb_news&rsv_dl=fyb_news",
+      "region": "domestic",
+      "priority": 6,
+      "generatedAt": "2026-12-17T05:41:03.598Z",
+      "sourceType": "hotTrend",
+      "trendPlatforms": [
+        "百度热搜"
+      ],
+      "trendRank": 30
+    },
+    {
+      "date": "2026-12-17",
+      "domain": "民生",
+      "title": "130多种罕见病用药纳入国家医保目录",
+      "subtitle": "国家医保目录内罕见病用药覆盖近60个病种，全国罕见病诊疗协作网医院已扩展至419家。",
+      "sourceName": "央视新闻",
+      "sourceUrl": "https://news.cctv.com/2026/12/17/ARTIfIe0ZPCpry6KM6OnG7UQ261217.shtml",
+      "region": "domestic",
+      "priority": 7,
+      "generatedAt": "2026-12-17T05:41:03.598Z"
+    },
+    {
+      "date": "2026-12-17",
+      "domain": "交通",
+      "title": "1—11月全国铁路旅客发送量44.97亿人 同比增长5.1%",
+      "subtitle": "铁路客运量保持增长，反映出行需求持续恢复。",
+      "sourceName": "中新网",
+      "sourceUrl": "https://www.chinanews.com.cn/cj/2026/12-17/10750201.shtml",
+      "region": "domestic",
+      "priority": 8,
+      "generatedAt": "2026-12-17T05:41:03.598Z"
+    },
+    {
+      "date": "2026-12-17",
+      "domain": "交通",
+      "title": "厦金大桥（厦门段）海上主线桥月底具备通车条件",
+      "subtitle": "新华社报道该海上主线桥施工进展，月底将具备通车条件。",
+      "sourceName": "新华社",
+      "sourceUrl": "https://www.news.cn/politics/20261217/8002ce78bd3d4dadbb891cb394ba69b5/c.html",
+      "region": "domestic",
+      "priority": 9,
+      "generatedAt": "2026-12-17T05:41:03.598Z"
+    },
+    {
+      "date": "2026-12-17",
+      "domain": "民生",
+      "title": "湖北武汉现暴雪到大暴雪 多区突破历史极值",
+      "subtitle": "强降雪天气影响城市运行与出行，需关注低温雨雪冰冻风险。",
+      "sourceName": "中新网",
+      "sourceUrl": "https://www.chinanews.com.cn/shipin/2026/12-17/news1078170.shtml",
+      "region": "domestic",
+      "priority": 10,
+      "generatedAt": "2026-12-17T05:41:03.598Z"
+    },
+    {
+      "date": "2026-12-17",
+      "domain": "国际",
+      "title": "路透科技：全球AI与半导体产业动态追踪",
+      "subtitle": "来源为路透科技频道首页，关注人工智能监管、算力与芯片供应链动向。",
+      "sourceName": "Reuters",
+      "sourceUrl": "https://www.reuters.com/technology/",
+      "region": "international",
+      "priority": 11,
+      "generatedAt": "2026-12-17T05:41:03.598Z"
+    },
+    {
+      "date": "2026-12-17",
+      "domain": "国际",
+      "title": "美联社科技：人工智能政策与产业应用动态汇总",
+      "subtitle": "来源为美联社科技频道首页，涵盖人工智能监管与科技产业报道。",
+      "sourceName": "AP Technology",
+      "sourceUrl": "https://apnews.com/hub/technology",
+      "region": "international",
+      "priority": 12,
+      "generatedAt": "2026-12-17T05:41:03.598Z"
+    },
+    {
+      "date": "2026-12-17",
+      "domain": "大模型",
+      "title": "The Verge AI频道聚焦大模型与AI产品动态",
+      "subtitle": "来源为The Verge人工智能频道首页，持续跟踪主流模型与消费级AI产品。",
+      "sourceName": "The Verge AI",
+      "sourceUrl": "https://www.theverge.com/ai-artificial-intelligence",
+      "region": "international",
+      "priority": 13,
+      "generatedAt": "2026-12-17T05:41:03.598Z"
+    },
+    {
+      "date": "2026-12-17",
+      "domain": "大模型",
+      "title": "TechCrunch AI：从创业与融资视角关注人工智能",
+      "subtitle": "来源为TechCrunch人工智能栏目首页，关注AI初创公司融资与产品发布。",
+      "sourceName": "TechCrunch AI",
+      "sourceUrl": "https://techcrunch.com/category/artificial-intelligence/",
+      "region": "international",
+      "priority": 14,
+      "generatedAt": "2026-12-17T05:41:03.598Z"
+    },
+    {
+      "date": "2026-12-17",
+      "domain": "大模型",
+      "title": "OpenAI官方博客：模型发布与安全研究更新入口",
+      "subtitle": "来源为OpenAI官网新闻页，以官方公告为准跟踪模型迭代与安全研究进展。",
+      "sourceName": "OpenAI Blog",
+      "sourceUrl": "https://openai.com/news/",
+      "region": "international",
+      "priority": 15,
+      "generatedAt": "2026-12-17T05:41:03.598Z"
+    }
+  ]
+}
