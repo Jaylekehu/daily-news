@@ -1,0 +1,190 @@
+{
+  "date": "2026-12-18",
+  "generatedAt": "2026-12-18T05:08:09.866Z",
+  "meta": {
+    "hotTrendCandidates": 7,
+    "hotTrendItems": 3
+  },
+  "items": [
+    {
+      "date": "2026-12-18",
+      "domain": "大模型",
+      "title": "美财长称未来或允许对华出口比H200更先进芯片",
+      "subtitle": "贝森特称随着英伟达和AMD迭代，美国对华AI芯片出口性能上限有望放宽；英伟达涨近12%。",
+      "sourceName": "知乎热榜",
+      "sourceUrl": "https://www.zhihu.com/question/2117197249088452464",
+      "region": "international",
+      "priority": 1,
+      "generatedAt": "2026-12-18T05:08:09.866Z",
+      "sourceType": "hotTrend",
+      "trendPlatforms": [
+        "知乎热榜"
+      ],
+      "trendRank": 23
+    },
+    {
+      "date": "2026-12-18",
+      "domain": "大模型",
+      "title": "机构：三季度全球前十大IC设计厂商营收同比增长81%",
+      "subtitle": "TrendForce称AI需求增长，英伟达、博通季度营收年增幅度均超过100%。",
+      "sourceName": "第一财经",
+      "sourceUrl": "https://www.yicai.com/brief/103496669.html",
+      "region": "international",
+      "priority": 2,
+      "generatedAt": "2026-12-18T05:08:09.866Z"
+    },
+    {
+      "date": "2026-12-18",
+      "domain": "大模型",
+      "title": "路透科技频道聚焦全球AI与芯片产业最新动态",
+      "subtitle": "该频道持续更新全球人工智能、算力、芯片与监管报道。",
+      "sourceName": "Reuters",
+      "sourceUrl": "https://www.reuters.com/technology/",
+      "region": "international",
+      "priority": 3,
+      "generatedAt": "2026-12-18T05:08:09.866Z"
+    },
+    {
+      "date": "2026-12-18",
+      "domain": "大模型",
+      "title": "AP科技频道关注AI模型与全球科技监管进展",
+      "subtitle": "该频道汇集人工智能、芯片与科技政策相关报道。",
+      "sourceName": "AP Technology",
+      "sourceUrl": "https://apnews.com/hub/technology",
+      "region": "international",
+      "priority": 4,
+      "generatedAt": "2026-12-18T05:08:09.866Z"
+    },
+    {
+      "date": "2026-12-18",
+      "domain": "国际",
+      "title": "11轮投票，联合国下一任秘书长还没选出来",
+      "subtitle": "联合国下一任秘书长遴选经过11轮投票仍未产生结果。",
+      "sourceName": "第一财经",
+      "sourceUrl": "https://www.yicai.com/news/103495805.html",
+      "region": "international",
+      "priority": 5,
+      "generatedAt": "2026-12-18T05:08:09.866Z"
+    },
+    {
+      "date": "2026-12-18",
+      "domain": "民生",
+      "title": "中央农村工作会议在京召开 习近平对“三农”工作作出重要指示",
+      "subtitle": "会议讨论了持续筑牢农业农村发展基础、扎实推进乡村全面振兴的意见讨论稿。",
+      "sourceName": "新华社",
+      "sourceUrl": "https://www.news.cn/politics/leaders/20261218/fa078f12e86647a9a5cb3d041a25d10e/c.html",
+      "region": "domestic",
+      "priority": 6,
+      "generatedAt": "2026-12-18T05:08:09.866Z"
+    },
+    {
+      "date": "2026-12-18",
+      "domain": "民生",
+      "title": "数说2026年“三农”成绩单",
+      "subtitle": "农业农村部数据显示，今年粮食再获丰收，乡村产业与农业绿色转型成效明显。",
+      "sourceName": "央视新闻",
+      "sourceUrl": "https://news.cctv.com/2026/12/18/ARTIJP75S4ww3PIRdEJWoo18261218.shtml",
+      "region": "domestic",
+      "priority": 7,
+      "generatedAt": "2026-12-18T05:08:09.866Z"
+    },
+    {
+      "date": "2026-12-18",
+      "domain": "数码",
+      "title": "《机器人产品标识码》国家标准正式发布",
+      "subtitle": "标准通过“一机一码”赋予机器人数字身份，将于2027年2月1日实施。",
+      "sourceName": "央视新闻",
+      "sourceUrl": "https://news.cctv.com/2026/12/18/ARTIujv8bY52Xy82IuPSo44O261218.shtml",
+      "region": "domestic",
+      "priority": 8,
+      "generatedAt": "2026-12-18T05:08:09.866Z"
+    },
+    {
+      "date": "2026-12-18",
+      "domain": "民生",
+      "title": "中央气象台：黄河以南将有新一轮雨雪冰冻天气",
+      "subtitle": "中央气象台发布预报，黄河以南地区将迎来新一轮雨雪冰冻天气。",
+      "sourceName": "央视新闻",
+      "sourceUrl": "https://tv.cctv.com/2026/12/18/VIDE61PryF1jTXEfuv50nCY8261218.shtml",
+      "region": "domestic",
+      "priority": 9,
+      "generatedAt": "2026-12-18T05:08:09.866Z"
+    },
+    {
+      "date": "2026-12-18",
+      "domain": "民生",
+      "title": "个人养老金1.2万额度将清零",
+      "subtitle": "今日头条热榜话题，涉及个人养老金年度额度安排。",
+      "sourceName": "今日头条热榜",
+      "sourceUrl": "https://www.toutiao.com/trending/7720085851321352754",
+      "region": "domestic",
+      "priority": 10,
+      "generatedAt": "2026-12-18T05:08:09.866Z",
+      "sourceType": "hotTrend",
+      "trendPlatforms": [
+        "今日头条热榜"
+      ],
+      "trendRank": 26
+    },
+    {
+      "date": "2026-12-18",
+      "domain": "财经",
+      "title": "年内27家A股公司摘牌，财务类退市成主流",
+      "subtitle": "截至12月4日，年内已有27家A股公司完成退市，其中财务类退市13家。",
+      "sourceName": "知乎热榜",
+      "sourceUrl": "https://www.zhihu.com/question/2113206870697572315",
+      "region": "domestic",
+      "priority": 11,
+      "generatedAt": "2026-12-18T05:08:09.866Z",
+      "sourceType": "hotTrend",
+      "trendPlatforms": [
+        "知乎热榜"
+      ],
+      "trendRank": 19
+    },
+    {
+      "date": "2026-12-18",
+      "domain": "大模型",
+      "title": "以AI之笔绘“七彩云南” 全球AIGC作品征集在丽江启动",
+      "subtitle": "全球AIGC作品征集在丽江启动，以AI创作展现云南。",
+      "sourceName": "中新网",
+      "sourceUrl": "https://www.chinanews.com.cn/cul/2026/12-18/10750894.shtml",
+      "region": "domestic",
+      "priority": 12,
+      "generatedAt": "2026-12-18T05:08:09.866Z"
+    },
+    {
+      "date": "2026-12-18",
+      "domain": "交通",
+      "title": "4台国产超大直径盾构机下线 将用于世界最长海底公路盾构隧道",
+      "subtitle": "4台开挖直径16.27米的盾构机在长沙、常熟、顺德同步下线。",
+      "sourceName": "第一财经",
+      "sourceUrl": "https://www.yicai.com/brief/103496667.html",
+      "region": "domestic",
+      "priority": 13,
+      "generatedAt": "2026-12-18T05:08:09.866Z"
+    },
+    {
+      "date": "2026-12-18",
+      "domain": "交通",
+      "title": "四川乐山机场正式通航",
+      "subtitle": "新华社图片报道乐山机场正式通航。",
+      "sourceName": "新华社",
+      "sourceUrl": "https://www.news.cn/photo/20261217/f966d6d09dbd4eda9a5bc0e91f8071fa/c.html",
+      "region": "domestic",
+      "priority": 14,
+      "generatedAt": "2026-12-18T05:08:09.866Z"
+    },
+    {
+      "date": "2026-12-18",
+      "domain": "民生",
+      "title": "湖北发布暴雪黄色省级预警",
+      "subtitle": "湖北发布暴雪黄色省级预警，提醒注意防范。",
+      "sourceName": "中新网",
+      "sourceUrl": "https://www.chinanews.com.cn/sh/2026/12-18/10750911.shtml",
+      "region": "domestic",
+      "priority": 15,
+      "generatedAt": "2026-12-18T05:08:09.866Z"
+    }
+  ]
+}
