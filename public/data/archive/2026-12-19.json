@@ -1,0 +1,190 @@
+{
+  "date": "2026-12-19",
+  "generatedAt": "2026-12-19T04:58:50.930Z",
+  "meta": {
+    "hotTrendCandidates": 6,
+    "hotTrendItems": 3
+  },
+  "items": [
+    {
+      "date": "2026-12-19",
+      "domain": "民生",
+      "title": "中央农村工作会议在京召开 部署2027年“三农”工作",
+      "subtitle": "会议部署明年“三农”工作，强调持续筑牢基础，推动“三农”工作再上新台阶。",
+      "sourceName": "新华社",
+      "sourceUrl": "https://www.news.cn/politics/leaders/20261218/fa078f12e86647a9a5cb3d041a25d10e/c.html",
+      "region": "domestic",
+      "priority": 1,
+      "generatedAt": "2026-12-19T04:58:50.930Z"
+    },
+    {
+      "date": "2026-12-19",
+      "domain": "大模型",
+      "title": "习近平主席指引智能技术发展“以人为本、向上向善”",
+      "subtitle": "新华社报道聚焦智能技术发展的方向与价值取向，强调以人为本、向上向善。",
+      "sourceName": "新华社",
+      "sourceUrl": "https://www.news.cn/politics/xxjxs/20261218/695d669aa5c644a9a73a30b01e6ae1bc/c.html",
+      "region": "domestic",
+      "priority": 2,
+      "generatedAt": "2026-12-19T04:58:50.930Z"
+    },
+    {
+      "date": "2026-12-19",
+      "domain": "民生",
+      "title": "会宁5.8级地震震后安置有序推进 板房搭建加速",
+      "subtitle": "截至12月18日17时，累计1077间板房运达各安置点，其中881间完成建设，供电、取暖、就餐等生活保障同步推进。",
+      "sourceName": "央视新闻",
+      "sourceUrl": "https://news.cctv.com/2026/12/19/ARTIWv7pSbwCTZIySP0xG3Ie261218.shtml",
+      "region": "domestic",
+      "priority": 3,
+      "generatedAt": "2026-12-19T04:58:50.930Z"
+    },
+    {
+      "date": "2026-12-19",
+      "domain": "财经",
+      "title": "多部门发布最新数据 涉及能源、金融、物流等领域",
+      "subtitle": "央视新闻通过一组数字呈现能源、金融、物流等多个领域的最新数据，反映经济发展活力。",
+      "sourceName": "央视新闻",
+      "sourceUrl": "https://news.cctv.com/2026/12/19/ARTIKMk0Mn72jNk0B3Bjk8UZ261218.shtml",
+      "region": "domestic",
+      "priority": 4,
+      "generatedAt": "2026-12-19T04:58:50.930Z"
+    },
+    {
+      "date": "2026-12-19",
+      "domain": "交通",
+      "title": "南京地铁机场线列车弓网打火 乘客破窗后有序疏散",
+      "subtitle": "12月18日8时44分禄口机场站出现异响与烟雾，乘客用应急锤敲碎列车及站台门玻璃，8时58分恢复正常运营，无人员受伤。",
+      "sourceName": "知乎热榜",
+      "sourceUrl": "https://www.zhihu.com/question/2117255931318891964",
+      "region": "domestic",
+      "priority": 5,
+      "generatedAt": "2026-12-19T04:58:50.930Z",
+      "sourceType": "hotTrend",
+      "trendPlatforms": [
+        "知乎热榜"
+      ],
+      "trendRank": 4
+    },
+    {
+      "date": "2026-12-19",
+      "domain": "国际",
+      "title": "特朗普称芯片由中国台湾制造 谈美半导体出口管制",
+      "subtitle": "当地时间12月18日，特朗普回应美国先进半导体出口管制问题时称，美国不生产芯片，确切来说是在中国台湾制造。",
+      "sourceName": "百度热搜",
+      "sourceUrl": "https://www.baidu.com/s?wd=%E7%89%B9%E6%9C%97%E6%99%AE%EF%BC%9A%E8%8A%AF%E7%89%87%E6%98%AF%E4%B8%AD%E5%9B%BD%E5%8F%B0%E6%B9%BE%E5%88%B6%E9%80%A0%E7%9A%84&sa=fyb_news&rsv_dl=fyb_news",
+      "region": "international",
+      "priority": 6,
+      "generatedAt": "2026-12-19T04:58:50.930Z",
+      "sourceType": "hotTrend",
+      "trendPlatforms": [
+        "百度热搜"
+      ],
+      "trendRank": 6
+    },
+    {
+      "date": "2026-12-19",
+      "domain": "大模型",
+      "title": "路透科技：人工智能与芯片供应链报道",
+      "subtitle": "路透社科技频道持续追踪AI技术、芯片与算力供应链的国际动态。",
+      "sourceName": "Reuters",
+      "sourceUrl": "https://www.reuters.com/technology/",
+      "region": "international",
+      "priority": 7,
+      "generatedAt": "2026-12-19T04:58:50.930Z"
+    },
+    {
+      "date": "2026-12-19",
+      "domain": "国际",
+      "title": "美联社科技：AI监管与科技产业动向",
+      "subtitle": "美联社科技频道汇集人工智能治理、监管政策与科技产业报道。",
+      "sourceName": "AP Technology",
+      "sourceUrl": "https://apnews.com/hub/technology",
+      "region": "international",
+      "priority": 8,
+      "generatedAt": "2026-12-19T04:58:50.930Z"
+    },
+    {
+      "date": "2026-12-19",
+      "domain": "大模型",
+      "title": "The Verge AI：大模型与产品动态",
+      "subtitle": "该频道聚焦人工智能产品、模型能力与行业竞争的最新报道。",
+      "sourceName": "The Verge AI",
+      "sourceUrl": "https://www.theverge.com/ai-artificial-intelligence",
+      "region": "international",
+      "priority": 9,
+      "generatedAt": "2026-12-19T04:58:50.930Z"
+    },
+    {
+      "date": "2026-12-19",
+      "domain": "互联网",
+      "title": "TechCrunch AI：AI创业与商业化观察",
+      "subtitle": "科技创投媒体关注AI初创公司融资、算力投入与商业化路径。",
+      "sourceName": "TechCrunch AI",
+      "sourceUrl": "https://techcrunch.com/category/artificial-intelligence/",
+      "region": "international",
+      "priority": 10,
+      "generatedAt": "2026-12-19T04:58:50.930Z"
+    },
+    {
+      "date": "2026-12-19",
+      "domain": "大模型",
+      "title": "Anthropic新闻：模型安全与能力进展",
+      "subtitle": "Anthropic官方新闻页发布模型安全研究、能力更新与公司动态。",
+      "sourceName": "Anthropic News",
+      "sourceUrl": "https://www.anthropic.com/news",
+      "region": "international",
+      "priority": 11,
+      "generatedAt": "2026-12-19T04:58:50.930Z"
+    },
+    {
+      "date": "2026-12-19",
+      "domain": "国际",
+      "title": "枪杀美医保巨头CEO的路易吉被判35年监禁",
+      "subtitle": "美联邦法院12月18日判处其35年零5个月监禁，超过联邦量刑指南范围但低于检方求刑；纽约州谋杀指控定于2027年2月开庭。",
+      "sourceName": "知乎热榜",
+      "sourceUrl": "https://www.zhihu.com/question/2117518434930128048",
+      "region": "international",
+      "priority": 12,
+      "generatedAt": "2026-12-19T04:58:50.930Z",
+      "sourceType": "hotTrend",
+      "trendPlatforms": [
+        "知乎热榜"
+      ],
+      "trendRank": 2
+    },
+    {
+      "date": "2026-12-19",
+      "domain": "财经",
+      "title": "我国四川盆地首个亿吨级页岩油田诞生",
+      "subtitle": "新华社报道，四川盆地页岩油勘探取得突破，形成亿吨级页岩油田。",
+      "sourceName": "新华社",
+      "sourceUrl": "https://www.news.cn/fortune/20261218/cc2dc7bcba844281867444f0c96faae2/c.html",
+      "region": "domestic",
+      "priority": 13,
+      "generatedAt": "2026-12-19T04:58:50.930Z"
+    },
+    {
+      "date": "2026-12-19",
+      "domain": "交通",
+      "title": "清花高速通过交工验收 计划12月27日开通",
+      "subtitle": "中新网报道，清花高速已完成交工验收，按计划将于12月27日开通。",
+      "sourceName": "中新网",
+      "sourceUrl": "https://www.chinanews.com.cn/dwq/2026/12-19/10751534.shtml",
+      "region": "domestic",
+      "priority": 14,
+      "generatedAt": "2026-12-19T04:58:50.930Z"
+    },
+    {
+      "date": "2026-12-19",
+      "domain": "汽车",
+      "title": "江淮汽车：召回车辆对当期经营业绩不产生重大影响",
+      "subtitle": "工信部、中央网信办、市场监管总局通报尊界V800制动踏板总成支架断裂问题调查情况后，公司作出回应。",
+      "sourceName": "第一财经",
+      "sourceUrl": "https://www.yicai.com/brief/103497915.html",
+      "region": "domestic",
+      "priority": 15,
+      "generatedAt": "2026-12-19T04:58:50.930Z"
+    }
+  ]
+}
