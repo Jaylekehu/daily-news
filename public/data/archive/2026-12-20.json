@@ -1,0 +1,180 @@
+{
+  "date": "2026-12-20",
+  "generatedAt": "2026-12-20T04:49:26.879Z",
+  "meta": {
+    "hotTrendCandidates": 5,
+    "hotTrendItems": 1
+  },
+  "items": [
+    {
+      "date": "2026-12-20",
+      "domain": "大模型",
+      "title": "路透科技频道：AI 相关报道更新",
+      "subtitle": "来源为路透社科技频道首页，聚焦人工智能与大模型相关报道，具体内容以原页面为准。",
+      "sourceName": "Reuters",
+      "sourceUrl": "https://www.reuters.com/technology/",
+      "region": "international",
+      "priority": 1,
+      "generatedAt": "2026-12-20T04:49:26.879Z"
+    },
+    {
+      "date": "2026-12-20",
+      "domain": "大模型",
+      "title": "美联社科技频道：AI 相关报道更新",
+      "subtitle": "来源为美联社科技频道首页，汇集人工智能与大模型相关报道，具体内容以原页面为准。",
+      "sourceName": "AP Technology",
+      "sourceUrl": "https://apnews.com/hub/technology",
+      "region": "international",
+      "priority": 2,
+      "generatedAt": "2026-12-20T04:49:26.879Z"
+    },
+    {
+      "date": "2026-12-20",
+      "domain": "大模型",
+      "title": "The Verge AI 频道：AI 报道更新",
+      "subtitle": "来源为 The Verge 人工智能频道首页，关注大模型与 AI 产品动态，具体内容以原页面为准。",
+      "sourceName": "The Verge AI",
+      "sourceUrl": "https://www.theverge.com/ai-artificial-intelligence",
+      "region": "international",
+      "priority": 3,
+      "generatedAt": "2026-12-20T04:49:26.879Z"
+    },
+    {
+      "date": "2026-12-20",
+      "domain": "大模型",
+      "title": "OpenAI 官方新闻页：AI 动态更新",
+      "subtitle": "来源为 OpenAI 官方新闻页，聚焦模型、研究与安全相关公告，具体内容以原页面为准。",
+      "sourceName": "OpenAI Blog",
+      "sourceUrl": "https://openai.com/news/",
+      "region": "international",
+      "priority": 4,
+      "generatedAt": "2026-12-20T04:49:26.879Z"
+    },
+    {
+      "date": "2026-12-20",
+      "domain": "国际",
+      "title": "特朗普：不把芯片卖给生产它的地方很荒唐",
+      "subtitle": "央视报道，特朗普称美国几乎不生产芯片，芯片在中国台湾生产，限制向生产地出售“相当荒唐”。",
+      "sourceName": "央视新闻",
+      "sourceUrl": "https://tv.cctv.com/2026/12/20/VIDEaSvxeG3vWPB6THXqkSUM261220.shtml",
+      "region": "international",
+      "priority": 5,
+      "generatedAt": "2026-12-20T04:49:26.879Z"
+    },
+    {
+      "date": "2026-12-20",
+      "domain": "民生",
+      "title": "明年将适当提高城乡居民基础养老金",
+      "subtitle": "第18届中国经济年会消息，2027年国家将适当提高城乡居民基础养老金和退休人员基本养老金，向待遇较低群体倾斜。",
+      "sourceName": "中新网",
+      "sourceUrl": "https://www.chinanews.com.cn/sh/2026/12-20/10751914.shtml",
+      "region": "domestic",
+      "priority": 6,
+      "generatedAt": "2026-12-20T04:49:26.879Z"
+    },
+    {
+      "date": "2026-12-20",
+      "domain": "财经",
+      "title": "韩文秀：制定实施促进居民增收政策措施",
+      "subtitle": "中央财办副主任韩文秀在第18届中国经济年会表示，要以高质量发展促进居民增收，并整治“内卷式”竞争。",
+      "sourceName": "第一财经",
+      "sourceUrl": "https://www.yicai.com/brief/103498250.html",
+      "region": "domestic",
+      "priority": 7,
+      "generatedAt": "2026-12-20T04:49:26.879Z"
+    },
+    {
+      "date": "2026-12-20",
+      "domain": "财经",
+      "title": "前11个月全国一般公共预算收入平稳增长",
+      "subtitle": "央视新闻披露前11个月全国一般公共预算收入数据，收入保持平稳增长。",
+      "sourceName": "央视新闻",
+      "sourceUrl": "https://tv.cctv.com/2026/12/20/VIDEe3BmGxD4CnWimnyM6qZ7261220.shtml",
+      "region": "domestic",
+      "priority": 8,
+      "generatedAt": "2026-12-20T04:49:26.879Z"
+    },
+    {
+      "date": "2026-12-20",
+      "domain": "互联网",
+      "title": "6G试点启动 未来将展现哪些新图景",
+      "subtitle": "中新网报道，6G试点启动，相关技术演进与应用场景受到关注。",
+      "sourceName": "中新网",
+      "sourceUrl": "https://www.chinanews.com.cn/cj/2026/12-20/10751894.shtml",
+      "region": "domestic",
+      "priority": 9,
+      "generatedAt": "2026-12-20T04:49:26.879Z"
+    },
+    {
+      "date": "2026-12-20",
+      "domain": "交通",
+      "title": "C919首飞澳门 国产大飞机实现港澳全覆盖",
+      "subtitle": "中新网报道，C919首飞澳门，国产大飞机实现香港、澳门航线全覆盖。",
+      "sourceName": "中新网",
+      "sourceUrl": "https://www.chinanews.com.cn/ga/shipin/2026/12-20/news1078474.shtml",
+      "region": "domestic",
+      "priority": 10,
+      "generatedAt": "2026-12-20T04:49:26.879Z"
+    },
+    {
+      "date": "2026-12-20",
+      "domain": "互联网",
+      "title": "中通快递全面自查自纠 暂停涉事网点国际业务",
+      "subtitle": "据央视新闻，针对“境外直邮”实为青岛发货的报道，中通成立专项组自查自纠并配合调查。",
+      "sourceName": "第一财经",
+      "sourceUrl": "https://www.yicai.com/brief/103498242.html",
+      "region": "domestic",
+      "priority": 11,
+      "generatedAt": "2026-12-20T04:49:26.879Z"
+    },
+    {
+      "date": "2026-12-20",
+      "domain": "民生",
+      "title": "价差最高10倍：揭开外卖“偷换主料”障眼法",
+      "subtitle": "中新网调查报道关注外卖“偷换主料”现象，部分产品价差最高可达10倍。",
+      "sourceName": "中新网",
+      "sourceUrl": "https://www.chinanews.com.cn/sh/2026/12-20/10751889.shtml",
+      "region": "domestic",
+      "priority": 12,
+      "generatedAt": "2026-12-20T04:49:26.879Z"
+    },
+    {
+      "date": "2026-12-20",
+      "domain": "互联网",
+      "title": "网传 DeepSeek 推出申请制闭源网络安全模型",
+      "subtitle": "知乎热榜讨论称，该模型加密思维链、闭源且需企业资质与保证金申请，真实性待官方确认。",
+      "sourceName": "知乎热榜",
+      "sourceUrl": "https://www.zhihu.com/question/2117443676691550726",
+      "region": "domestic",
+      "priority": 13,
+      "generatedAt": "2026-12-20T04:49:26.879Z",
+      "sourceType": "hotTrend",
+      "trendPlatforms": [
+        "知乎热榜"
+      ],
+      "trendRank": 12
+    },
+    {
+      "date": "2026-12-20",
+      "domain": "民生",
+      "title": "雨雪冰冻天气来袭 多举措护航考研路",
+      "subtitle": "12月19日是2027年全国硕士研究生招生考试首日，各地多部门联动保障考生赴考。",
+      "sourceName": "央视新闻",
+      "sourceUrl": "https://news.cctv.com/2026/12/20/ARTIYwfLVHLTytwe1x6ctbdf261219.shtml",
+      "region": "domestic",
+      "priority": 14,
+      "generatedAt": "2026-12-20T04:49:26.879Z"
+    },
+    {
+      "date": "2026-12-20",
+      "domain": "民生",
+      "title": "多所小而精大学扩大招生范围",
+      "subtitle": "第一财经报道，多所“小而精”高校扩大招生范围，相关招生变化引发关注。",
+      "sourceName": "第一财经",
+      "sourceUrl": "https://www.yicai.com/news/103497990.html",
+      "region": "domestic",
+      "priority": 15,
+      "generatedAt": "2026-12-20T04:49:26.879Z"
+    }
+  ]
+}

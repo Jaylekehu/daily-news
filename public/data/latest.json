@@ -1,190 +1,180 @@
 {
-  "date": "2026-12-19",
-  "generatedAt": "2026-12-19T04:58:50.930Z",
+  "date": "2026-12-20",
+  "generatedAt": "2026-12-20T04:49:26.879Z",
   "meta": {
-    "hotTrendCandidates": 6,
-    "hotTrendItems": 3
+    "hotTrendCandidates": 5,
+    "hotTrendItems": 1
   },
   "items": [
     {
-      "date": "2026-12-19",
-      "domain": "民生",
-      "title": "中央农村工作会议在京召开 部署2027年“三农”工作",
-      "subtitle": "会议部署明年“三农”工作，强调持续筑牢基础，推动“三农”工作再上新台阶。",
-      "sourceName": "新华社",
-      "sourceUrl": "https://www.news.cn/politics/leaders/20261218/fa078f12e86647a9a5cb3d041a25d10e/c.html",
-      "region": "domestic",
-      "priority": 1,
-      "generatedAt": "2026-12-19T04:58:50.930Z"
-    },
-    {
-      "date": "2026-12-19",
+      "date": "2026-12-20",
       "domain": "大模型",
-      "title": "习近平主席指引智能技术发展“以人为本、向上向善”",
-      "subtitle": "新华社报道聚焦智能技术发展的方向与价值取向，强调以人为本、向上向善。",
-      "sourceName": "新华社",
-      "sourceUrl": "https://www.news.cn/politics/xxjxs/20261218/695d669aa5c644a9a73a30b01e6ae1bc/c.html",
-      "region": "domestic",
-      "priority": 2,
-      "generatedAt": "2026-12-19T04:58:50.930Z"
-    },
-    {
-      "date": "2026-12-19",
-      "domain": "民生",
-      "title": "会宁5.8级地震震后安置有序推进 板房搭建加速",
-      "subtitle": "截至12月18日17时，累计1077间板房运达各安置点，其中881间完成建设，供电、取暖、就餐等生活保障同步推进。",
-      "sourceName": "央视新闻",
-      "sourceUrl": "https://news.cctv.com/2026/12/19/ARTIWv7pSbwCTZIySP0xG3Ie261218.shtml",
-      "region": "domestic",
-      "priority": 3,
-      "generatedAt": "2026-12-19T04:58:50.930Z"
-    },
-    {
-      "date": "2026-12-19",
-      "domain": "财经",
-      "title": "多部门发布最新数据 涉及能源、金融、物流等领域",
-      "subtitle": "央视新闻通过一组数字呈现能源、金融、物流等多个领域的最新数据，反映经济发展活力。",
-      "sourceName": "央视新闻",
-      "sourceUrl": "https://news.cctv.com/2026/12/19/ARTIKMk0Mn72jNk0B3Bjk8UZ261218.shtml",
-      "region": "domestic",
-      "priority": 4,
-      "generatedAt": "2026-12-19T04:58:50.930Z"
-    },
-    {
-      "date": "2026-12-19",
-      "domain": "交通",
-      "title": "南京地铁机场线列车弓网打火 乘客破窗后有序疏散",
-      "subtitle": "12月18日8时44分禄口机场站出现异响与烟雾，乘客用应急锤敲碎列车及站台门玻璃，8时58分恢复正常运营，无人员受伤。",
-      "sourceName": "知乎热榜",
-      "sourceUrl": "https://www.zhihu.com/question/2117255931318891964",
-      "region": "domestic",
-      "priority": 5,
-      "generatedAt": "2026-12-19T04:58:50.930Z",
-      "sourceType": "hotTrend",
-      "trendPlatforms": [
-        "知乎热榜"
-      ],
-      "trendRank": 4
-    },
-    {
-      "date": "2026-12-19",
-      "domain": "国际",
-      "title": "特朗普称芯片由中国台湾制造 谈美半导体出口管制",
-      "subtitle": "当地时间12月18日，特朗普回应美国先进半导体出口管制问题时称，美国不生产芯片，确切来说是在中国台湾制造。",
-      "sourceName": "百度热搜",
-      "sourceUrl": "https://www.baidu.com/s?wd=%E7%89%B9%E6%9C%97%E6%99%AE%EF%BC%9A%E8%8A%AF%E7%89%87%E6%98%AF%E4%B8%AD%E5%9B%BD%E5%8F%B0%E6%B9%BE%E5%88%B6%E9%80%A0%E7%9A%84&sa=fyb_news&rsv_dl=fyb_news",
-      "region": "international",
-      "priority": 6,
-      "generatedAt": "2026-12-19T04:58:50.930Z",
-      "sourceType": "hotTrend",
-      "trendPlatforms": [
-        "百度热搜"
-      ],
-      "trendRank": 6
-    },
-    {
-      "date": "2026-12-19",
-      "domain": "大模型",
-      "title": "路透科技：人工智能与芯片供应链报道",
-      "subtitle": "路透社科技频道持续追踪AI技术、芯片与算力供应链的国际动态。",
+      "title": "路透科技频道：AI 相关报道更新",
+      "subtitle": "来源为路透社科技频道首页，聚焦人工智能与大模型相关报道，具体内容以原页面为准。",
       "sourceName": "Reuters",
       "sourceUrl": "https://www.reuters.com/technology/",
       "region": "international",
-      "priority": 7,
-      "generatedAt": "2026-12-19T04:58:50.930Z"
+      "priority": 1,
+      "generatedAt": "2026-12-20T04:49:26.879Z"
     },
     {
-      "date": "2026-12-19",
-      "domain": "国际",
-      "title": "美联社科技：AI监管与科技产业动向",
-      "subtitle": "美联社科技频道汇集人工智能治理、监管政策与科技产业报道。",
+      "date": "2026-12-20",
+      "domain": "大模型",
+      "title": "美联社科技频道：AI 相关报道更新",
+      "subtitle": "来源为美联社科技频道首页，汇集人工智能与大模型相关报道，具体内容以原页面为准。",
       "sourceName": "AP Technology",
       "sourceUrl": "https://apnews.com/hub/technology",
       "region": "international",
-      "priority": 8,
-      "generatedAt": "2026-12-19T04:58:50.930Z"
+      "priority": 2,
+      "generatedAt": "2026-12-20T04:49:26.879Z"
     },
     {
-      "date": "2026-12-19",
+      "date": "2026-12-20",
       "domain": "大模型",
-      "title": "The Verge AI：大模型与产品动态",
-      "subtitle": "该频道聚焦人工智能产品、模型能力与行业竞争的最新报道。",
+      "title": "The Verge AI 频道：AI 报道更新",
+      "subtitle": "来源为 The Verge 人工智能频道首页，关注大模型与 AI 产品动态，具体内容以原页面为准。",
       "sourceName": "The Verge AI",
       "sourceUrl": "https://www.theverge.com/ai-artificial-intelligence",
       "region": "international",
-      "priority": 9,
-      "generatedAt": "2026-12-19T04:58:50.930Z"
+      "priority": 3,
+      "generatedAt": "2026-12-20T04:49:26.879Z"
     },
     {
-      "date": "2026-12-19",
-      "domain": "互联网",
-      "title": "TechCrunch AI：AI创业与商业化观察",
-      "subtitle": "科技创投媒体关注AI初创公司融资、算力投入与商业化路径。",
-      "sourceName": "TechCrunch AI",
-      "sourceUrl": "https://techcrunch.com/category/artificial-intelligence/",
-      "region": "international",
-      "priority": 10,
-      "generatedAt": "2026-12-19T04:58:50.930Z"
-    },
-    {
-      "date": "2026-12-19",
+      "date": "2026-12-20",
       "domain": "大模型",
-      "title": "Anthropic新闻：模型安全与能力进展",
-      "subtitle": "Anthropic官方新闻页发布模型安全研究、能力更新与公司动态。",
-      "sourceName": "Anthropic News",
-      "sourceUrl": "https://www.anthropic.com/news",
+      "title": "OpenAI 官方新闻页：AI 动态更新",
+      "subtitle": "来源为 OpenAI 官方新闻页，聚焦模型、研究与安全相关公告，具体内容以原页面为准。",
+      "sourceName": "OpenAI Blog",
+      "sourceUrl": "https://openai.com/news/",
       "region": "international",
-      "priority": 11,
-      "generatedAt": "2026-12-19T04:58:50.930Z"
+      "priority": 4,
+      "generatedAt": "2026-12-20T04:49:26.879Z"
     },
     {
-      "date": "2026-12-19",
+      "date": "2026-12-20",
       "domain": "国际",
-      "title": "枪杀美医保巨头CEO的路易吉被判35年监禁",
-      "subtitle": "美联邦法院12月18日判处其35年零5个月监禁，超过联邦量刑指南范围但低于检方求刑；纽约州谋杀指控定于2027年2月开庭。",
-      "sourceName": "知乎热榜",
-      "sourceUrl": "https://www.zhihu.com/question/2117518434930128048",
+      "title": "特朗普：不把芯片卖给生产它的地方很荒唐",
+      "subtitle": "央视报道，特朗普称美国几乎不生产芯片，芯片在中国台湾生产，限制向生产地出售“相当荒唐”。",
+      "sourceName": "央视新闻",
+      "sourceUrl": "https://tv.cctv.com/2026/12/20/VIDEaSvxeG3vWPB6THXqkSUM261220.shtml",
       "region": "international",
+      "priority": 5,
+      "generatedAt": "2026-12-20T04:49:26.879Z"
+    },
+    {
+      "date": "2026-12-20",
+      "domain": "民生",
+      "title": "明年将适当提高城乡居民基础养老金",
+      "subtitle": "第18届中国经济年会消息，2027年国家将适当提高城乡居民基础养老金和退休人员基本养老金，向待遇较低群体倾斜。",
+      "sourceName": "中新网",
+      "sourceUrl": "https://www.chinanews.com.cn/sh/2026/12-20/10751914.shtml",
+      "region": "domestic",
+      "priority": 6,
+      "generatedAt": "2026-12-20T04:49:26.879Z"
+    },
+    {
+      "date": "2026-12-20",
+      "domain": "财经",
+      "title": "韩文秀：制定实施促进居民增收政策措施",
+      "subtitle": "中央财办副主任韩文秀在第18届中国经济年会表示，要以高质量发展促进居民增收，并整治“内卷式”竞争。",
+      "sourceName": "第一财经",
+      "sourceUrl": "https://www.yicai.com/brief/103498250.html",
+      "region": "domestic",
+      "priority": 7,
+      "generatedAt": "2026-12-20T04:49:26.879Z"
+    },
+    {
+      "date": "2026-12-20",
+      "domain": "财经",
+      "title": "前11个月全国一般公共预算收入平稳增长",
+      "subtitle": "央视新闻披露前11个月全国一般公共预算收入数据，收入保持平稳增长。",
+      "sourceName": "央视新闻",
+      "sourceUrl": "https://tv.cctv.com/2026/12/20/VIDEe3BmGxD4CnWimnyM6qZ7261220.shtml",
+      "region": "domestic",
+      "priority": 8,
+      "generatedAt": "2026-12-20T04:49:26.879Z"
+    },
+    {
+      "date": "2026-12-20",
+      "domain": "互联网",
+      "title": "6G试点启动 未来将展现哪些新图景",
+      "subtitle": "中新网报道，6G试点启动，相关技术演进与应用场景受到关注。",
+      "sourceName": "中新网",
+      "sourceUrl": "https://www.chinanews.com.cn/cj/2026/12-20/10751894.shtml",
+      "region": "domestic",
+      "priority": 9,
+      "generatedAt": "2026-12-20T04:49:26.879Z"
+    },
+    {
+      "date": "2026-12-20",
+      "domain": "交通",
+      "title": "C919首飞澳门 国产大飞机实现港澳全覆盖",
+      "subtitle": "中新网报道，C919首飞澳门，国产大飞机实现香港、澳门航线全覆盖。",
+      "sourceName": "中新网",
+      "sourceUrl": "https://www.chinanews.com.cn/ga/shipin/2026/12-20/news1078474.shtml",
+      "region": "domestic",
+      "priority": 10,
+      "generatedAt": "2026-12-20T04:49:26.879Z"
+    },
+    {
+      "date": "2026-12-20",
+      "domain": "互联网",
+      "title": "中通快递全面自查自纠 暂停涉事网点国际业务",
+      "subtitle": "据央视新闻，针对“境外直邮”实为青岛发货的报道，中通成立专项组自查自纠并配合调查。",
+      "sourceName": "第一财经",
+      "sourceUrl": "https://www.yicai.com/brief/103498242.html",
+      "region": "domestic",
+      "priority": 11,
+      "generatedAt": "2026-12-20T04:49:26.879Z"
+    },
+    {
+      "date": "2026-12-20",
+      "domain": "民生",
+      "title": "价差最高10倍：揭开外卖“偷换主料”障眼法",
+      "subtitle": "中新网调查报道关注外卖“偷换主料”现象，部分产品价差最高可达10倍。",
+      "sourceName": "中新网",
+      "sourceUrl": "https://www.chinanews.com.cn/sh/2026/12-20/10751889.shtml",
+      "region": "domestic",
       "priority": 12,
-      "generatedAt": "2026-12-19T04:58:50.930Z",
+      "generatedAt": "2026-12-20T04:49:26.879Z"
+    },
+    {
+      "date": "2026-12-20",
+      "domain": "互联网",
+      "title": "网传 DeepSeek 推出申请制闭源网络安全模型",
+      "subtitle": "知乎热榜讨论称，该模型加密思维链、闭源且需企业资质与保证金申请，真实性待官方确认。",
+      "sourceName": "知乎热榜",
+      "sourceUrl": "https://www.zhihu.com/question/2117443676691550726",
+      "region": "domestic",
+      "priority": 13,
+      "generatedAt": "2026-12-20T04:49:26.879Z",
       "sourceType": "hotTrend",
       "trendPlatforms": [
         "知乎热榜"
       ],
-      "trendRank": 2
+      "trendRank": 12
     },
     {
-      "date": "2026-12-19",
-      "domain": "财经",
-      "title": "我国四川盆地首个亿吨级页岩油田诞生",
-      "subtitle": "新华社报道，四川盆地页岩油勘探取得突破，形成亿吨级页岩油田。",
-      "sourceName": "新华社",
-      "sourceUrl": "https://www.news.cn/fortune/20261218/cc2dc7bcba844281867444f0c96faae2/c.html",
-      "region": "domestic",
-      "priority": 13,
-      "generatedAt": "2026-12-19T04:58:50.930Z"
-    },
-    {
-      "date": "2026-12-19",
-      "domain": "交通",
-      "title": "清花高速通过交工验收 计划12月27日开通",
-      "subtitle": "中新网报道，清花高速已完成交工验收，按计划将于12月27日开通。",
-      "sourceName": "中新网",
-      "sourceUrl": "https://www.chinanews.com.cn/dwq/2026/12-19/10751534.shtml",
+      "date": "2026-12-20",
+      "domain": "民生",
+      "title": "雨雪冰冻天气来袭 多举措护航考研路",
+      "subtitle": "12月19日是2027年全国硕士研究生招生考试首日，各地多部门联动保障考生赴考。",
+      "sourceName": "央视新闻",
+      "sourceUrl": "https://news.cctv.com/2026/12/20/ARTIYwfLVHLTytwe1x6ctbdf261219.shtml",
       "region": "domestic",
       "priority": 14,
-      "generatedAt": "2026-12-19T04:58:50.930Z"
+      "generatedAt": "2026-12-20T04:49:26.879Z"
     },
     {
-      "date": "2026-12-19",
-      "domain": "汽车",
-      "title": "江淮汽车：召回车辆对当期经营业绩不产生重大影响",
-      "subtitle": "工信部、中央网信办、市场监管总局通报尊界V800制动踏板总成支架断裂问题调查情况后，公司作出回应。",
+      "date": "2026-12-20",
+      "domain": "民生",
+      "title": "多所小而精大学扩大招生范围",
+      "subtitle": "第一财经报道，多所“小而精”高校扩大招生范围，相关招生变化引发关注。",
       "sourceName": "第一财经",
-      "sourceUrl": "https://www.yicai.com/brief/103497915.html",
+      "sourceUrl": "https://www.yicai.com/news/103497990.html",
       "region": "domestic",
       "priority": 15,
-      "generatedAt": "2026-12-19T04:58:50.930Z"
+      "generatedAt": "2026-12-20T04:49:26.879Z"
     }
   ]
 }
