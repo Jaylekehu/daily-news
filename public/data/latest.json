@@ -1,175 +1,175 @@
 {
-  "date": "2026-12-21",
-  "generatedAt": "2026-12-21T05:22:52.397Z",
+  "date": "2026-12-22",
+  "generatedAt": "2026-12-22T06:36:10.941Z",
   "meta": {
     "hotTrendCandidates": 0,
     "hotTrendItems": 0
   },
   "items": [
     {
-      "date": "2026-12-21",
+      "date": "2026-12-22",
       "domain": "民生",
-      "title": "中央纪委国家监委三年集中整治群众身边不正之风和腐败问题",
-      "subtitle": "自2024年起，中央纪委国家监委在全国开展群众身边不正之风和腐败问题集中整治，回应群众体感最强的“痛点”。",
-      "sourceName": "央视新闻",
-      "sourceUrl": "https://news.cctv.com/2026/12/21/ARTIadSsMkuJXrWVei7f8DYZ261221.shtml",
+      "title": "中央政治局常委会部署甘肃会宁抗震救灾工作",
+      "subtitle": "会议于12月22日召开，研究部署甘肃会宁抗震救灾工作，习近平总书记主持会议。",
+      "sourceName": "新华社",
+      "sourceUrl": "https://www.news.cn/politics/leaders/20261222/d3cb20e0d3bd4c91a34f7a723e5473d8/c.html",
       "region": "domestic",
       "priority": 1,
-      "generatedAt": "2026-12-21T05:22:52.397Z"
+      "generatedAt": "2026-12-22T06:36:10.941Z"
     },
     {
-      "date": "2026-12-21",
+      "date": "2026-12-22",
+      "domain": "民生",
+      "title": "明年将适当提高养老金，打通住房卖旧买新通道",
+      "subtitle": "央视新闻报道，养老金调整向待遇较低群体倾斜，多措并举扩需求、打通住房卖旧买新通道。",
+      "sourceName": "央视新闻",
+      "sourceUrl": "https://news.cctv.com/2026/12/22/ARTI3s27QxdwM26kFLRIlk3w261222.shtml",
+      "region": "domestic",
+      "priority": 2,
+      "generatedAt": "2026-12-22T06:36:10.941Z"
+    },
+    {
+      "date": "2026-12-22",
+      "domain": "民生",
+      "title": "中央财政下达36.6亿元救助资金，保障受灾群众过冬",
+      "subtitle": "央视新闻报道，中央财政下达36.6亿元救助资金，用于保障受灾群众安全温暖过冬。",
+      "sourceName": "央视新闻",
+      "sourceUrl": "https://tv.cctv.com/2026/12/22/VIDEAzIurIu8q1CxIp8j0qob261222.shtml",
+      "region": "domestic",
+      "priority": 3,
+      "generatedAt": "2026-12-22T06:36:10.941Z"
+    },
+    {
+      "date": "2026-12-22",
+      "domain": "民生",
+      "title": "多部门抓生产保供给，国内化肥产量稳、价格稳",
+      "subtitle": "央视新闻报道，今年国际化肥价格大幅上涨，国内稳价保供为粮食产量再创新高夯实基础。",
+      "sourceName": "央视新闻",
+      "sourceUrl": "https://news.cctv.com/2026/12/22/ARTId6kddfa603CtxBe4aHu7261222.shtml",
+      "region": "domestic",
+      "priority": 4,
+      "generatedAt": "2026-12-22T06:36:10.941Z"
+    },
+    {
+      "date": "2026-12-22",
+      "domain": "其他",
+      "title": "我国成功发射微厘空间低轨卫星系统07组01星02星",
+      "subtitle": "12月22日2时37分在酒泉卫星发射中心使用快舟一号甲运载火箭发射，卫星进入预定轨道。",
+      "sourceName": "新华社",
+      "sourceUrl": "https://www.news.cn/tech/20261222/34d9899c207447aaa32c6b02d7b6f26d/c.html",
+      "region": "domestic",
+      "priority": 5,
+      "generatedAt": "2026-12-22T06:36:10.941Z"
+    },
+    {
+      "date": "2026-12-22",
+      "domain": "交通",
+      "title": "明年我国将实施10万公里农村公路修复性养护工程",
+      "subtitle": "第一财经援引央视新闻，今年以来完成农村公路养护工程16.9万公里，安全生命防护工程6.5万公里。",
+      "sourceName": "第一财经",
+      "sourceUrl": "https://www.yicai.com/brief/103501262.html",
+      "region": "domestic",
+      "priority": 6,
+      "generatedAt": "2026-12-22T06:36:10.941Z"
+    },
+    {
+      "date": "2026-12-22",
+      "domain": "交通",
+      "title": "厦金大桥（厦门段）海上主线桥完成交工验收",
+      "subtitle": "据央视新闻，海上主线桥经现场勘探和综合评审完成验收，具备通车运营条件。",
+      "sourceName": "第一财经",
+      "sourceUrl": "https://www.yicai.com/brief/103501336.html",
+      "region": "domestic",
+      "priority": 7,
+      "generatedAt": "2026-12-22T06:36:10.941Z"
+    },
+    {
+      "date": "2026-12-22",
+      "domain": "大模型",
+      "title": "用户和DeepSeek聊天要花钱了？",
+      "subtitle": "第一财经发文关注用户与DeepSeek对话是否需要付费的问题。",
+      "sourceName": "第一财经",
+      "sourceUrl": "https://www.yicai.com/news/103500267.html",
+      "region": "domestic",
+      "priority": 8,
+      "generatedAt": "2026-12-22T06:36:10.941Z"
+    },
+    {
+      "date": "2026-12-22",
+      "domain": "大模型",
+      "title": "MiniMax与四家国产EDA企业达成战略合作",
+      "subtitle": "第一财经报道，合作包括与华大九天研芯片设计智能体、与概伦电子开展模拟芯片设计等。",
+      "sourceName": "第一财经",
+      "sourceUrl": "https://www.yicai.com/brief/103501275.html",
+      "region": "domestic",
+      "priority": 9,
+      "generatedAt": "2026-12-22T06:36:10.941Z"
+    },
+    {
+      "date": "2026-12-22",
+      "domain": "互联网",
+      "title": "AI“培训贷”，盯上年轻人",
+      "subtitle": "中新网报道AI培训相关贷款现象，关注其给年轻群体带来的风险。",
+      "sourceName": "中新网",
+      "sourceUrl": "https://www.chinanews.com.cn/sh/2026/12-22/10752873.shtml",
+      "region": "domestic",
+      "priority": 10,
+      "generatedAt": "2026-12-22T06:36:10.941Z"
+    },
+    {
+      "date": "2026-12-22",
       "domain": "国际",
-      "title": "路透科技频道：聚焦人工智能与全球科技产业动态",
-      "subtitle": "路透社科技频道持续跟踪人工智能、芯片与算力等领域的最新进展及监管动向（来源为频道首页）。",
+      "title": "路透科技：全球AI、芯片与科技产业报道",
+      "subtitle": "候选为路透社科技频道首页，汇集人工智能、芯片与科技产业报道，具体条目以链接页为准。",
       "sourceName": "Reuters",
       "sourceUrl": "https://www.reuters.com/technology/",
       "region": "international",
-      "priority": 2,
-      "generatedAt": "2026-12-21T05:22:52.397Z"
+      "priority": 11,
+      "generatedAt": "2026-12-22T06:36:10.941Z"
     },
     {
-      "date": "2026-12-21",
-      "domain": "互联网",
-      "title": "我国成功发射卫星互联网低轨32组卫星",
-      "subtitle": "新华社发布现场图片，记录我国成功发射卫星互联网低轨32组卫星。",
-      "sourceName": "新华社",
-      "sourceUrl": "https://www.news.cn/photo/20261221/4c2423ae02124627b3383c92b3b0f137/c.html",
-      "region": "domestic",
-      "priority": 3,
-      "generatedAt": "2026-12-21T05:22:52.397Z"
-    },
-    {
-      "date": "2026-12-21",
+      "date": "2026-12-22",
       "domain": "大模型",
-      "title": "紫东太初发布并开源多模态具身基座模型ZDTaichu5.1-4B",
-      "subtitle": "该模型面向物理世界理解与长程具身行动，兼具感知、推理、规划与机器人自主控制能力。",
-      "sourceName": "第一财经",
-      "sourceUrl": "https://www.yicai.com/brief/103499194.html",
-      "region": "domestic",
-      "priority": 4,
-      "generatedAt": "2026-12-21T05:22:52.397Z"
-    },
-    {
-      "date": "2026-12-21",
-      "domain": "国际",
-      "title": "美联社科技频道：AI应用与产业报道聚合",
-      "subtitle": "美联社科技板块汇总人工智能、平台经济与消费电子领域的最新报道（来源为频道首页）。",
-      "sourceName": "AP Technology",
-      "sourceUrl": "https://apnews.com/hub/technology",
-      "region": "international",
-      "priority": 5,
-      "generatedAt": "2026-12-21T05:22:52.397Z"
-    },
-    {
-      "date": "2026-12-21",
-      "domain": "财经",
-      "title": "前11月长三角地区外贸进出口超19万亿元",
-      "subtitle": "数据显示，今年前11个月长三角地区外贸进出口规模超过19万亿元。",
-      "sourceName": "央视新闻",
-      "sourceUrl": "https://tv.cctv.com/2026/12/21/VIDE9HQpxDr5lwfGNTA0PIKu261221.shtml",
-      "region": "domestic",
-      "priority": 6,
-      "generatedAt": "2026-12-21T05:22:52.397Z"
-    },
-    {
-      "date": "2026-12-21",
-      "domain": "民生",
-      "title": "两部门下达36.6亿元 全力保障受灾群众安全温暖过冬",
-      "subtitle": "财政部、应急管理部组织开展全国受灾群众冬春救助工作，近日下达36.6亿元中央冬春救助资金。",
-      "sourceName": "中新网",
-      "sourceUrl": "https://www.chinanews.com.cn/gn/2026/12-21/10752298.shtml",
-      "region": "domestic",
-      "priority": 7,
-      "generatedAt": "2026-12-21T05:22:52.397Z"
-    },
-    {
-      "date": "2026-12-21",
-      "domain": "民生",
-      "title": "甘肃会宁5.8级地震抗震救灾见闻：风雪之中人民至上",
-      "subtitle": "甘肃会宁发生5.8级地震后，当地在风雪天气中开展抗震救灾工作。",
-      "sourceName": "中新网",
-      "sourceUrl": "https://www.chinanews.com.cn/gn/2026/12-21/10752276.shtml",
-      "region": "domestic",
-      "priority": 8,
-      "generatedAt": "2026-12-21T05:22:52.397Z"
-    },
-    {
-      "date": "2026-12-21",
-      "domain": "国际",
-      "title": "The Verge AI频道：模型迭代与产品动态观察",
-      "subtitle": "The Verge人工智能频道报道大模型产品、消费级AI应用与行业竞争的最新动向（来源为频道首页）。",
+      "title": "The Verge AI频道：大模型与AI产品动态",
+      "subtitle": "候选为The Verge人工智能栏目首页，聚焦大模型与AI产品进展，具体条目以链接页为准。",
       "sourceName": "The Verge AI",
       "sourceUrl": "https://www.theverge.com/ai-artificial-intelligence",
       "region": "international",
-      "priority": 9,
-      "generatedAt": "2026-12-21T05:22:52.397Z"
+      "priority": 12,
+      "generatedAt": "2026-12-22T06:36:10.941Z"
     },
     {
-      "date": "2026-12-21",
-      "domain": "交通",
-      "title": "各地“硬核”除冰雪刷屏 科技创新为城市治理提速",
-      "subtitle": "雨雪停歇后各地加紧除冰清雪，一些“硬核”除冰操作引发网友和观众热议。",
-      "sourceName": "央视新闻",
-      "sourceUrl": "https://news.cctv.com/2026/12/21/ARTIpQIObaDcGJg1Rg0lIrL7261221.shtml",
-      "region": "domestic",
-      "priority": 10,
-      "generatedAt": "2026-12-21T05:22:52.397Z"
-    },
-    {
-      "date": "2026-12-21",
-      "domain": "财经",
-      "title": "LPR平稳收官！2026全年“原地不动”，2027年会降吗？",
-      "subtitle": "第一财经报道，2026年贷款市场报价利率（LPR）全年“原地不动”，并关注2027年走势。",
-      "sourceName": "第一财经",
-      "sourceUrl": "https://www.yicai.com/news/103499161.html",
-      "region": "domestic",
-      "priority": 11,
-      "generatedAt": "2026-12-21T05:22:52.397Z"
-    },
-    {
-      "date": "2026-12-21",
-      "domain": "国际",
-      "title": "TechCrunch AI频道：AI创业与投融资动向",
-      "subtitle": "TechCrunch人工智能频道聚焦AI初创公司、融资交易与商业化进展（来源为频道首页）。",
+      "date": "2026-12-22",
+      "domain": "互联网",
+      "title": "TechCrunch AI：AI创业与融资报道入口",
+      "subtitle": "候选为TechCrunch人工智能分类页，关注AI创业公司动态，具体条目以链接页为准。",
       "sourceName": "TechCrunch AI",
       "sourceUrl": "https://techcrunch.com/category/artificial-intelligence/",
       "region": "international",
-      "priority": 12,
-      "generatedAt": "2026-12-21T05:22:52.397Z"
+      "priority": 13,
+      "generatedAt": "2026-12-22T06:36:10.941Z"
     },
     {
-      "date": "2026-12-21",
-      "domain": "国际",
-      "title": "Anthropic新闻页：模型安全与政策研究动态",
-      "subtitle": "Anthropic新闻页集中发布其模型进展、安全研究与相关政策议题信息（来源为官方新闻首页）。",
+      "date": "2026-12-22",
+      "domain": "大模型",
+      "title": "OpenAI新闻页：模型发布与安全研究动态",
+      "subtitle": "候选为OpenAI官方新闻首页，汇总模型发布与安全研究动态，具体条目以链接页为准。",
+      "sourceName": "OpenAI Blog",
+      "sourceUrl": "https://openai.com/news/",
+      "region": "international",
+      "priority": 14,
+      "generatedAt": "2026-12-22T06:36:10.941Z"
+    },
+    {
+      "date": "2026-12-22",
+      "domain": "大模型",
+      "title": "Anthropic新闻页：模型安全与政策动态",
+      "subtitle": "候选为Anthropic官方新闻首页，汇总模型安全与相关政策动态，具体条目以链接页为准。",
       "sourceName": "Anthropic News",
       "sourceUrl": "https://www.anthropic.com/news",
       "region": "international",
-      "priority": 13,
-      "generatedAt": "2026-12-21T05:22:52.397Z"
-    },
-    {
-      "date": "2026-12-21",
-      "domain": "交通",
-      "title": "广东中山东部外环高速公路一期工程通车",
-      "subtitle": "央视新闻报道，广东中山东部外环高速公路一期工程建成通车。",
-      "sourceName": "央视新闻",
-      "sourceUrl": "https://tv.cctv.com/2026/12/21/VIDEIji9ZHYlF3xlQ1MTkn3J261221.shtml",
-      "region": "domestic",
-      "priority": 14,
-      "generatedAt": "2026-12-21T05:22:52.397Z"
-    },
-    {
-      "date": "2026-12-21",
-      "domain": "互联网",
-      "title": "宣称可屏蔽安检 电商平台售“藏手机神器”",
-      "subtitle": "央视新闻报道，有电商平台商家宣称所售“藏手机神器”可屏蔽安检。",
-      "sourceName": "央视新闻",
-      "sourceUrl": "https://tv.cctv.com/2026/12/21/VIDEr2SoFwN59r17p5n1yl3y261221.shtml",
-      "region": "domestic",
       "priority": 15,
-      "generatedAt": "2026-12-21T05:22:52.397Z"
+      "generatedAt": "2026-12-22T06:36:10.941Z"
     }
   ]
 }
