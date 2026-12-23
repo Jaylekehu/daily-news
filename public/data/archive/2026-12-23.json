@@ -1,0 +1,175 @@
+{
+  "date": "2026-12-23",
+  "generatedAt": "2026-12-23T05:51:09.002Z",
+  "meta": {
+    "hotTrendCandidates": 0,
+    "hotTrendItems": 0
+  },
+  "items": [
+    {
+      "date": "2026-12-23",
+      "domain": "其他",
+      "title": "习近平对全国老干部工作作出重要指示",
+      "subtitle": "全国老干部工作先进集体和先进个人表彰大会举行，蔡奇出席并讲话。",
+      "sourceName": "新华社",
+      "sourceUrl": "https://www.news.cn/politics/leaders/20261223/a926a8f2d14f4a62aa9c925cc6e262b8/c.html",
+      "region": "domestic",
+      "priority": 1,
+      "generatedAt": "2026-12-23T05:51:09.002Z"
+    },
+    {
+      "date": "2026-12-23",
+      "domain": "大模型",
+      "title": "OpenAI 官方新闻页：模型与产品动态",
+      "subtitle": "来源为 OpenAI 官网新闻页面，可用于跟踪其模型、产品与安全相关发布。",
+      "sourceName": "OpenAI Blog",
+      "sourceUrl": "https://openai.com/news/",
+      "region": "international",
+      "priority": 2,
+      "generatedAt": "2026-12-23T05:51:09.002Z"
+    },
+    {
+      "date": "2026-12-23",
+      "domain": "大模型",
+      "title": "Anthropic 官方新闻：模型安全与政策动态",
+      "subtitle": "来源为 Anthropic 官网新闻页面，可用于跟踪模型安全与政策相关公告。",
+      "sourceName": "Anthropic News",
+      "sourceUrl": "https://www.anthropic.com/news",
+      "region": "international",
+      "priority": 3,
+      "generatedAt": "2026-12-23T05:51:09.002Z"
+    },
+    {
+      "date": "2026-12-23",
+      "domain": "民生",
+      "title": "开启数九寒天 未来10天多地气温将大起大落",
+      "subtitle": "冬至是北半球昼最短、夜最长的一天，也是数九寒天的开始，意味着隆冬时节到来。",
+      "sourceName": "央视新闻",
+      "sourceUrl": "https://news.cctv.com/2026/12/23/ARTI0NOTyeN9IxO1qkSLowBu261223.shtml",
+      "region": "domestic",
+      "priority": 4,
+      "generatedAt": "2026-12-23T05:51:09.002Z"
+    },
+    {
+      "date": "2026-12-23",
+      "domain": "民生",
+      "title": "国家医保局：创新药等新上市药品首发价格形成机制明年1月1日实施",
+      "subtitle": "国家医保局发出通知建立新上市药品首发价格形成机制，将于2027年1月1日起正式实施。",
+      "sourceName": "央视新闻",
+      "sourceUrl": "https://news.cctv.com/2026/12/23/ARTIWugnxrxBlOLkKeJTFQAO261223.shtml",
+      "region": "domestic",
+      "priority": 5,
+      "generatedAt": "2026-12-23T05:51:09.002Z"
+    },
+    {
+      "date": "2026-12-23",
+      "domain": "大模型",
+      "title": "The Verge AI：人工智能当日报道集",
+      "subtitle": "来源为 The Verge 人工智能频道页面，覆盖 AI 与大模型领域报道。",
+      "sourceName": "The Verge AI",
+      "sourceUrl": "https://www.theverge.com/ai-artificial-intelligence",
+      "region": "international",
+      "priority": 6,
+      "generatedAt": "2026-12-23T05:51:09.002Z"
+    },
+    {
+      "date": "2026-12-23",
+      "domain": "大模型",
+      "title": "TechCrunch AI：人工智能产业与创业动态",
+      "subtitle": "来源为 TechCrunch 人工智能栏目页面，关注 AI 创业公司与产业进展。",
+      "sourceName": "TechCrunch AI",
+      "sourceUrl": "https://techcrunch.com/category/artificial-intelligence/",
+      "region": "international",
+      "priority": 7,
+      "generatedAt": "2026-12-23T05:51:09.002Z"
+    },
+    {
+      "date": "2026-12-23",
+      "domain": "国际",
+      "title": "路透社科技频道：国际 AI 与前沿科技动态",
+      "subtitle": "来源为路透社科技频道页面，集中呈现人工智能与前沿科技领域当日报道。",
+      "sourceName": "Reuters",
+      "sourceUrl": "https://www.reuters.com/technology/",
+      "region": "international",
+      "priority": 8,
+      "generatedAt": "2026-12-23T05:51:09.002Z"
+    },
+    {
+      "date": "2026-12-23",
+      "domain": "互联网",
+      "title": "调查显示人工智能在中国内地企业贸易部署中已广泛普及",
+      "subtitle": "相关调查显示，人工智能在中国内地企业的贸易相关业务部署中已较为普遍。",
+      "sourceName": "中新网",
+      "sourceUrl": "https://www.chinanews.com.cn/cj/2026/12-23/10753431.shtml",
+      "region": "domestic",
+      "priority": 9,
+      "generatedAt": "2026-12-23T05:51:09.002Z"
+    },
+    {
+      "date": "2026-12-23",
+      "domain": "大模型",
+      "title": "中国互联网金融协会发布《金融大模型应用风险治理指南》",
+      "subtitle": "协会发布两项团体标准，其中《金融大模型应用风险治理指南》经第二届常务理事会2026年第三次会议审议通过。",
+      "sourceName": "第一财经",
+      "sourceUrl": "https://www.yicai.com/brief/103503023.html",
+      "region": "domestic",
+      "priority": 10,
+      "generatedAt": "2026-12-23T05:51:09.002Z"
+    },
+    {
+      "date": "2026-12-23",
+      "domain": "交通",
+      "title": "截至11月底 我国电动汽车充电基础设施超2606万个",
+      "subtitle": "充电基础设施建设持续推进，为新能源汽车出行提供基础设施支撑。",
+      "sourceName": "央视新闻",
+      "sourceUrl": "https://tv.cctv.com/2026/12/23/VIDEerr9hdqQ3VeQ6NIFZOqG261223.shtml",
+      "region": "domestic",
+      "priority": 11,
+      "generatedAt": "2026-12-23T05:51:09.002Z"
+    },
+    {
+      "date": "2026-12-23",
+      "domain": "民生",
+      "title": "全国老旧水库改造首批项目开工",
+      "subtitle": "广东率先启动老旧水库改造提升建设工作，首批改造项目进入开工阶段。",
+      "sourceName": "央视新闻",
+      "sourceUrl": "https://tv.cctv.com/2026/12/23/VIDED6hnem3KKcKiJWPyViYA261223.shtml",
+      "region": "domestic",
+      "priority": 12,
+      "generatedAt": "2026-12-23T05:51:09.002Z"
+    },
+    {
+      "date": "2026-12-23",
+      "domain": "财经",
+      "title": "2027年养老金上调信号明确：补低扶弱，缩小差距",
+      "subtitle": "第一财经报道显示，2027年养老金调整方向指向补低扶弱、缩小待遇差距。",
+      "sourceName": "第一财经",
+      "sourceUrl": "https://www.yicai.com/news/103502163.html",
+      "region": "domestic",
+      "priority": 13,
+      "generatedAt": "2026-12-23T05:51:09.002Z"
+    },
+    {
+      "date": "2026-12-23",
+      "domain": "财经",
+      "title": "“疆电外送”特高压直流工程累计外送电量破万亿千瓦时",
+      "subtitle": "新疆电力外送规模持续扩大，特高压直流工程累计外送电量突破1万亿千瓦时。",
+      "sourceName": "新华社",
+      "sourceUrl": "https://www.news.cn/local/20261222/86d8d8bb658548cf9df661b25d5b24ea/c.html",
+      "region": "domestic",
+      "priority": 14,
+      "generatedAt": "2026-12-23T05:51:09.002Z"
+    },
+    {
+      "date": "2026-12-23",
+      "domain": "财经",
+      "title": "十年间广州跨境电商进出口规模增长近14倍",
+      "subtitle": "广州跨境电商持续扩张，十年间进出口规模增长近14倍。",
+      "sourceName": "中新网",
+      "sourceUrl": "https://www.chinanews.com.cn/dwq/2026/12-23/10753427.shtml",
+      "region": "domestic",
+      "priority": 15,
+      "generatedAt": "2026-12-23T05:51:09.002Z"
+    }
+  ]
+}
