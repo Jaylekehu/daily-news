@@ -1,0 +1,175 @@
+{
+  "date": "2026-12-24",
+  "generatedAt": "2026-12-24T05:55:24.952Z",
+  "meta": {
+    "hotTrendCandidates": 0,
+    "hotTrendItems": 0
+  },
+  "items": [
+    {
+      "date": "2026-12-24",
+      "domain": "民生",
+      "title": "国务院食安办部署元旦春节食品安全 严查网红食品虚假宣传",
+      "subtitle": "国务院食安办印发通知，要求各地加强统筹协调、会同相关部门强化全链条监管合力，保障节日食品安全。",
+      "sourceName": "央视新闻",
+      "sourceUrl": "https://news.cctv.com/2026/12/23/ARTIeKb4NYuroxvR2oQ1ACwj261223.shtml",
+      "region": "domestic",
+      "priority": 1,
+      "generatedAt": "2026-12-24T05:55:24.952Z"
+    },
+    {
+      "date": "2026-12-24",
+      "domain": "民生",
+      "title": "CAR-T医疗服务价格项目纳入医保支付范围",
+      "subtitle": "继一款CAR-T细胞治疗药品纳入医保后，国家医保局对相关医疗服务提出收费规范，价格项目同步纳入医保支付。",
+      "sourceName": "央视新闻",
+      "sourceUrl": "https://news.cctv.com/2026/12/24/ARTILGm5fWJhbU7Ah2eak3UE261224.shtml",
+      "region": "domestic",
+      "priority": 2,
+      "generatedAt": "2026-12-24T05:55:24.952Z"
+    },
+    {
+      "date": "2026-12-24",
+      "domain": "财经",
+      "title": "中美就吉隆坡经贸磋商联合安排延期达成共识",
+      "subtitle": "商务部新闻发言人就中美同意吉隆坡经贸磋商联合安排延期发表谈话。",
+      "sourceName": "中新网",
+      "sourceUrl": "https://www.chinanews.com.cn/cj/2026/12-24/10754037.shtml",
+      "region": "domestic",
+      "priority": 3,
+      "generatedAt": "2026-12-24T05:55:24.952Z"
+    },
+    {
+      "date": "2026-12-24",
+      "domain": "大模型",
+      "title": "腾讯混元发布并开源Hy4.1 flash",
+      "subtitle": "腾讯混元称此次重点改进日常工作、前端编程和电脑操作等能力，模型尤其适用于高频生产力任务。",
+      "sourceName": "第一财经",
+      "sourceUrl": "https://www.yicai.com/brief/103504972.html",
+      "region": "domestic",
+      "priority": 4,
+      "generatedAt": "2026-12-24T05:55:24.952Z"
+    },
+    {
+      "date": "2026-12-24",
+      "domain": "民生",
+      "title": "新一轮寒潮影响我国 多部门联动清雪防寒保民生",
+      "subtitle": "央视新闻报道，面对新一轮寒潮天气，多部门联动开展清雪与防寒保障工作。",
+      "sourceName": "央视新闻",
+      "sourceUrl": "https://tv.cctv.com/2026/12/24/VIDEDjk3xcBjNNws3p5N7KMa261224.shtml",
+      "region": "domestic",
+      "priority": 5,
+      "generatedAt": "2026-12-24T05:55:24.952Z"
+    },
+    {
+      "date": "2026-12-24",
+      "domain": "民生",
+      "title": "我国今年实施城市更新项目近4.8万个",
+      "subtitle": "住房城乡建设部表示，全国设市城市实现体检全覆盖，明年各地将围绕民生实事全面落实城市更新任务。",
+      "sourceName": "中新网",
+      "sourceUrl": "https://www.chinanews.com.cn/gn/2026/12-24/10754049.shtml",
+      "region": "domestic",
+      "priority": 6,
+      "generatedAt": "2026-12-24T05:55:24.952Z"
+    },
+    {
+      "date": "2026-12-24",
+      "domain": "财经",
+      "title": "住房城乡建设部：努力稳住房地产市场",
+      "subtitle": "住房城乡建设部就房地产市场作出表态，强调努力稳住市场。",
+      "sourceName": "中新网",
+      "sourceUrl": "https://www.chinanews.com.cn/gn/2026/12-24/10754036.shtml",
+      "region": "domestic",
+      "priority": 7,
+      "generatedAt": "2026-12-24T05:55:24.952Z"
+    },
+    {
+      "date": "2026-12-24",
+      "domain": "大模型",
+      "title": "河南：构建多场景人工智能气象预报模型",
+      "subtitle": "河南省气象发展“十五五”规划提出，融合卫星、雷达、探空和智能网格实况等数据建设预报预测模型。",
+      "sourceName": "第一财经",
+      "sourceUrl": "https://www.yicai.com/brief/103505026.html",
+      "region": "domestic",
+      "priority": 8,
+      "generatedAt": "2026-12-24T05:55:24.952Z"
+    },
+    {
+      "date": "2026-12-24",
+      "domain": "汽车",
+      "title": "2600万个充电枪算出中国能源安全账",
+      "subtitle": "中新网年终特稿聚焦充电基础设施规模，梳理其背后的能源安全议题。",
+      "sourceName": "中新网",
+      "sourceUrl": "https://www.chinanews.com.cn/cj/2026/12-24/10754038.shtml",
+      "region": "domestic",
+      "priority": 9,
+      "generatedAt": "2026-12-24T05:55:24.952Z"
+    },
+    {
+      "date": "2026-12-24",
+      "domain": "交通",
+      "title": "上海：春节前出租汽车增加投放1万辆",
+      "subtitle": "上海优化出租汽车运力供需平衡，并同步推出就业帮扶举措。",
+      "sourceName": "第一财经",
+      "sourceUrl": "https://www.yicai.com/news/103503925.html",
+      "region": "domestic",
+      "priority": 10,
+      "generatedAt": "2026-12-24T05:55:24.952Z"
+    },
+    {
+      "date": "2026-12-24",
+      "domain": "国际",
+      "title": "路透科技频道：全球AI与芯片算力动态跟踪",
+      "subtitle": "路透社科技频道持续关注人工智能、芯片与算力产业动向，具体报道内容以来源页面为准。",
+      "sourceName": "Reuters",
+      "sourceUrl": "https://www.reuters.com/technology/",
+      "region": "international",
+      "priority": 11,
+      "generatedAt": "2026-12-24T05:55:24.952Z"
+    },
+    {
+      "date": "2026-12-24",
+      "domain": "大模型",
+      "title": "The Verge AI：海外大模型与AI产品动态",
+      "subtitle": "该频道聚焦人工智能产品、模型发布与行业应用，是跟踪海外大模型进展的常用窗口。",
+      "sourceName": "The Verge AI",
+      "sourceUrl": "https://www.theverge.com/ai-artificial-intelligence",
+      "region": "international",
+      "priority": 12,
+      "generatedAt": "2026-12-24T05:55:24.952Z"
+    },
+    {
+      "date": "2026-12-24",
+      "domain": "大模型",
+      "title": "TechCrunch AI：人工智能创业与投融资观察",
+      "subtitle": "该频道关注AI初创公司、融资与商业化进展，反映海外人工智能产业投资风向。",
+      "sourceName": "TechCrunch AI",
+      "sourceUrl": "https://techcrunch.com/category/artificial-intelligence/",
+      "region": "international",
+      "priority": 13,
+      "generatedAt": "2026-12-24T05:55:24.952Z"
+    },
+    {
+      "date": "2026-12-24",
+      "domain": "大模型",
+      "title": "OpenAI官方博客：模型与产品公告发布渠道",
+      "subtitle": "OpenAI通过官方新闻页发布模型、产品与安全相关公告，是观察前沿模型进展的一手来源。",
+      "sourceName": "OpenAI Blog",
+      "sourceUrl": "https://openai.com/news/",
+      "region": "international",
+      "priority": 14,
+      "generatedAt": "2026-12-24T05:55:24.952Z"
+    },
+    {
+      "date": "2026-12-24",
+      "domain": "数码",
+      "title": "三星电机半导体玻璃基板通过博通初步可靠性评估",
+      "subtitle": "该玻璃基板已完成成品封装验证，封装内集成AI芯片与被动元件。",
+      "sourceName": "第一财经",
+      "sourceUrl": "https://www.yicai.com/brief/103505001.html",
+      "region": "international",
+      "priority": 15,
+      "generatedAt": "2026-12-24T05:55:24.952Z"
+    }
+  ]
+}
