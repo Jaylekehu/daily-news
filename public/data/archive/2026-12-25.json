@@ -1,0 +1,175 @@
+{
+  "date": "2026-12-25",
+  "generatedAt": "2026-12-25T05:49:20.163Z",
+  "meta": {
+    "hotTrendCandidates": 0,
+    "hotTrendItems": 0
+  },
+  "items": [
+    {
+      "date": "2026-12-25",
+      "domain": "财经",
+      "title": "多个经济数据发布 涉及能源经贸等领域",
+      "subtitle": "央视新闻报道，近日一系列经济数据发布，涉及能源、经贸等多个领域。",
+      "sourceName": "央视新闻",
+      "sourceUrl": "https://news.cctv.com/2026/12/25/ARTIHZdlTZ1mYvAYQE1oSebn261224.shtml?spm=C94212.PBZrLs0D62ld.EKoevbmLqVHC.15",
+      "region": "domestic",
+      "priority": 1,
+      "generatedAt": "2026-12-25T05:49:20.163Z"
+    },
+    {
+      "date": "2026-12-25",
+      "domain": "财经",
+      "title": "商务部：2027年将推动消费扩容提质",
+      "subtitle": "央视新闻报道，商务部提出2027年推动消费扩容提质。",
+      "sourceName": "央视新闻",
+      "sourceUrl": "https://tv.cctv.com/2026/12/25/VIDED0Zh1wDWB4bIh8Q7e3mr261225.shtml",
+      "region": "domestic",
+      "priority": 2,
+      "generatedAt": "2026-12-25T05:49:20.163Z"
+    },
+    {
+      "date": "2026-12-25",
+      "domain": "汽车",
+      "title": "新国标发布 规范汽车标志提升行车安全",
+      "subtitle": "央视新闻报道，新国标对汽车标志作出规范，旨在提升行车安全。",
+      "sourceName": "央视新闻",
+      "sourceUrl": "https://tv.cctv.com/2026/12/25/VIDEwIWgbmNPIAjDYhQjxrgo261225.shtml",
+      "region": "domestic",
+      "priority": 3,
+      "generatedAt": "2026-12-25T05:49:20.163Z"
+    },
+    {
+      "date": "2026-12-25",
+      "domain": "民生",
+      "title": "新华述评：聚焦群众急难愁盼 扎实办好民生实事",
+      "subtitle": "新华社述评指出，中央经济工作会议提出加强民生保障和促进共同富裕。",
+      "sourceName": "新华社",
+      "sourceUrl": "https://www.news.cn/politics/20261225/6b42a672d660427197861624ae06719a/c.html",
+      "region": "domestic",
+      "priority": 4,
+      "generatedAt": "2026-12-25T05:49:20.163Z"
+    },
+    {
+      "date": "2026-12-25",
+      "domain": "财经",
+      "title": "财政部详解明年财政政策：扩大支出规模 提高资金使用效益",
+      "subtitle": "第一财经报道，财政部就明年财政政策作出解读，提出扩大支出规模、提高资金使用效益。",
+      "sourceName": "第一财经",
+      "sourceUrl": "https://www.yicai.com/news/103506830.html",
+      "region": "domestic",
+      "priority": 5,
+      "generatedAt": "2026-12-25T05:49:20.163Z"
+    },
+    {
+      "date": "2026-12-25",
+      "domain": "国际",
+      "title": "路透社科技频道更新人工智能报道",
+      "subtitle": "路透社科技频道首页汇总人工智能与科技报道。",
+      "sourceName": "Reuters",
+      "sourceUrl": "https://www.reuters.com/technology/",
+      "region": "international",
+      "priority": 6,
+      "generatedAt": "2026-12-25T05:49:20.163Z"
+    },
+    {
+      "date": "2026-12-25",
+      "domain": "国际",
+      "title": "美联社科技频道更新科技与人工智能报道",
+      "subtitle": "美联社科技频道首页汇总科技与人工智能报道。",
+      "sourceName": "AP Technology",
+      "sourceUrl": "https://apnews.com/hub/technology",
+      "region": "international",
+      "priority": 7,
+      "generatedAt": "2026-12-25T05:49:20.163Z"
+    },
+    {
+      "date": "2026-12-25",
+      "domain": "大模型",
+      "title": "The Verge AI 频道更新人工智能报道",
+      "subtitle": "The Verge 人工智能频道首页汇总 AI 相关报道。",
+      "sourceName": "The Verge AI",
+      "sourceUrl": "https://www.theverge.com/ai-artificial-intelligence",
+      "region": "international",
+      "priority": 8,
+      "generatedAt": "2026-12-25T05:49:20.163Z"
+    },
+    {
+      "date": "2026-12-25",
+      "domain": "大模型",
+      "title": "TechCrunch AI 频道更新人工智能报道",
+      "subtitle": "TechCrunch 人工智能频道首页汇总 AI 相关报道。",
+      "sourceName": "TechCrunch AI",
+      "sourceUrl": "https://techcrunch.com/category/artificial-intelligence/",
+      "region": "international",
+      "priority": 9,
+      "generatedAt": "2026-12-25T05:49:20.163Z"
+    },
+    {
+      "date": "2026-12-25",
+      "domain": "大模型",
+      "title": "Anthropic 新闻页更新公司与模型动态",
+      "subtitle": "Anthropic 新闻页汇总公司动态与模型相关消息。",
+      "sourceName": "Anthropic News",
+      "sourceUrl": "https://www.anthropic.com/news",
+      "region": "international",
+      "priority": 10,
+      "generatedAt": "2026-12-25T05:49:20.163Z"
+    },
+    {
+      "date": "2026-12-25",
+      "domain": "交通",
+      "title": "西渝高铁康渝段铺轨工程正式启动",
+      "subtitle": "新华社报道，西渝高铁康渝段铺轨工程正式启动。",
+      "sourceName": "新华社",
+      "sourceUrl": "https://www.news.cn/photo/20261224/e97fa4858c1d4d9ea52498a5f67bf826/c.html",
+      "region": "domestic",
+      "priority": 11,
+      "generatedAt": "2026-12-25T05:49:20.163Z"
+    },
+    {
+      "date": "2026-12-25",
+      "domain": "民生",
+      "title": "贵州加快推进长期护理保险制度 破解失能家庭照护难",
+      "subtitle": "中新网报道，贵州加快推进长期护理保险制度，破解失能家庭“照护难”问题。",
+      "sourceName": "中新网",
+      "sourceUrl": "https://www.chinanews.com.cn/sh/2026/12-25/10754701.shtml",
+      "region": "domestic",
+      "priority": 12,
+      "generatedAt": "2026-12-25T05:49:20.163Z"
+    },
+    {
+      "date": "2026-12-25",
+      "domain": "汽车",
+      "title": "大众汽车首次出口在华开发的新能源车型",
+      "subtitle": "中新网报道，大众汽车首次出口在华开发的新能源车型。",
+      "sourceName": "中新网",
+      "sourceUrl": "https://www.chinanews.com.cn/cj/2026/12-25/10754690.shtml",
+      "region": "domestic",
+      "priority": 13,
+      "generatedAt": "2026-12-25T05:49:20.163Z"
+    },
+    {
+      "date": "2026-12-25",
+      "domain": "互联网",
+      "title": "微信推出“微短剧&小说”2027年激励活动",
+      "subtitle": "第一财经报道，微信开放平台联合微信营销推出“微短剧&小说”2027年激励活动。",
+      "sourceName": "第一财经",
+      "sourceUrl": "https://www.yicai.com/brief/103506897.html",
+      "region": "domestic",
+      "priority": 14,
+      "generatedAt": "2026-12-25T05:49:20.163Z"
+    },
+    {
+      "date": "2026-12-25",
+      "domain": "数码",
+      "title": "浙江开出首张脑机接口处方 首例植入手术在杭完成",
+      "subtitle": "第一财经报道，浙江开出首张脑机接口处方，首例植入手术在杭州完成。",
+      "sourceName": "第一财经",
+      "sourceUrl": "https://www.yicai.com/brief/103506895.html",
+      "region": "domestic",
+      "priority": 15,
+      "generatedAt": "2026-12-25T05:49:20.163Z"
+    }
+  ]
+}
