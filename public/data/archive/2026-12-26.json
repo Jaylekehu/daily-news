@@ -1,0 +1,175 @@
+{
+  "date": "2026-12-26",
+  "generatedAt": "2026-12-26T05:42:13.588Z",
+  "meta": {
+    "hotTrendCandidates": 0,
+    "hotTrendItems": 0
+  },
+  "items": [
+    {
+      "date": "2026-12-26",
+      "domain": "民生",
+      "title": "住建部明确明年房地产工作重点：推动新模式制度落地",
+      "subtitle": "住房城乡建设部提出推动房地产发展新模式基础制度平稳落地，完善住房保障体系，因城施策解决新市民、青年人等阶段性住房困难。",
+      "sourceName": "央视新闻",
+      "sourceUrl": "https://news.cctv.com/2026/12/26/ARTIlluzoxcYOeKsCjk17iup261225.shtml?spm=C94212.PBZrLs0D62ld.EKoevbmLqVHC.46",
+      "region": "domestic",
+      "priority": 1,
+      "generatedAt": "2026-12-26T05:42:13.588Z"
+    },
+    {
+      "date": "2026-12-26",
+      "domain": "财经",
+      "title": "财政部详解明年财政政策：扩大支出规模 提高资金使用效益",
+      "subtitle": "财政部就明年财政政策作出解读，明确扩大支出规模、提高资金使用效益的方向。",
+      "sourceName": "第一财经",
+      "sourceUrl": "https://www.yicai.com/news/103506830.html",
+      "region": "domestic",
+      "priority": 2,
+      "generatedAt": "2026-12-26T05:42:13.588Z"
+    },
+    {
+      "date": "2026-12-26",
+      "domain": "民生",
+      "title": "APEC主会场深圳国际交流中心开放个人预约参观",
+      "subtitle": "作为亚太经合组织第三十三次领导人非正式会议主会场，该中心近期开启个人预约参观，成为市民打卡新地标。",
+      "sourceName": "央视新闻",
+      "sourceUrl": "https://news.cctv.com/2026/12/26/ARTIf79rMTDmlnmm2pkpTFZP261226.shtml",
+      "region": "domestic",
+      "priority": 3,
+      "generatedAt": "2026-12-26T05:42:13.588Z"
+    },
+    {
+      "date": "2026-12-26",
+      "domain": "大模型",
+      "title": "华为云通过国家首批智算云服务安全评估试点",
+      "subtitle": "由国家网信办牵头、四部委联合组织的智算云安全评估总结会召开，华为云试点通过首批智算云服务安全评估。",
+      "sourceName": "第一财经",
+      "sourceUrl": "https://www.yicai.com/brief/103508061.html",
+      "region": "domestic",
+      "priority": 4,
+      "generatedAt": "2026-12-26T05:42:13.588Z"
+    },
+    {
+      "date": "2026-12-26",
+      "domain": "大模型",
+      "title": "工信部：推进6G创新发展 建设超大规模智算集群",
+      "subtitle": "全国工业和信息化工作会议提出，加快建设新一代通信网，积极推进6G创新发展，建设超大规模智算集群。",
+      "sourceName": "第一财经",
+      "sourceUrl": "https://www.yicai.com/brief/103508023.html",
+      "region": "domestic",
+      "priority": 5,
+      "generatedAt": "2026-12-26T05:42:13.588Z"
+    },
+    {
+      "date": "2026-12-26",
+      "domain": "交通",
+      "title": "京冀首条跨省域城市轨道交通22号线开通试运营",
+      "subtitle": "该线路开通试运营，为京冀两地跨省通勤提供新的轨道交通选择，开通首日站外早早排起队伍。",
+      "sourceName": "中新网",
+      "sourceUrl": "https://www.chinanews.com.cn/tp/hd2011/2026/12-26/1214900.shtml",
+      "region": "domestic",
+      "priority": 6,
+      "generatedAt": "2026-12-26T05:42:13.588Z"
+    },
+    {
+      "date": "2026-12-26",
+      "domain": "民生",
+      "title": "央行出台新规 规范预付卡发行与受理",
+      "subtitle": "中国人民银行出台新规，对预付卡发行与受理环节作出规范要求。",
+      "sourceName": "央视新闻",
+      "sourceUrl": "https://tv.cctv.com/2026/12/26/VIDEyxD0Qp9cpuGaDf6vF3gO261226.shtml",
+      "region": "domestic",
+      "priority": 7,
+      "generatedAt": "2026-12-26T05:42:13.588Z"
+    },
+    {
+      "date": "2026-12-26",
+      "domain": "财经",
+      "title": "前11个月我国高技术产业吸收外资同比增长26.5%",
+      "subtitle": "今年1至11月，高技术产业吸收外资同比增长26.5%，显示外资在高技术产业领域的投入继续增长。",
+      "sourceName": "央视新闻",
+      "sourceUrl": "https://tv.cctv.com/2026/12/26/VIDEUvWkv5KodQzeeTfipUPS261226.shtml",
+      "region": "domestic",
+      "priority": 8,
+      "generatedAt": "2026-12-26T05:42:13.588Z"
+    },
+    {
+      "date": "2026-12-26",
+      "domain": "交通",
+      "title": "元旦假期临近 机票预订热度显著攀升",
+      "subtitle": "多家在线旅游预订平台显示，“元旦”“跨年”等相关搜索热度上涨，假期机票预订进入冲刺阶段。",
+      "sourceName": "央视新闻",
+      "sourceUrl": "https://news.cctv.com/2026/12/26/ARTIGnZR541VMRDweV6xoO8q261226.shtml?spm=C94212.PBZrLs0D62ld.EKoevbmLqVHC.57",
+      "region": "domestic",
+      "priority": 9,
+      "generatedAt": "2026-12-26T05:42:13.588Z"
+    },
+    {
+      "date": "2026-12-26",
+      "domain": "民生",
+      "title": "寒潮来袭 多地气温创下半年新低",
+      "subtitle": "受寒潮影响，多地气温刷新下半年以来最低纪录。",
+      "sourceName": "央视新闻",
+      "sourceUrl": "https://tv.cctv.com/2026/12/26/VIDEOXzz17tUtfe0DSuGnqdZ261226.shtml",
+      "region": "domestic",
+      "priority": 10,
+      "generatedAt": "2026-12-26T05:42:13.588Z"
+    },
+    {
+      "date": "2026-12-26",
+      "domain": "国际",
+      "title": "路透科技：全球AI、芯片与算力产业报道汇总",
+      "subtitle": "路透社科技频道汇集人工智能、半导体与算力产业链的全球最新报道。",
+      "sourceName": "Reuters",
+      "sourceUrl": "https://www.reuters.com/technology/",
+      "region": "international",
+      "priority": 11,
+      "generatedAt": "2026-12-26T05:42:13.588Z"
+    },
+    {
+      "date": "2026-12-26",
+      "domain": "国际",
+      "title": "Anthropic新闻：模型能力与AI安全研究动态",
+      "subtitle": "Anthropic官方新闻页发布模型能力、安全研究及相关政策主张的最新内容。",
+      "sourceName": "Anthropic News",
+      "sourceUrl": "https://www.anthropic.com/news",
+      "region": "international",
+      "priority": 12,
+      "generatedAt": "2026-12-26T05:42:13.588Z"
+    },
+    {
+      "date": "2026-12-26",
+      "domain": "国际",
+      "title": "美联社科技：AI产业与科技政策报道汇总",
+      "subtitle": "美联社科技频道覆盖人工智能应用、监管动向与大型科技公司动态。",
+      "sourceName": "AP Technology",
+      "sourceUrl": "https://apnews.com/hub/technology",
+      "region": "international",
+      "priority": 13,
+      "generatedAt": "2026-12-26T05:42:13.588Z"
+    },
+    {
+      "date": "2026-12-26",
+      "domain": "国际",
+      "title": "The Verge AI频道：消费级AI产品与平台观察",
+      "subtitle": "关注AI助手、智能硬件与主流平台的人工智能功能更新。",
+      "sourceName": "The Verge AI",
+      "sourceUrl": "https://www.theverge.com/ai-artificial-intelligence",
+      "region": "international",
+      "priority": 14,
+      "generatedAt": "2026-12-26T05:42:13.588Z"
+    },
+    {
+      "date": "2026-12-26",
+      "domain": "国际",
+      "title": "TechCrunch AI：AI创业公司与融资动态",
+      "subtitle": "聚焦人工智能初创公司的融资进展、产品发布与商业模式变化。",
+      "sourceName": "TechCrunch AI",
+      "sourceUrl": "https://techcrunch.com/category/artificial-intelligence/",
+      "region": "international",
+      "priority": 15,
+      "generatedAt": "2026-12-26T05:42:13.588Z"
+    }
+  ]
+}
