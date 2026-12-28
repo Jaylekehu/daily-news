@@ -1,175 +1,175 @@
 {
-  "date": "2026-12-27",
-  "generatedAt": "2026-12-27T05:32:11.909Z",
+  "date": "2026-12-28",
+  "generatedAt": "2026-12-28T06:06:41.068Z",
   "meta": {
     "hotTrendCandidates": 0,
     "hotTrendItems": 0
   },
   "items": [
     {
-      "date": "2026-12-27",
-      "domain": "民生",
-      "title": "稳增长创新高：一组数据看2026中国向上轨迹",
-      "subtitle": "央视新闻梳理本周多领域数据：粮食丰产托稳民生、快递超2000亿件、充电桩超2600万个、日均1200万亿词元调用。",
+      "date": "2026-12-28",
+      "domain": "财经",
+      "title": "多部门研究部署2027年重点任务",
+      "subtitle": "多部门召开工作会议，贯彻落实中央经济工作会议部署，明确2027年重点任务。",
       "sourceName": "央视新闻",
-      "sourceUrl": "https://news.cctv.com/2026/12/27/ARTIxlPXaY6BwNt4BF1qdqRU261227.shtml",
+      "sourceUrl": "https://news.cctv.com/2026/12/28/ARTIcQHTI8WavwDAnZ3UfBlJ261228.shtml",
       "region": "domestic",
       "priority": 1,
-      "generatedAt": "2026-12-27T05:32:11.909Z"
+      "generatedAt": "2026-12-28T06:06:41.068Z"
     },
     {
-      "date": "2026-12-27",
+      "date": "2026-12-28",
       "domain": "民生",
-      "title": "陪诊行业需求大订单少，老人“看病难”如何破局",
-      "subtitle": "央视新闻：2025年末全国60岁及以上人口达3.2338亿、占总人口23%，持证陪诊师却等不到稳定订单。",
+      "title": "医保、税费、汽车等领域新规2027年1月起施行",
+      "subtitle": "2027年1月1日起，一批重要法律法规正式施行，涉及社会民生等多个领域。",
       "sourceName": "央视新闻",
-      "sourceUrl": "https://news.cctv.com/2026/12/27/ARTImcs0ax5IunWAon7geoyH261227.shtml",
+      "sourceUrl": "https://news.cctv.com/2026/12/28/ARTIAhv5jc6P0Ftw1rcEzjjb261228.shtml",
       "region": "domestic",
       "priority": 2,
-      "generatedAt": "2026-12-27T05:32:11.909Z"
+      "generatedAt": "2026-12-28T06:06:41.068Z"
     },
     {
-      "date": "2026-12-27",
+      "date": "2026-12-28",
       "domain": "交通",
-      "title": "京冀首条跨省域地铁：北京地铁22号线正式通车",
-      "subtitle": "新华社报道，京冀首条跨省域地铁北京地铁22号线正式通车运营。",
+      "title": "全国铁路今起实行新列车运行图",
+      "subtitle": "12月28日起，全国铁路实行新的列车运行图。",
       "sourceName": "新华社",
-      "sourceUrl": "https://www.news.cn/photo/20261226/7ddba504a0e5402d80acc9a6859b6007/c.html",
+      "sourceUrl": "https://www.news.cn/photo/20261227/8a2e1970694e4389a65e69654d84472a/c.html",
       "region": "domestic",
       "priority": 3,
-      "generatedAt": "2026-12-27T05:32:11.909Z"
+      "generatedAt": "2026-12-28T06:06:41.068Z"
     },
     {
-      "date": "2026-12-27",
+      "date": "2026-12-28",
+      "domain": "交通",
+      "title": "京沪高铁首次开行一站直达列车",
+      "subtitle": "京沪高铁首次开行一站直达列车，为旅客提供新的出行选择。",
+      "sourceName": "新华社",
+      "sourceUrl": "https://www.news.cn/photo/20261228/475045905fcb49b89bdb297dc4f37ebf/c.html",
+      "region": "domestic",
+      "priority": 4,
+      "generatedAt": "2026-12-28T06:06:41.068Z"
+    },
+    {
+      "date": "2026-12-28",
+      "domain": "民生",
+      "title": "托育服务法草案二审：普惠托育收费拟实行政府指导价",
+      "subtitle": "托育服务法草案二审明确，普惠性托育机构收费实行政府指导价。",
+      "sourceName": "中新网",
+      "sourceUrl": "https://www.chinanews.com.cn/gn/2026/12-28/10755938.shtml",
+      "region": "domestic",
+      "priority": 5,
+      "generatedAt": "2026-12-28T06:06:41.068Z"
+    },
+    {
+      "date": "2026-12-28",
       "domain": "财经",
-      "title": "工信部部署2027年重点工作，调控光伏锂电池产能",
-      "subtitle": "第一财经报道，工业和信息化部部署2027年重点工作，做好光伏、锂电池等产能调控。",
+      "title": "金融法草案三审 进一步规范金融产品营销行为",
+      "subtitle": "金融法草案三审，进一步规范金融产品营销行为。",
+      "sourceName": "中新网",
+      "sourceUrl": "https://www.chinanews.com.cn/gn/2026/12-28/10755927.shtml",
+      "region": "domestic",
+      "priority": 6,
+      "generatedAt": "2026-12-28T06:06:41.068Z"
+    },
+    {
+      "date": "2026-12-28",
+      "domain": "财经",
+      "title": "工信部部署2027年重点工作 做好光伏锂电池产能调控",
+      "subtitle": "工信部部署2027年重点工作，提出做好光伏、锂电池等产能调控。",
       "sourceName": "第一财经",
       "sourceUrl": "https://www.yicai.com/news/103508167.html",
       "region": "domestic",
-      "priority": 4,
-      "generatedAt": "2026-12-27T05:32:11.909Z"
-    },
-    {
-      "date": "2026-12-27",
-      "domain": "民生",
-      "title": "元旦假期怎么玩？消费趋势与热门目的地一次看懂",
-      "subtitle": "央视新闻梳理2027年首个假期玩法：冰雪游、民俗体验受欢迎，既要跨年仪式感也要“不挤不贵”。",
-      "sourceName": "央视新闻",
-      "sourceUrl": "https://news.cctv.com/2026/12/26/ARTI80V5t2HM8RZsEDAFqPZ1261226.shtml",
-      "region": "domestic",
-      "priority": 5,
-      "generatedAt": "2026-12-27T05:32:11.909Z"
-    },
-    {
-      "date": "2026-12-27",
-      "domain": "其他",
-      "title": "我国成功发射遥感五十六号04-09星",
-      "subtitle": "新华社消息，我国成功发射遥感五十六号04-09星。",
-      "sourceName": "新华社",
-      "sourceUrl": "https://www.news.cn/tech/20261226/598a54f44bae438aa79ff524398a0fbf/c.html",
-      "region": "domestic",
-      "priority": 6,
-      "generatedAt": "2026-12-27T05:32:11.909Z"
-    },
-    {
-      "date": "2026-12-27",
-      "domain": "其他",
-      "title": "海上一箭12星 中国成功发射吉利星座07组卫星",
-      "subtitle": "中新网报道，我国在山东海阳近海以“一箭十二星”方式发射吉利星座07组卫星，游客现场观看。",
-      "sourceName": "中新网",
-      "sourceUrl": "https://www.chinanews.com.cn/gn/2026/12-27/10755511.shtml",
-      "region": "domestic",
       "priority": 7,
-      "generatedAt": "2026-12-27T05:32:11.909Z"
+      "generatedAt": "2026-12-28T06:06:41.068Z"
     },
     {
-      "date": "2026-12-27",
-      "domain": "交通",
-      "title": "银川至巴彦浩特铁路12月28日建成通车",
-      "subtitle": "第一财经援引国铁兰州局消息，银巴铁路12月28日通车，阿拉善盟巴彦浩特接入全国快速铁路网。",
+      "date": "2026-12-28",
+      "domain": "大模型",
+      "title": "奇安信上线“AI攻击风险雷达” 已监测超40个AI攻击框架",
+      "subtitle": "奇安信威胁情报中心上线专项AI攻击情报，已收录超40个活跃AI攻击框架。",
       "sourceName": "第一财经",
-      "sourceUrl": "https://www.yicai.com/brief/103508364.html",
+      "sourceUrl": "https://www.yicai.com/brief/103509494.html",
       "region": "domestic",
       "priority": 8,
-      "generatedAt": "2026-12-27T05:32:11.909Z"
+      "generatedAt": "2026-12-28T06:06:41.068Z"
     },
     {
-      "date": "2026-12-27",
-      "domain": "民生",
-      "title": "最高法发布案例，解决涉商标案件审判争议",
-      "subtitle": "中新网报道，最高人民法院发布相关案例，针对涉商标案件审判争议提供裁判参考。",
+      "date": "2026-12-28",
+      "domain": "其他",
+      "title": "雅砻江流域风光“双子电站”同步投产",
+      "subtitle": "雅砻江流域风光“双子电站”同步投产。",
       "sourceName": "中新网",
-      "sourceUrl": "https://www.chinanews.com.cn/gn/2026/12-27/10755532.shtml",
+      "sourceUrl": "https://www.chinanews.com.cn/sh/shipin/2026/12-28/news1079145.shtml",
       "region": "domestic",
       "priority": 9,
-      "generatedAt": "2026-12-27T05:32:11.909Z"
+      "generatedAt": "2026-12-28T06:06:41.068Z"
     },
     {
-      "date": "2026-12-27",
-      "domain": "民生",
-      "title": "报告：中国海洋垃圾污染态势得到有效遏制",
-      "subtitle": "中新网报道，报告显示我国海洋垃圾污染态势得到有效遏制，重点海湾清洁程度稳中向好。",
-      "sourceName": "中新网",
-      "sourceUrl": "https://www.chinanews.com.cn/gn/2026/12-27/10755533.shtml",
+      "date": "2026-12-28",
+      "domain": "其他",
+      "title": "快舟十二号运载火箭一级发动机系统试车成功",
+      "subtitle": "快舟航天空间科技有限公司完成快舟十二号一级发动机系统试车试验。",
+      "sourceName": "第一财经",
+      "sourceUrl": "https://www.yicai.com/brief/103509448.html",
       "region": "domestic",
       "priority": 10,
-      "generatedAt": "2026-12-27T05:32:11.909Z"
+      "generatedAt": "2026-12-28T06:06:41.068Z"
     },
     {
-      "date": "2026-12-27",
-      "domain": "大模型",
-      "title": "路透科技频道：AI与芯片产业动态持续更新",
-      "subtitle": "来源为路透科技频道首页，聚焦全球AI、算力与芯片产业的最新进展。",
-      "sourceName": "Reuters",
-      "sourceUrl": "https://www.reuters.com/technology/",
-      "region": "international",
-      "priority": 11,
-      "generatedAt": "2026-12-27T05:32:11.909Z"
-    },
-    {
-      "date": "2026-12-27",
-      "domain": "大模型",
-      "title": "The Verge AI频道：大模型与AI产品动态合集",
-      "subtitle": "来源为The Verge人工智能频道首页，关注大模型产品更新与AI行业动态。",
+      "date": "2026-12-28",
+      "domain": "国际",
+      "title": "The Verge AI 频道：人工智能产品与行业报道",
+      "subtitle": "该频道集中报道AI产品、平台与行业动态。",
       "sourceName": "The Verge AI",
       "sourceUrl": "https://www.theverge.com/ai-artificial-intelligence",
       "region": "international",
-      "priority": 12,
-      "generatedAt": "2026-12-27T05:32:11.909Z"
+      "priority": 11,
+      "generatedAt": "2026-12-28T06:06:41.068Z"
     },
     {
-      "date": "2026-12-27",
-      "domain": "大模型",
-      "title": "TechCrunch AI频道：关注AI创业与融资动向",
-      "subtitle": "来源为TechCrunch人工智能频道首页，汇总AI创业公司、融资与产业动态。",
+      "date": "2026-12-28",
+      "domain": "国际",
+      "title": "TechCrunch AI 频道：AI 创业与融资报道",
+      "subtitle": "聚焦AI初创公司、融资与产品发布动态。",
       "sourceName": "TechCrunch AI",
       "sourceUrl": "https://techcrunch.com/category/artificial-intelligence/",
       "region": "international",
-      "priority": 13,
-      "generatedAt": "2026-12-27T05:32:11.909Z"
+      "priority": 12,
+      "generatedAt": "2026-12-28T06:06:41.068Z"
     },
     {
-      "date": "2026-12-27",
+      "date": "2026-12-28",
       "domain": "大模型",
-      "title": "Anthropic新闻页：模型安全与AI治理进展",
-      "subtitle": "来源为Anthropic官方新闻页，关注模型安全、AI治理与公司最新动态。",
+      "title": "OpenAI 官方新闻页：模型与产品动态",
+      "subtitle": "OpenAI 新闻中心汇总公司公告、产品发布与安全政策相关信息。",
+      "sourceName": "OpenAI Blog",
+      "sourceUrl": "https://openai.com/news/",
+      "region": "international",
+      "priority": 13,
+      "generatedAt": "2026-12-28T06:06:41.068Z"
+    },
+    {
+      "date": "2026-12-28",
+      "domain": "大模型",
+      "title": "Anthropic 新闻中心：模型与安全研究动态",
+      "subtitle": "Anthropic 官方新闻页发布公司公告、模型更新与安全研究相关信息。",
       "sourceName": "Anthropic News",
       "sourceUrl": "https://www.anthropic.com/news",
       "region": "international",
       "priority": 14,
-      "generatedAt": "2026-12-27T05:32:11.909Z"
+      "generatedAt": "2026-12-28T06:06:41.068Z"
     },
     {
-      "date": "2026-12-27",
+      "date": "2026-12-28",
       "domain": "国际",
-      "title": "美联社科技频道：跟踪AI政策与科技产业动向",
-      "subtitle": "来源为美联社科技频道首页，覆盖AI技术、监管政策与全球科技产业动态。",
-      "sourceName": "AP Technology",
-      "sourceUrl": "https://apnews.com/hub/technology",
+      "title": "路透科技频道：全球科技与AI产业报道",
+      "subtitle": "路透社科技频道汇集全球科技公司、AI产业与技术进展报道。",
+      "sourceName": "Reuters",
+      "sourceUrl": "https://www.reuters.com/technology/",
       "region": "international",
       "priority": 15,
-      "generatedAt": "2026-12-27T05:32:11.909Z"
+      "generatedAt": "2026-12-28T06:06:41.068Z"
     }
   ]
 }
