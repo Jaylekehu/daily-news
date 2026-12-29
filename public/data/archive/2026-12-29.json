@@ -1,0 +1,175 @@
+{
+  "date": "2026-12-29",
+  "generatedAt": "2026-12-29T06:57:30.792Z",
+  "meta": {
+    "hotTrendCandidates": 0,
+    "hotTrendItems": 0
+  },
+  "items": [
+    {
+      "date": "2026-12-29",
+      "domain": "财经",
+      "title": "明年起我国对936项商品实施低于最惠国税率的进口暂定税率",
+      "subtitle": "国务院关税税则委员会发布《2027年关税调整方案》，自明年1月1日起实施，数量与2026年基本持平。",
+      "sourceName": "央视新闻",
+      "sourceUrl": "https://news.cctv.com/2026/12/29/ARTIgYyYdjhkm1M5TXswkM6c261229.shtml",
+      "region": "domestic",
+      "priority": 1,
+      "generatedAt": "2026-12-29T06:57:30.792Z"
+    },
+    {
+      "date": "2026-12-29",
+      "domain": "大模型",
+      "title": "山东垂域大模型发展观察：垂直领域大模型布局受关注",
+      "subtitle": "新华社报道聚焦山东在垂直领域大模型的落地探索，反映地方推进人工智能产业的路径。",
+      "sourceName": "新华社",
+      "sourceUrl": "https://www.news.cn/politics/20261228/60fa16b4d43546b893f475025611f102/c.html",
+      "region": "domestic",
+      "priority": 2,
+      "generatedAt": "2026-12-29T06:57:30.792Z"
+    },
+    {
+      "date": "2026-12-29",
+      "domain": "汽车",
+      "title": "“十五五”期间我国汽车行业将制修订超1000项标准",
+      "subtitle": "全国汽车标准化技术委员会发布《汽车行业“十五五”技术标准体系建设方案》，提出未来五年具体目标。",
+      "sourceName": "央视新闻",
+      "sourceUrl": "https://news.cctv.com/2026/12/29/ARTIUTNFUfSOIUND73yhKBL9261229.shtml",
+      "region": "domestic",
+      "priority": 3,
+      "generatedAt": "2026-12-29T06:57:30.792Z"
+    },
+    {
+      "date": "2026-12-29",
+      "domain": "数码",
+      "title": "新版家用清洁机器人性能测试国标发布，明年6月1日起实施",
+      "subtitle": "市场监管总局发布新版国家标准，统一并优化测试方法，为消费者选购提供更明确的参照。",
+      "sourceName": "央视新闻",
+      "sourceUrl": "https://news.cctv.com/2026/12/29/ARTIbp3qoDxB8eki05Wgw9xJ261229.shtml",
+      "region": "domestic",
+      "priority": 4,
+      "generatedAt": "2026-12-29T06:57:30.792Z"
+    },
+    {
+      "date": "2026-12-29",
+      "domain": "大模型",
+      "title": "沐曦股份：以全栈自研算力底座推进民营硬科技",
+      "subtitle": "中新网报道关注国产算力企业坚持全栈自研的长期发展路径，算力底座成为观察重点。",
+      "sourceName": "中新网",
+      "sourceUrl": "https://www.chinanews.com.cn/cj/2026/12-29/10756552.shtml",
+      "region": "domestic",
+      "priority": 5,
+      "generatedAt": "2026-12-29T06:57:30.792Z"
+    },
+    {
+      "date": "2026-12-29",
+      "domain": "数码",
+      "title": "摩尔线程发布MTT S180全功能显卡，配备96GB超大显存",
+      "subtitle": "据IT之家报道，该显卡主打96GB超大显存与全功能特性，可用于3A游戏大作。",
+      "sourceName": "IT之家",
+      "sourceUrl": "https://www.ithome.com/1/048/936.htm",
+      "region": "domestic",
+      "priority": 6,
+      "generatedAt": "2026-12-29T06:57:30.792Z"
+    },
+    {
+      "date": "2026-12-29",
+      "domain": "数码",
+      "title": "美国将长鑫存储从“涉军企业”名单移除",
+      "subtitle": "据IT之家报道，美方对相关名单作出调整，涉及国产存储芯片企业。",
+      "sourceName": "IT之家",
+      "sourceUrl": "https://www.ithome.com/1/048/838.htm",
+      "region": "domestic",
+      "priority": 7,
+      "generatedAt": "2026-12-29T06:57:30.792Z"
+    },
+    {
+      "date": "2026-12-29",
+      "domain": "交通",
+      "title": "国内首条时速200公里单线高速铁路银巴铁路开通运营",
+      "subtitle": "新华社报道，银巴铁路正式开通运营，成为国内首条时速200公里单线高速铁路。",
+      "sourceName": "新华社",
+      "sourceUrl": "https://www.news.cn/local/20261228/d4e4e21c7b6942e4b65b1a38741037f8/c.html",
+      "region": "domestic",
+      "priority": 8,
+      "generatedAt": "2026-12-29T06:57:30.792Z"
+    },
+    {
+      "date": "2026-12-29",
+      "domain": "民生",
+      "title": "元旦假期日均出入境旅客将达236万人次，同比增长7%",
+      "subtitle": "中新网报道，元旦假期出入境客流预计较去年同期增长7%。",
+      "sourceName": "中新网",
+      "sourceUrl": "https://www.chinanews.com.cn/sh/2026/12-29/10756553.shtml",
+      "region": "domestic",
+      "priority": 9,
+      "generatedAt": "2026-12-29T06:57:30.792Z"
+    },
+    {
+      "date": "2026-12-29",
+      "domain": "民生",
+      "title": "托育服务法草案二审稿有新看点，事关“幼有所育”",
+      "subtitle": "新华社梳理托育服务法草案二审稿的新看点，聚焦托育服务相关制度安排。",
+      "sourceName": "新华社",
+      "sourceUrl": "https://www.news.cn/20261228/a8df96e0a9cc492ca42b4e535a1769d2/c.html",
+      "region": "domestic",
+      "priority": 10,
+      "generatedAt": "2026-12-29T06:57:30.792Z"
+    },
+    {
+      "date": "2026-12-29",
+      "domain": "国际",
+      "title": "路透科技：全球AI、芯片与科技产业当日报道汇总",
+      "subtitle": "路透社科技频道页面，聚合人工智能、芯片及科技产业的最新报道。",
+      "sourceName": "Reuters",
+      "sourceUrl": "https://www.reuters.com/technology/",
+      "region": "international",
+      "priority": 11,
+      "generatedAt": "2026-12-29T06:57:30.792Z"
+    },
+    {
+      "date": "2026-12-29",
+      "domain": "国际",
+      "title": "美联社科技：人工智能与数字技术当日要闻汇总",
+      "subtitle": "美联社科技频道页面，汇集AI、消费电子与数字技术领域报道。",
+      "sourceName": "AP Technology",
+      "sourceUrl": "https://apnews.com/hub/technology",
+      "region": "international",
+      "priority": 12,
+      "generatedAt": "2026-12-29T06:57:30.792Z"
+    },
+    {
+      "date": "2026-12-29",
+      "domain": "国际",
+      "title": "The Verge AI：人工智能产品与产业动态汇总",
+      "subtitle": "该频道聚焦AI产品发布、平台动态与行业趋势，是海外AI报道的重要来源。",
+      "sourceName": "The Verge AI",
+      "sourceUrl": "https://www.theverge.com/ai-artificial-intelligence",
+      "region": "international",
+      "priority": 13,
+      "generatedAt": "2026-12-29T06:57:30.792Z"
+    },
+    {
+      "date": "2026-12-29",
+      "domain": "国际",
+      "title": "TechCrunch AI：人工智能创业与融资动态汇总",
+      "subtitle": "科技媒体TechCrunch的AI频道，关注AI创业公司融资、产品与商业化进展。",
+      "sourceName": "TechCrunch AI",
+      "sourceUrl": "https://techcrunch.com/category/artificial-intelligence/",
+      "region": "international",
+      "priority": 14,
+      "generatedAt": "2026-12-29T06:57:30.792Z"
+    },
+    {
+      "date": "2026-12-29",
+      "domain": "国际",
+      "title": "OpenAI官方博客：模型、产品与安全研究公告汇总",
+      "subtitle": "OpenAI新闻页面集中发布其模型更新、产品动向与安全研究相关公告。",
+      "sourceName": "OpenAI Blog",
+      "sourceUrl": "https://openai.com/news/",
+      "region": "international",
+      "priority": 15,
+      "generatedAt": "2026-12-29T06:57:30.792Z"
+    }
+  ]
+}
