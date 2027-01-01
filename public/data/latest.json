@@ -1,175 +1,175 @@
 {
-  "date": "2026-12-31",
-  "generatedAt": "2026-12-31T06:04:31.544Z",
+  "date": "2027-01-01",
+  "generatedAt": "2027-01-01T06:39:03.443Z",
   "meta": {
     "hotTrendCandidates": 0,
     "hotTrendItems": 0
   },
   "items": [
     {
-      "date": "2026-12-31",
-      "domain": "互联网",
-      "title": "这一年，AI变局给我们带来哪些变化？",
-      "subtitle": "报道聚焦2026年AI在医疗、科研、生产等场景的应用，并称我国生成式人工智能用户规模突破7亿人。",
-      "sourceName": "央视新闻",
-      "sourceUrl": "https://news.cctv.com/2026/12/31/ARTIUWu6l8bRacEeanz0NCk6261231.shtml",
+      "date": "2027-01-01",
+      "domain": "其他",
+      "title": "我国完成万米级浮空风电试验验证",
+      "subtitle": "试验在西藏完成，将可利用高空风能的高度边界拓展至海拔万米量级。",
+      "sourceName": "中新网",
+      "sourceUrl": "https://www.chinanews.com.cn/gn/2027/01-01/10758450.shtml",
       "region": "domestic",
       "priority": 1,
-      "generatedAt": "2026-12-31T06:04:31.544Z"
+      "generatedAt": "2027-01-01T06:39:03.443Z"
     },
     {
-      "date": "2026-12-31",
-      "domain": "财经",
-      "title": "以旧换新、贷款贴息，2027如何实施？",
-      "subtitle": "报道关注2027年“两新”政策调整与贷款贴息政策的作用，以及对百姓、企业和市场带来的预期。",
-      "sourceName": "央视新闻",
-      "sourceUrl": "https://news.cctv.com/2026/12/31/ARTImTiBG7UPtp8v0Nj8r42Z261231.shtml",
+      "date": "2027-01-01",
+      "domain": "汽车",
+      "title": "美《2026年网联汽车安全法案》成法 中方将反制",
+      "subtitle": "商务部回应将坚决采取反制措施，中汽协会表示坚决反对该法案。",
+      "sourceName": "中新网",
+      "sourceUrl": "https://www.chinanews.com.cn/gn/2027/01-01/10758444.shtml",
       "region": "domestic",
       "priority": 2,
-      "generatedAt": "2026-12-31T06:04:31.544Z"
+      "generatedAt": "2027-01-01T06:39:03.443Z"
     },
     {
-      "date": "2026-12-31",
-      "domain": "汽车",
-      "title": "详解2027年“国补”政策：新购新能源车纳入",
-      "subtitle": "第一财经解读2027年“国补”政策调整：新购新能源车纳入，更注重资金效益。",
-      "sourceName": "第一财经",
-      "sourceUrl": "https://www.yicai.com/news/103512778.html",
-      "region": "domestic",
-      "priority": 3,
-      "generatedAt": "2026-12-31T06:04:31.544Z"
-    },
-    {
-      "date": "2026-12-31",
-      "domain": "大模型",
-      "title": "Anthropic CEO：把安全列为新一年最高优先",
-      "subtitle": "据报道，Anthropic首席执行官Dario Amodei表示，公司愿为安全放慢模型开发进度。",
-      "sourceName": "第一财经",
-      "sourceUrl": "https://www.yicai.com/brief/103515202.html",
-      "region": "domestic",
-      "priority": 4,
-      "generatedAt": "2026-12-31T06:04:31.544Z"
-    },
-    {
-      "date": "2026-12-31",
-      "domain": "大模型",
-      "title": "回望2026：搜索“中国AI”会看到什么？",
-      "subtitle": "中新网报道称，以四个答案梳理2026年中国AI技术创新的年度进展。",
-      "sourceName": "中新网",
-      "sourceUrl": "https://www.chinanews.com.cn/gn/2026/12-31/10757857.shtml",
-      "region": "domestic",
-      "priority": 5,
-      "generatedAt": "2026-12-31T06:04:31.544Z"
-    },
-    {
-      "date": "2026-12-31",
-      "domain": "交通",
-      "title": "三峡水运新通道工程进入主体施工阶段",
-      "subtitle": "央视新闻12月31日报道，三峡水运新通道工程进入主体施工阶段。",
-      "sourceName": "央视新闻",
-      "sourceUrl": "https://tv.cctv.com/2026/12/31/VIDEcZM7f38e65CzXUp7dMJQ261231.shtml",
-      "region": "domestic",
-      "priority": 6,
-      "generatedAt": "2026-12-31T06:04:31.544Z"
-    },
-    {
-      "date": "2026-12-31",
-      "domain": "交通",
-      "title": "青岛港全年货物吞吐量首次突破8亿吨",
-      "subtitle": "新华社图片报道显示，山东港口青岛港全年货物吞吐量首次突破8亿吨。",
-      "sourceName": "新华社",
-      "sourceUrl": "https://www.news.cn/photo/20261230/abe9e8d7c8584fa89ecb6af1db4f4d78/c.html",
-      "region": "domestic",
-      "priority": 7,
-      "generatedAt": "2026-12-31T06:04:31.544Z"
-    },
-    {
-      "date": "2026-12-31",
+      "date": "2027-01-01",
       "domain": "财经",
-      "title": "2026中国经济回眸：激活“大”的潜能",
-      "subtitle": "新华社年终报道回顾2026年中国经济，聚焦激活“大”的潜能。",
-      "sourceName": "新华社",
-      "sourceUrl": "https://www.news.cn/fortune/20261230/d3e8c86976fb4259b46b24e36eb6764d/c.html",
-      "region": "domestic",
-      "priority": 8,
-      "generatedAt": "2026-12-31T06:04:31.544Z"
-    },
-    {
-      "date": "2026-12-31",
-      "domain": "财经",
-      "title": "制造业PMI连续2月回升，原材料价格加快下降",
-      "subtitle": "第一财经报道，制造业PMI连续两个月回升，原材料价格加快下降。",
+      "title": "制造业PMI连续2个月回升 原材料价格加快下降",
+      "subtitle": "制造业PMI连续2个月回升，原材料价格加快下降。",
       "sourceName": "第一财经",
       "sourceUrl": "https://www.yicai.com/news/103515105.html",
       "region": "domestic",
-      "priority": 9,
-      "generatedAt": "2026-12-31T06:04:31.544Z"
+      "priority": 3,
+      "generatedAt": "2027-01-01T06:39:03.443Z"
     },
     {
-      "date": "2026-12-31",
-      "domain": "数码",
-      "title": "探访雄安互联网卫星智造中心（超级工厂）",
-      "subtitle": "新华社记者探访雄安互联网卫星智造中心（超级工厂）。",
+      "date": "2027-01-01",
+      "domain": "交通",
+      "title": "铁路12306优化候补购票功能",
+      "subtitle": "新增“接受夜间兑现和通知”选项及“关联候补订单”“预填信息转候补”功能。",
+      "sourceName": "第一财经",
+      "sourceUrl": "https://www.yicai.com/brief/103516395.html",
+      "region": "domestic",
+      "priority": 4,
+      "generatedAt": "2027-01-01T06:39:03.443Z"
+    },
+    {
+      "date": "2027-01-01",
+      "domain": "汽车",
+      "title": "极氪2026年交付新车超38万辆 同比增长70.4%",
+      "subtitle": "全年交付381927辆，海外销量超12万辆，同比增长超360%。",
+      "sourceName": "第一财经",
+      "sourceUrl": "https://www.yicai.com/brief/103516397.html",
+      "region": "domestic",
+      "priority": 5,
+      "generatedAt": "2027-01-01T06:39:03.443Z"
+    },
+    {
+      "date": "2027-01-01",
+      "domain": "交通",
+      "title": "北京大兴机场国际及地区旅客年吞吐量首次突破600万人次",
+      "subtitle": "大兴机场国际及地区旅客年吞吐量首次突破600万人次。",
+      "sourceName": "中新网",
+      "sourceUrl": "https://www.chinanews.com.cn/sh/2027/01-01/10758445.shtml",
+      "region": "domestic",
+      "priority": 6,
+      "generatedAt": "2027-01-01T06:39:03.443Z"
+    },
+    {
+      "date": "2027-01-01",
+      "domain": "民生",
+      "title": "元旦“菜篮子”供应货丰价稳",
+      "subtitle": "元旦、春节临近，各地果蔬市场旺销，多地加强货源统筹和产地对接。",
+      "sourceName": "央视新闻",
+      "sourceUrl": "https://news.cctv.com/2027/01/01/ARTI2yIQ7ufoM9MlMrCAEXPH270101.shtml",
+      "region": "domestic",
+      "priority": 7,
+      "generatedAt": "2027-01-01T06:39:03.443Z"
+    },
+    {
+      "date": "2027-01-01",
+      "domain": "其他",
+      "title": "国家主席习近平发表二〇二七年新年贺词",
+      "subtitle": "新年贺词激励全国人民带着热爱和期许走好新的征程。",
       "sourceName": "新华社",
-      "sourceUrl": "https://www.news.cn/photo/20261230/33dc010174a24dc7b0a957ee835408fa/c.html",
+      "sourceUrl": "https://www.news.cn/politics/leaders/20261231/bd530883a2dc4462bb25b83c16d11cc7/c.html",
+      "region": "domestic",
+      "priority": 8,
+      "generatedAt": "2027-01-01T06:39:03.443Z"
+    },
+    {
+      "date": "2027-01-01",
+      "domain": "其他",
+      "title": "2026年中国内地电影总票房超341亿元",
+      "subtitle": "《给阿嬷的情书》成为年度超级黑马。",
+      "sourceName": "中新网",
+      "sourceUrl": "https://www.chinanews.com.cn/cul/2027/01-01/10758437.shtml",
+      "region": "domestic",
+      "priority": 9,
+      "generatedAt": "2027-01-01T06:39:03.443Z"
+    },
+    {
+      "date": "2027-01-01",
+      "domain": "民生",
+      "title": "单位群“退税通知”等补贴类套路需警惕",
+      "subtitle": "“退税通知”等补贴类信息可能是诈骗套路，切勿轻信。",
+      "sourceName": "中新网",
+      "sourceUrl": "https://www.chinanews.com.cn/fz/2027/01-01/10758452.shtml",
       "region": "domestic",
       "priority": 10,
-      "generatedAt": "2026-12-31T06:04:31.544Z"
+      "generatedAt": "2027-01-01T06:39:03.443Z"
     },
     {
-      "date": "2026-12-31",
-      "domain": "国际",
-      "title": "路透科技首页：人工智能与全球科技动态",
-      "subtitle": "该来源为持续更新的科技新闻首页，聚焦人工智能、芯片与全球科技产业变化。",
+      "date": "2027-01-01",
+      "domain": "大模型",
+      "title": "路透科技频道：AI与科技报道汇总",
+      "subtitle": "路透科技频道首页汇总AI与科技领域最新报道。",
       "sourceName": "Reuters",
       "sourceUrl": "https://www.reuters.com/technology/",
       "region": "international",
       "priority": 11,
-      "generatedAt": "2026-12-31T06:04:31.544Z"
+      "generatedAt": "2027-01-01T06:39:03.443Z"
     },
     {
-      "date": "2026-12-31",
+      "date": "2027-01-01",
       "domain": "国际",
-      "title": "美联社科技：人工智能与科技产业动态",
-      "subtitle": "来源为美联社科技频道首页，持续更新AI与科技产业相关报道。",
+      "title": "美联社科技频道：AI与科技报道汇总",
+      "subtitle": "美联社科技频道首页汇集AI与科技领域最新报道。",
       "sourceName": "AP Technology",
       "sourceUrl": "https://apnews.com/hub/technology",
       "region": "international",
       "priority": 12,
-      "generatedAt": "2026-12-31T06:04:31.544Z"
+      "generatedAt": "2027-01-01T06:39:03.443Z"
     },
     {
-      "date": "2026-12-31",
+      "date": "2027-01-01",
       "domain": "大模型",
-      "title": "TechCrunch AI：人工智能创业与资本动态",
-      "subtitle": "来源为TechCrunch人工智能栏目首页，聚焦AI创业公司与投融资动态。",
+      "title": "The Verge AI频道聚焦人工智能报道",
+      "subtitle": "The Verge人工智能频道首页汇总AI领域最新报道。",
+      "sourceName": "The Verge AI",
+      "sourceUrl": "https://www.theverge.com/ai-artificial-intelligence",
+      "region": "international",
+      "priority": 13,
+      "generatedAt": "2027-01-01T06:39:03.443Z"
+    },
+    {
+      "date": "2027-01-01",
+      "domain": "大模型",
+      "title": "TechCrunch AI频道追踪人工智能报道",
+      "subtitle": "TechCrunch人工智能频道首页汇总AI领域最新报道。",
       "sourceName": "TechCrunch AI",
       "sourceUrl": "https://techcrunch.com/category/artificial-intelligence/",
       "region": "international",
-      "priority": 13,
-      "generatedAt": "2026-12-31T06:04:31.544Z"
+      "priority": 14,
+      "generatedAt": "2027-01-01T06:39:03.443Z"
     },
     {
-      "date": "2026-12-31",
-      "domain": "大模型",
-      "title": "OpenAI新闻页：模型与产品更新动态",
-      "subtitle": "来源为OpenAI官方新闻页面，持续发布模型、产品与安全相关更新。",
+      "date": "2027-01-01",
+      "domain": "国际",
+      "title": "OpenAI新闻页：AI最新动态汇总",
+      "subtitle": "OpenAI官方新闻页汇总AI相关最新消息。",
       "sourceName": "OpenAI Blog",
       "sourceUrl": "https://openai.com/news/",
       "region": "international",
-      "priority": 14,
-      "generatedAt": "2026-12-31T06:04:31.544Z"
-    },
-    {
-      "date": "2026-12-31",
-      "domain": "大模型",
-      "title": "Anthropic新闻页：模型安全与公司动态",
-      "subtitle": "来源为Anthropic官方新闻页面，持续发布模型安全与公司进展信息。",
-      "sourceName": "Anthropic News",
-      "sourceUrl": "https://www.anthropic.com/news",
-      "region": "international",
       "priority": 15,
-      "generatedAt": "2026-12-31T06:04:31.544Z"
+      "generatedAt": "2027-01-01T06:39:03.443Z"
     }
   ]
 }
