@@ -1,0 +1,175 @@
+{
+  "date": "2027-01-02",
+  "generatedAt": "2027-01-02T05:56:00.967Z",
+  "meta": {
+    "hotTrendCandidates": 0,
+    "hotTrendItems": 0
+  },
+  "items": [
+    {
+      "date": "2027-01-02",
+      "domain": "交通",
+      "title": "元旦假期首日各地迎来交通出行高峰",
+      "subtitle": "交通运输部预计，元旦假期第一天全社会跨区域人员流动量超2.05亿人次。",
+      "sourceName": "央视新闻",
+      "sourceUrl": "https://news.cctv.com/2027/01/02/ARTIlVOT6NTeBZbN5tmgnowm270102.shtml",
+      "region": "domestic",
+      "priority": 1,
+      "generatedAt": "2027-01-02T05:56:00.967Z"
+    },
+    {
+      "date": "2027-01-02",
+      "domain": "国际",
+      "title": "以军称对伊朗弹道导弹阵列和防空系统发动新一轮空袭",
+      "subtitle": "据央视新闻，当地时间2日清晨，以色列国防军称已开始对伊朗发动新一轮空袭。",
+      "sourceName": "第一财经",
+      "sourceUrl": "https://www.yicai.com/brief/103516990.html",
+      "region": "international",
+      "priority": 2,
+      "generatedAt": "2027-01-02T05:56:00.967Z"
+    },
+    {
+      "date": "2027-01-02",
+      "domain": "国际",
+      "title": "伊朗称将直接打击违规油轮及装载点",
+      "subtitle": "据中新网报道，伊朗伊斯兰革命卫队海军表示，即刻起将直接打击违规油轮及其装载点。",
+      "sourceName": "中新网",
+      "sourceUrl": "https://www.chinanews.com.cn/gj/2027/01-02/10758936.shtml",
+      "region": "international",
+      "priority": 3,
+      "generatedAt": "2027-01-02T05:56:00.967Z"
+    },
+    {
+      "date": "2027-01-02",
+      "domain": "大模型",
+      "title": "路透科技频道：大模型、算力与AI监管报道追踪",
+      "subtitle": "链接为路透社科技频道首页，覆盖大模型、芯片算力、AI监管等国际议题的最新报道。",
+      "sourceName": "Reuters",
+      "sourceUrl": "https://www.reuters.com/technology/",
+      "region": "international",
+      "priority": 4,
+      "generatedAt": "2027-01-02T05:56:00.967Z"
+    },
+    {
+      "date": "2027-01-02",
+      "domain": "大模型",
+      "title": "美联社科技频道：人工智能与芯片算力报道追踪",
+      "subtitle": "链接为美联社科技频道首页，汇总人工智能产业、芯片与相关政策报道。",
+      "sourceName": "AP Technology",
+      "sourceUrl": "https://apnews.com/hub/technology",
+      "region": "international",
+      "priority": 5,
+      "generatedAt": "2027-01-02T05:56:00.967Z"
+    },
+    {
+      "date": "2027-01-02",
+      "domain": "大模型",
+      "title": "Anthropic新闻页：模型安全与AI治理议题追踪",
+      "subtitle": "链接为Anthropic官方新闻首页，关注前沿模型、模型安全与AI治理相关信息。",
+      "sourceName": "Anthropic News",
+      "sourceUrl": "https://www.anthropic.com/news",
+      "region": "international",
+      "priority": 6,
+      "generatedAt": "2027-01-02T05:56:00.967Z"
+    },
+    {
+      "date": "2027-01-02",
+      "domain": "民生",
+      "title": "逛集市办年货 喜庆欢乐庆元旦",
+      "subtitle": "新岁启封，人们踏冰雪、赏冬景、逛市集、品美食，在烟火气里寄托新一年期盼。",
+      "sourceName": "央视新闻",
+      "sourceUrl": "https://news.cctv.com/2027/01/02/ARTIEK8B1YtXhgRAieJMOLRI270102.shtml",
+      "region": "domestic",
+      "priority": 7,
+      "generatedAt": "2027-01-02T05:56:00.967Z"
+    },
+    {
+      "date": "2027-01-02",
+      "domain": "其他",
+      "title": "航天员在中国空间站向祖国和人民送新年祝福",
+      "subtitle": "汤洪波、武毅、朱杨柱在距地面约400公里的中国空间站发来新年问候。",
+      "sourceName": "央视新闻",
+      "sourceUrl": "https://news.cctv.com/2027/01/02/ARTIGB2GwtiJoJYSsS1SzOUX270102.shtml",
+      "region": "domestic",
+      "priority": 8,
+      "generatedAt": "2027-01-02T05:56:00.967Z"
+    },
+    {
+      "date": "2027-01-02",
+      "domain": "财经",
+      "title": "我国完成万米级浮空风电试验验证",
+      "subtitle": "该验证面向高空风能利用方向，央视新闻视频发布了相关试验验证进展。",
+      "sourceName": "央视新闻",
+      "sourceUrl": "https://tv.cctv.com/2027/01/02/VIDEdF4z72caOzIUnEeas79Y270102.shtml",
+      "region": "domestic",
+      "priority": 9,
+      "generatedAt": "2027-01-02T05:56:00.967Z"
+    },
+    {
+      "date": "2027-01-02",
+      "domain": "交通",
+      "title": "京昆高速广绵扩容项目全线通车",
+      "subtitle": "央视新闻视频发布消息，京昆高速广绵扩容项目已全线通车。",
+      "sourceName": "央视新闻",
+      "sourceUrl": "https://tv.cctv.com/2027/01/02/VIDEtoRby1fFEIJxeK6TBCJ7270102.shtml",
+      "region": "domestic",
+      "priority": 10,
+      "generatedAt": "2027-01-02T05:56:00.967Z"
+    },
+    {
+      "date": "2027-01-02",
+      "domain": "汽车",
+      "title": "2026年新势力销量：零跑首超百万断层领先",
+      "subtitle": "据第一财经，2026年新势力车企销量中零跑首超百万辆断层领先，腰部企业聚拢至40万辆上下。",
+      "sourceName": "第一财经",
+      "sourceUrl": "https://www.yicai.com/news/103516523.html",
+      "region": "domestic",
+      "priority": 11,
+      "generatedAt": "2027-01-02T05:56:00.967Z"
+    },
+    {
+      "date": "2027-01-02",
+      "domain": "财经",
+      "title": "制造业PMI连续2月回升 原材料价格加快下降",
+      "subtitle": "第一财经报道，制造业PMI连续两个月回升，原材料价格加快下降。",
+      "sourceName": "第一财经",
+      "sourceUrl": "https://www.yicai.com/news/103515105.html",
+      "region": "domestic",
+      "priority": 12,
+      "generatedAt": "2027-01-02T05:56:00.967Z"
+    },
+    {
+      "date": "2027-01-02",
+      "domain": "交通",
+      "title": "新年至 福马“小三通”迎来客流高峰",
+      "subtitle": "央视新闻视频报道，新年伊始福马“小三通”航线迎来客流高峰。",
+      "sourceName": "央视新闻",
+      "sourceUrl": "https://tv.cctv.com/2027/01/02/VIDE82DYU1IIUVcAquuG8YTQ270102.shtml",
+      "region": "domestic",
+      "priority": 13,
+      "generatedAt": "2027-01-02T05:56:00.967Z"
+    },
+    {
+      "date": "2027-01-02",
+      "domain": "民生",
+      "title": "第四次全国农业普查现场登记工作全面展开",
+      "subtitle": "新华社图片报道显示，第四次全国农业普查现场登记工作已全面展开。",
+      "sourceName": "新华社",
+      "sourceUrl": "https://www.news.cn/photo/20270101/7cff739c6c3a40849ccc6920a5f9a589/c.html",
+      "region": "domestic",
+      "priority": 14,
+      "generatedAt": "2027-01-02T05:56:00.967Z"
+    },
+    {
+      "date": "2027-01-02",
+      "domain": "交通",
+      "title": "新年首发 重庆中欧班列驶向欧洲",
+      "subtitle": "新华社图片报道，新年首趟重庆中欧班列发车驶向欧洲。",
+      "sourceName": "新华社",
+      "sourceUrl": "https://www.news.cn/photo/20270101/d4a2f3ce42974e2f8a11a0b2ed9b5130/c.html",
+      "region": "domestic",
+      "priority": 15,
+      "generatedAt": "2027-01-02T05:56:00.967Z"
+    }
+  ]
+}
